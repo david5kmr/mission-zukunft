@@ -1,4 +1,4 @@
-# Azubi Finder Ehingen
+# Mission Zukunft
 
 Handy-App (PWA) mit Ausbildungsplätzen im Umkreis von ca. 30 km um Ehingen (Donau).
 Läuft ohne Konto; Merkliste und Bewerbungsstand bleiben auf dem Handy.

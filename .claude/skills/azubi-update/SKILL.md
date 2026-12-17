@@ -1,6 +1,6 @@
 ---
 name: azubi-update
-description: Aktualisiert die Ausbildungsplätze in der App "Azubi Finder Ehingen" (GitHub Pages, Repo azubi-finder). Verwenden bei "/azubi-update", "aktualisiere die Ausbildungsplätze", "Firma X neu einlesen", "nimm Firma Y dazu", "wirf Firma Z raus", "check die Fristen".
+description: Aktualisiert die Ausbildungsplätze in der App "Mission Zukunft" (GitHub Pages, Repo azubi-finder). Verwenden bei "/azubi-update", "aktualisiere die Ausbildungsplätze", "Firma X neu einlesen", "nimm Firma Y dazu", "wirf Firma Z raus", "check die Fristen".
 ---
 
 # Azubi Finder aktualisieren

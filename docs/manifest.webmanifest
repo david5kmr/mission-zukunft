@@ -1,13 +1,13 @@
 {
-  "name": "Azubi Finder Ehingen",
-  "short_name": "Azubi Finder",
+  "name": "Mission Zukunft",
+  "short_name": "Mission Zukunft",
   "description": "Ausbildungsplätze rund um Ehingen finden, merken und bewerben.",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fffdf5",
-  "theme_color": "#ffd23f",
+  "background_color": "#f6f8fc",
+  "theme_color": "#13295b",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},

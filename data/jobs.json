@@ -1,0 +1,4358 @@
+{
+ "liebherr-ehingen-industriemechaniker": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Industriemechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Maschinen und Produktionsanlagen zusammen, nimmst sie in Betrieb und hältst sie am Laufen. Wenn etwas kaputt ist, findest du den Fehler und reparierst ihn. Nach der Ausbildung wirst du unbefristet übernommen.",
+  "anforderungen": [
+   "guter Hauptschulabschluss oder mittlerer Abschluss",
+   "handwerkliches Geschick",
+   "technisches Verständnis",
+   "gute Noten in Mathe und Naturwissenschaften"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (Halbjahr 2025/26 und Jahreszeugnis 2026)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Bearbeitung ab 07.01.2027)",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82980-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82980-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-konstruktionsmechaniker": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Konstruktionsmechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du schneidest, schweißt und formst Stahlteile für riesige Krane. Dabei arbeitest du nach technischen Zeichnungen und bedienst auch computergesteuerte Maschinen und Schweißroboter.",
+  "anforderungen": [
+   "guter Hauptschulabschluss oder mittlerer Abschluss",
+   "handwerkliches Geschick",
+   "gutes räumliches Vorstellungsvermögen",
+   "Ausdauer und Konzentration",
+   "genaues Arbeiten"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (Halbjahr 2025/26 und Jahreszeugnis 2026)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Bearbeitung ab 07.01.2027)",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82982-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82982-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-mechatroniker": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Mechatroniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du verbindest Mechanik und Elektrik: Du baust Bauteile und Steuerungen zusammen und prüfst, ob alles richtig funktioniert. Das ist ideal, wenn dich Technik und Strom gleichermaßen interessieren.",
+  "anforderungen": [
+   "mittlerer Bildungsabschluss",
+   "Begeisterung für Mechanik und Elektrotechnik",
+   "gute Noten in Mathe und Naturwissenschaften"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (Halbjahr 2025/26 und Jahreszeugnis 2026)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82984-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82984-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-elektroniker-betriebstechnik": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Elektroniker für Betriebstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027 (laut Ausbildungsjahrgang, bitte prüfen)",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du kümmerst dich um die Elektrik im Werk: Du programmierst Anlagen, nimmst sie in Betrieb und hältst Maschinen instand.",
+  "anforderungen": [
+   "mittlerer Bildungsabschluss",
+   "technisches Geschick",
+   "gute Noten in Mathe und Naturwissenschaften"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (Halbjahr 2025/26 und Jahreszeugnis 2026)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82985-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82985-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-fachkraft-lagerlogistik": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027 (bitte prüfen)",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du nimmst Waren an, lagerst sie richtig ein und sorgst dafür, dass die Teile pünktlich in der Produktion ankommen. Dabei arbeitest du viel am PC und mit Staplern.",
+  "anforderungen": [
+   "mindestens Hauptschulabschluss, mittlerer Abschluss bevorzugt",
+   "PC-Kenntnisse",
+   "Teamfähigkeit",
+   "sorgfältige Arbeitsweise"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (Halbjahr 2025/26 und Jahreszeugnis 2026)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82976-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82976-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-fachlagerist": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Fachlagerist (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027 (bitte prüfen)",
+  "dauer": "2 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Kürzere Ausbildung im Lager: Du nimmst Lieferungen an, prüfst sie und räumst die Teile ein. Nach zwei Jahren bist du fertig.",
+  "anforderungen": [
+   "Details siehe Anzeige"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/82977-de-5370610",
+  "quelleUrl": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/82977-de-5370610",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-fachinformatiker-systemintegration": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Fachinformatiker Systemintegration (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "IT",
+  "beginn": "Sept 2027 (bitte prüfen)",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du betreust Computer, Server und Netzwerke im Werk und hilfst Kollegen bei IT-Problemen.",
+  "anforderungen": [
+   "Details siehe Anzeige"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82975-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82975-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "liebherr-ehingen-industriekaufmann": {
+  "firmaId": "liebherr-ehingen",
+  "titel": "Industriekaufmann (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027 (bitte prüfen)",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du lernst die Büro-Seite eines großen Industriebetriebs kennen: Einkauf, Verkauf, Personal und Buchhaltung.",
+  "anforderungen": [
+   "Details siehe Anzeige"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82979-de-3364214",
+  "quelleUrl": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/82979-de-3364214",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-industriemechaniker": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Industriemechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du fertigst Bauteile von Hand und an Maschinen, baust Baugruppen zusammen und wartest technische Anlagen. Nach der Ausbildung ist dir ein Job sicher (Übernahmegarantie).",
+  "anforderungen": [
+   "guter Hauptschulabschluss",
+   "Interesse an CNC- und Steuerungstechnik",
+   "handwerkliches Geschick",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79573/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79573/pdf/",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-mechatroniker": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Mechatroniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust und prüfst elektrische, pneumatische und hydraulische Steuerungen und nimmst Anlagen in Betrieb. Später programmierst du auch Systeme. Übernahme nach der Ausbildung ist garantiert.",
+  "anforderungen": [
+   "guter Hauptschulabschluss",
+   "Interesse an Elektronik und Elektrotechnik",
+   "technisches Verständnis",
+   "handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79583/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79583/pdf/",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-elektroniker-automatisierungstechnik": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Elektroniker für Automatisierungstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du planst elektrische Installationen, programmierst Steuerungen für Anlagen und sorgst dafür, dass automatische Systeme laufen. Berufsschule ist in Ulm.",
+  "anforderungen": [
+   "guter Hauptschulabschluss",
+   "Interesse an Elektronik",
+   "technisches Verständnis",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79569/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79569/pdf/",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-kunststoff-kautschuktechnologe": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Kunststoff- und Kautschuktechnologe – Faserverbundtechnologie (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du stellst Bauteile aus modernen Faserverbund-Kunststoffen für Flugzeuge her und baust sie zusammen. Die Berufsschule ist direkt in Ehingen.",
+  "anforderungen": [
+   "vorzugsweise guter Hauptschulabschluss",
+   "räumliches Vorstellungsvermögen",
+   "Konzentration und Belastbarkeit",
+   "handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79565/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79565/pdf/",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-industriekaufmann": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Industriekaufmann (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du lernst alle kaufmännischen Abläufe in einem internationalen Unternehmen kennen, z. B. Material, Personal und Verkauf.",
+  "anforderungen": [
+   "vorzugsweise Mittlerer Schulabschluss",
+   "Interesse an wirtschaftlichen Abläufen",
+   "Kommunikationsfreude",
+   "Organisationstalent"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79567/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79567/pdf/",
+  "stand": "2026-12-17"
+ },
+ "diehl-aviation-laupheim-kaufmann-spedition-logistik": {
+  "firmaId": "diehl-aviation-laupheim",
+  "titel": "Kaufmann für Spedition und Logistikdienstleistung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du planst und steuerst Transporte im In- und Ausland und kümmerst dich um Papiere, Zoll und Abrechnung.",
+  "anforderungen": [
+   "gute Mittlere Reife",
+   "Interesse an Logistik und Wirtschaft",
+   "Kommunikationsfreude",
+   "Selbstständigkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "letzte Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.diehl.com/vacancy/79571/pdf/",
+  "quelleUrl": "https://www.diehl.com/vacancy/79571/pdf/",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-industriemechaniker": {
+  "firmaId": "wieland-ulm",
+  "titel": "Industriemechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Im ersten Jahr lernst du im Ausbildungszentrum in Ulm die Metallbearbeitung. Danach baust, wartest und reparierst du Anlagen im Werk. Dazu gibt es ein iPad und Urlaubs- und Weihnachtsgeld.",
+  "anforderungen": [
+   "guter mittlerer Bildungsabschluss",
+   "technisches Verständnis",
+   "handwerkliches Geschick",
+   "Interesse an Metall und Maschinen"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947796-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947796-S",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-verfahrenstechnologe-metall": {
+  "firmaId": "wieland-ulm",
+  "titel": "Verfahrenstechnologe Metall – Nichteisenmetallumformung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du steuerst und überwachst computergesteuerte Produktionsanlagen, in denen Kupfer umgeformt wird, und prüfst die Qualität. Die Ausbildung ist vor allem in Vöhringen, teils in Ulm.",
+  "anforderungen": [
+   "guter Haupt- oder mittlerer Abschluss",
+   "technisches Verständnis",
+   "handwerkliches Geschick",
+   "Interesse an Metall und Maschinen"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947268-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947268-S",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-elektroniker-betriebstechnik": {
+  "firmaId": "wieland-ulm",
+  "titel": "Elektroniker für Betriebstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du hältst die Elektrik der Produktionsanlagen in Schuss, baust elektrische Bauteile ein und findest Störungen. Ausbildung in Vöhringen und Ulm.",
+  "anforderungen": [
+   "guter mittlerer Bildungsabschluss",
+   "technisches und mathematisches Verständnis",
+   "Interesse an Maschinen und Elektrik"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947184-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947184-S",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-werkstoffpruefer": {
+  "firmaId": "wieland-ulm",
+  "titel": "Werkstoffprüfer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du untersuchst, wie fest, hart oder fehlerfrei Metalle sind, z. B. mit Ultraschall. Die Berufsschule ist blockweise in Stuttgart.",
+  "anforderungen": [
+   "gute Mittlere Reife",
+   "gute Noten in Mathe und Physik",
+   "Interesse an Metallen",
+   "gute Deutsch- und Englischkenntnisse"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947386-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947386-S",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-industriekaufmann-zusatzqualifikation": {
+  "firmaId": "wieland-ulm",
+  "titel": "Industriekaufmann mit Zusatzqualifikation Internationales Wirtschaftsmanagement (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2,5 Jahre",
+  "schulabschluss": "Fachhochschulreife",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Kaufmännische Ausbildung mit Schwerpunkt Ausland und Fremdsprachen. Ein Auslandsaufenthalt ist möglich.",
+  "anforderungen": [
+   "Fachhochschulreife oder Abitur",
+   "gute Englischkenntnisse",
+   "mind. 3 Jahre Französisch oder Spanisch",
+   "gute MS-Office-Kenntnisse"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947910-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206947910-S",
+  "stand": "2026-12-17"
+ },
+ "wieland-ulm-duales-studium-mechatronik": {
+  "firmaId": "wieland-ulm",
+  "titel": "Duales Studium Mechatronik – Ulmer Modell (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "4,5 Jahre",
+  "schulabschluss": "Fachhochschulreife",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du studierst an der Technischen Hochschule Ulm und machst gleichzeitig die Ausbildung zum Mechatroniker. Am Ende hast du zwei Abschlüsse: Facharbeiter und Bachelor.",
+  "anforderungen": [
+   "Fachhochschulreife",
+   "Interesse an technischen Systemen",
+   "analytisches Denken",
+   "sehr gutes Englisch"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206955846-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206955846-S",
+  "stand": "2026-12-17"
+ },
+ "teva-ulm-pharmakant": {
+  "firmaId": "teva-ulm",
+  "titel": "Pharmakant (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (bitte prüfen)",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1186,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst, wie Medikamente hergestellt werden, und bedienst große Produktionsanlagen. Du steuerst die Herstellung und schreibst jeden Schritt genau auf. Ausbildung in Ulm und Blaubeuren.",
+  "anforderungen": [
+   "guter Hauptschulabschluss, Mittlere Reife oder Abitur",
+   "technisches Verständnis",
+   "Sorgfalt und Verantwortungsbewusstsein",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (Upload im Online-Portal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.careers.teva/careers/job/563602812873484",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/493193",
+  "stand": "2026-12-17"
+ },
+ "teva-ulm-industriemechaniker": {
+  "firmaId": "teva-ulm",
+  "titel": "Industriemechaniker – Marke ratiopharm (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre (bitte prüfen)",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1186,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du bearbeitest Metall an normalen und CNC-Maschinen und hältst die automatischen Produktions- und Logistikanlagen am Laufen. Ausbildung in Ulm-Donautal und Blaubeuren-Weiler.",
+  "anforderungen": [
+   "guter Hauptschulabschluss oder Mittlere Reife",
+   "technisches Geschick",
+   "räumliches Vorstellungsvermögen",
+   "Spaß an praktischer Arbeit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (Upload im Online-Portal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.careers.teva/careers/job/563602812811705",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/493198",
+  "stand": "2026-12-17"
+ },
+ "teva-ulm-berufskraftfahrer": {
+  "firmaId": "teva-ulm",
+  "titel": "Berufskraftfahrer – Marke ratiopharm (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (bitte prüfen)",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1186,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du fährst LKW und bringst Medikamente zu Großhändlern in ganz Deutschland. Den LKW-Führerschein (C+E), Staplerschein und Gefahrgutschein machst du in der Ausbildung. Berufsschule in Ehingen.",
+  "anforderungen": [
+   "Hauptschulabschluss oder Mittlere Reife",
+   "technisches Verständnis",
+   "Verantwortungsbewusstsein",
+   "Flexibilität"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (Upload im Online-Portal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.careers.teva/careers/job/563602812811768",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/493199",
+  "stand": "2026-12-17"
+ },
+ "teva-ulm-kaufmann-spedition-logistik": {
+  "firmaId": "teva-ulm",
+  "titel": "Kaufmann für Spedition und Logistikdienstleistung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (bitte prüfen)",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1186,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du organisierst Transporte im In- und Ausland, kümmerst dich um Lagerung und Zollpapiere. Ausbildung in Ulm-Donautal und Neu-Ulm.",
+  "anforderungen": [
+   "Mittlere Reife oder Abitur",
+   "Kommunikationsfreude",
+   "Interesse an Logistik",
+   "gute Englischkenntnisse"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (Upload im Online-Portal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.careers.teva/careers/job/563602812873487",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/493194",
+  "stand": "2026-12-17"
+ },
+ "rentschler-laupheim-chemielaborant": {
+  "firmaId": "rentschler-laupheim",
+  "titel": "Chemielaborant (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Im Labor untersuchst du Rohstoffe und Medikamente und arbeitest mit Zellkulturen und Eiweißen. Die Ergebnisse hältst du am PC fest.",
+  "anforderungen": [
+   "Mittlere Reife, Fachhochschulreife oder Abitur",
+   "Interesse an Chemie und Naturwissenschaften",
+   "Zuverlässigkeit und Genauigkeit",
+   "PC-Grundkenntnisse"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://rentschler.wd3.myworkdayjobs.com/Rentschler_Career/job/Laupheim-Germany/Ausbildung-zum-Chemielaborant--m-w-d----Ausbildungsstart-2027_JR2601",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/470502",
+  "stand": "2026-12-17"
+ },
+ "rentschler-laupheim-pharmakant": {
+  "firmaId": "rentschler-laupheim",
+  "titel": "Pharmakant (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du stellst Arzneimittel mit Maschinen und Anlagen her und überwachst die Produktion. Du arbeitest im Reinraum, wo es besonders sauber zugehen muss.",
+  "anforderungen": [
+   "Mittlere Reife, Fachhochschulreife oder Abitur",
+   "Interesse an Naturwissenschaften",
+   "technisches Verständnis",
+   "Zuverlässigkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://rentschler.wd3.myworkdayjobs.com/Rentschler_Career/job/Laupheim-Germany/Ausbildung-zum-Pharmakant--m-w-d----Ausbildungsstart-2027_JR2621",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/470504",
+  "stand": "2026-12-17"
+ },
+ "hensoldt-ulm-industriemechaniker": {
+  "firmaId": "hensoldt-ulm",
+  "titel": "Industriemechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du fräst, drehst und bohrst Bauteile und baust daraus mechanische Produkte zusammen. Du prüfst, ob sie funktionieren, und reparierst sie. Es gibt 1 Ausbildungsplatz.",
+  "anforderungen": [
+   "guter Hauptschulabschluss oder Mittlere Reife",
+   "Interesse an Technik",
+   "handwerkliches Geschick",
+   "gute Deutsch- und Englischkenntnisse"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (nur online über das Karriereportal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.hensoldt.net/job/Ulm-Ausbildung-Industriemechanik-%28wmd%29%2C-Start-2027-Ulm-89077/1353732755/",
+  "quelleUrl": "https://jobs.hensoldt.net/job/Ulm-Ausbildung-Industriemechanik-%28wmd%29%2C-Start-2027-Ulm-89077/1353732755/",
+  "stand": "2026-12-17"
+ },
+ "hensoldt-ulm-elektroniker-geraete-systeme": {
+  "firmaId": "hensoldt-ulm",
+  "titel": "Elektroniker für Geräte und Systeme (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   1563
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust elektronische Geräte, lötest Bauteile und programmierst kleine Computer-Chips (Mikrocontroller). Es gibt 1 Ausbildungsplatz.",
+  "anforderungen": [
+   "gute Mittlere Reife oder Abitur",
+   "Interesse an Elektronik, Physik und Mathe",
+   "analytisches Denken",
+   "gute Deutsch- und Englischkenntnisse"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (nur online über das Karriereportal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.hensoldt.net/job/Ulm-Ausbildung-Elektronikerin-f%C3%BCr-Ger%C3%A4te-und-Systeme-%28wmd%29%2C-Start-2027-89077/1353674955/",
+  "quelleUrl": "https://jobs.hensoldt.net/job/Ulm-Ausbildung-Elektronikerin-f%C3%BCr-Ger%C3%A4te-und-Systeme-%28wmd%29%2C-Start-2027-89077/1353674955/",
+  "stand": "2026-12-17"
+ },
+ "hensoldt-ulm-duales-studium-nachrichtentechnik": {
+  "firmaId": "hensoldt-ulm",
+  "titel": "Duales Studium Elektro- und Informationstechnik – Nachrichtentechnik (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Abitur",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du wechselst zwischen Studium an der DHBW und Praxis im Betrieb. Dort arbeitest du an Elektronik und Software für Funk- und Radartechnik.",
+  "anforderungen": [
+   "Abitur oder vergleichbarer Abschluss",
+   "Interesse an Physik und Mathe",
+   "gute Deutsch- und Englischkenntnisse"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Zeugnisse (nur online über das Karriereportal)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.hensoldt.net/job/Ulm-Duales-Studium-Elektro-und-Informationstechnik-Nachrichtentechnik-%28wmd%29%2C-Ulm%2C-Start-2027-89077/1353723755/",
+  "quelleUrl": "https://jobs.hensoldt.net/job/Ulm-Duales-Studium-Elektro-und-Informationstechnik-Nachrichtentechnik-%28wmd%29%2C-Ulm%2C-Start-2027-89077/1353723755/",
+  "stand": "2026-12-17"
+ },
+ "uhlmann-laupheim-fachinformatiker-systemintegration": {
+  "firmaId": "uhlmann-laupheim",
+  "titel": "Fachinformatiker für Systemintegration (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "IT",
+  "beginn": "Sept (Jahr bitte prüfen)",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1303.5,
+   1377.5,
+   1488.5,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du richtest Computer, Server und Netzwerke ein und hilfst Kollegen bei IT-Problemen. Du arbeitest auch bei IT-Projekten mit. Dazu gibt es Weihnachts- und Urlaubsgeld.",
+  "anforderungen": [
+   "Realschulabschluss oder sehr guter Hauptschulabschluss",
+   "Begeisterung für IT",
+   "Spaß am Lösen von Problemen",
+   "Teamgeist"
+  ],
+  "unterlagen": [
+   "Online-Bewerbungsformular",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://career.uhlmann.de/Ausbildung-zum-Fachinformatiker-fuer-Systemintegration-mwd-de-j2175.html",
+  "quelleUrl": "https://career.uhlmann.de/Ausbildung-zum-Fachinformatiker-fuer-Systemintegration-mwd-de-j2175.html",
+  "stand": "2026-12-17"
+ },
+ "jermi-laupheim-mechatroniker": {
+  "firmaId": "jermi-laupheim",
+  "titel": "Mechatroniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du baust Bauteile zu großen Maschinen zusammen, programmierst sie und nimmst sie in Betrieb. Außerdem wartest und reparierst du die Produktionsanlagen der Käserei.",
+  "anforderungen": [
+   "qualifizierter Hauptschulabschluss, guter mittlerer Abschluss oder (Fach-)Abitur",
+   "Interesse an Physik und Mathe",
+   "technisches Verständnis",
+   "handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207355245-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207355245-S",
+  "stand": "2026-12-17"
+ },
+ "ulrich-medical-ulm-fachkraft-lagerlogistik": {
+  "firmaId": "ulrich-medical-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "März 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1315,
+   1376,
+   1443,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du packst Bestellungen, verschickst Ware, nimmst Lieferungen an und prüfst Rücksendungen. Du lernst alle Abläufe rund um Lager und Versand kennen.",
+  "anforderungen": [
+   "Mittlere Reife oder guter Hauptschulabschluss",
+   "gute PC-Kenntnisse",
+   "Organisationstalent",
+   "Zuverlässigkeit und Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbungsformular",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://ulrichmedical.csod.com/ux/ats/careersite/1/home/requisition/324?c=ulrichmedical",
+  "quelleUrl": "https://studyflix.de/ausbildung/angebote/482958",
+  "stand": "2026-12-17"
+ },
+ "man-neu-ulm-kfz-mechatroniker-hochvolt": {
+  "firmaId": "man-neu-ulm",
+  "titel": "Kfz-Mechatroniker für System- und Hochvolttechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Kfz",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1206,
+   1235,
+   1294,
+   1360
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du arbeitest an LKW, Bussen und Transportern, auch an Elektro-Fahrzeugen. Mit Diagnosegeräten findest du Fehler und spielst neue Software auf. Bezahlung nach Kfz-Tarif plus Zulagen.",
+  "anforderungen": [
+   "mindestens qualifizierender Mittelschul- oder Realschulabschluss",
+   "Interesse an großen Fahrzeugen und Technik",
+   "Spaß an Fehlersuche",
+   "Zuverlässigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Praktikumszeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "offen",
+  "bewerbungsUrl": "https://jobs.man.eu/job/Ausbildung-zum-Kfz-Mechatroniker-%28mwd%29-f%C3%BCr-System-und-Hochvolttechnik-Neu-Ulm-2027/6554-de_DE",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/man-truck-bus-deutschland-gmbh-kraftfahrzeugmechatroniker-neu-ulm-467689/",
+  "stand": "2026-12-17"
+ },
+ "schoeler-ulm-land-baumaschinenmechatroniker": {
+  "firmaId": "schoeler-ulm",
+  "titel": "Mechatroniker für Land- und Baumaschinen (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Kfz",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1320,
+   1373,
+   1430,
+   1489
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du wartest und reparierst Stapler und Maschinen, schweißt, wechselst Öl und suchst Fehler in Elektrik und Hydraulik. Ab dem 2. Jahr fährst du mit Technikern zu Kunden raus.",
+  "anforderungen": [
+   "Hauptschulabschluss oder Mittlere Reife",
+   "Interesse an Technik",
+   "Teamfähigkeit",
+   "Lernbereitschaft"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "offen",
+  "bewerbungsUrl": "https://www.schoeler.ag/jobs/offene-stellen/000150",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/schoeler-foerdertechnik-ag-land-und-baumaschinenmechatroniker-ulm-408479/",
+  "stand": "2026-12-17"
+ },
+ "db-regio-ulm-mechatroniker": {
+  "firmaId": "db-regio-ulm",
+  "titel": "Mechatroniker im Werk (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Realschule",
+  "gehalt": [
+   1325,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du wartest und reparierst Lokomotiven, vor allem deren Elektronik. Du suchst Fehler und behebst sie. Die Berufsschule ist in Ehingen.",
+  "anforderungen": [
+   "mindestens Mittlere Reife",
+   "Deutsch mindestens B2",
+   "Interesse an Fahrzeugen und Technik",
+   "gute Leistungen in Mathe und Physik"
+  ],
+  "unterlagen": [
+   "vollständige Bewerbungsunterlagen (Lebenslauf, Zeugnisse)"
+  ],
+  "deadline": null,
+  "deadlineText": "offen",
+  "bewerbungsUrl": "https://jobs.deutschebahngroup.careers/de_DE/jobsGlobal/Register?jobId=625742",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/deutsche-bahn-mechatroniker-ulm-475769/",
+  "stand": "2026-12-17"
+ },
+ "db-regio-ulm-elektroniker-betriebstechnik": {
+  "firmaId": "db-regio-ulm",
+  "titel": "Elektroniker für Betriebstechnik im Regio-Werk (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschule",
+  "gehalt": [
+   1325,
+   null,
+   null,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du wartest elektronische Bauteile von Zügen, z. B. Türen und Anzeigen für Fahrgäste. Dabei kommen auch neue Technik wie VR und KI zum Einsatz.",
+  "anforderungen": [
+   "mindestens Hauptschulabschluss",
+   "Deutsch mindestens B2",
+   "Spaß an Mathe und Physik",
+   "handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "vollständige Bewerbungsunterlagen (Lebenslauf, Zeugnisse)"
+  ],
+  "deadline": null,
+  "deadlineText": "offen",
+  "bewerbungsUrl": "https://jobs.deutschebahngroup.careers/de_DE/jobsGlobal/Register?jobId=628173",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/deutsche-bahn-elektroniker-fuer-betriebstechnik-ulm-476563/",
+  "stand": "2026-12-17"
+ },
+ "swu-ulm-elektroniker-betriebstechnik": {
+  "firmaId": "swu-ulm",
+  "titel": "Elektroniker für Betriebstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Guter Haupt- oder Realschulabschluss",
+  "gehalt": [
+   1418,
+   1468,
+   1514,
+   1578
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du sorgst mit dafür, dass Ulm Strom bekommt. Du baust und wartest Strom- und Glasfasernetze und arbeitest an Straßenbahnen, E-Bussen, Ladesäulen und Kraftwerken – mal draußen, mal in der Werkstatt.",
+  "anforderungen": [
+   "Interesse an Mathe und Physik",
+   "Handwerkliches Geschick",
+   "Verantwortungsbewusstsein beim Umgang mit Strom",
+   "Lust auf Energiewende"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 3 Schulzeugnisse",
+   "weitere Nachweise (optional)",
+   "Foto (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Auswahl meist bis Jahresende)",
+  "bewerbungsUrl": "https://connect.guidecom.de/jobportal/swu/viewAusschreibung/2026-036.html",
+  "quelleUrl": "https://www.swu.de/privatkunden/karriere/ausbildung-und-studium/stellenanzeige/elektroniker-fuer-betriebstechnik",
+  "stand": "2026-12-17"
+ },
+ "swu-ulm-elektroniker-betriebstechnik-berufskolleg": {
+  "firmaId": "swu-ulm",
+  "titel": "Elektroniker für Betriebstechnik mit Berufskolleg / Fachhochschulreife (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Guter Realschulabschluss",
+  "gehalt": [
+   1418,
+   1468,
+   1514,
+   1578
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Gleiche Arbeit wie beim Elektroniker für Betriebstechnik, nur kürzer. Zusätzlich holst du in der Berufsschule die Fachhochschulreife nach.",
+  "anforderungen": [
+   "Realschulabschluss",
+   "Interesse an Mathe und Physik",
+   "Handwerkliches Geschick",
+   "Verantwortungsbewusstsein"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 3 Schulzeugnisse",
+   "weitere Nachweise (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Auswahl meist bis Jahresende)",
+  "bewerbungsUrl": "https://connect.guidecom.de/jobportal/swu/viewAusschreibung/2026-037.html",
+  "quelleUrl": "https://www.swu.de/privatkunden/karriere/ausbildung-und-studium/stellenanzeige/elektroniker-fuer-betriebstechnik-mit-berufskolleg",
+  "stand": "2026-12-17"
+ },
+ "swu-ulm-anlagenmechaniker-rohrsystemtechnik": {
+  "firmaId": "swu-ulm",
+  "titel": "Anlagenmechaniker – Rohrsystemtechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1418,
+   1468,
+   1514,
+   1578
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du verlegst Leitungen für Gas, Wasser und Fernwärme und bringst sie in Betrieb. Du arbeitest im Team auf Baustellen, schweißt und reparierst Störungen wie einen Wasserrohrbruch.",
+  "anforderungen": [
+   "Handwerkliches Geschick",
+   "Technisches Verständnis",
+   "Spaß an Arbeit draußen",
+   "Teamfähigkeit und Zuverlässigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 3 Schulzeugnisse",
+   "weitere Nachweise (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Auswahl meist bis Jahresende)",
+  "bewerbungsUrl": "https://connect.guidecom.de/jobportal/swu/viewAusschreibung/2026-033.html",
+  "quelleUrl": "https://www.swu.de/privatkunden/karriere/ausbildung-und-studium/stellenanzeige/anlagenmechaniker-einsatzgebiet-rohrsystemtechnik-1",
+  "stand": "2026-12-17"
+ },
+ "leonhard-weiss-ulm-strassenbauer": {
+  "firmaId": "leonhard-weiss-ulm",
+  "titel": "Straßenbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du baust Straßen, verlegst Kabel und Rohre und hebst Gräben aus. Du arbeitest draußen mit großen Baumaschinen. Extras: 13. Gehalt, 60 € Fahrgeld im Monat, Zuschuss zum Führerschein und eigener Laptop.",
+  "anforderungen": [
+   "Praktisches Geschick",
+   "Interesse an Technik und Maschinen",
+   "Zuverlässig und teamfähig",
+   "Deutsch mindestens B2"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.leonhard-weiss.jobs/ausbildung/offer-redirect/?offerApiId=NjUyMg%3D%3D&showApplicationForm=true",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-strassenbauer-m-w-d-2027-bei-leonhard-weiss-gmbh-co-kg-in-ulm-4a30595c-1308-46a3-9f7a-dcaee958fcdf/",
+  "stand": "2026-12-17"
+ },
+ "leonhard-weiss-ulm-baugeraetefuehrer": {
+  "firmaId": "leonhard-weiss-ulm",
+  "titel": "Baugeräteführer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst, Bagger und andere große Baumaschinen zu fahren und zu warten. Du hebst Baugruben aus und machst kleine Reparaturen direkt auf der Baustelle.",
+  "anforderungen": [
+   "Technisches Verständnis",
+   "Lust auf große Maschinen",
+   "Spaß an Arbeit draußen",
+   "Deutsch mindestens B2"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.leonhard-weiss.jobs/ausbildung/offer-redirect/?offerApiId=NjUyNw%3D%3D&showApplicationForm=true",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-baugeraetefuehrer-m-w-d-2027-bei-leonhard-weiss-gmbh-co-kg-in-ulm-fee38d3d-96d2-49da-8254-51cda7727995/",
+  "stand": "2026-12-17"
+ },
+ "geiger-schuele-ulm-strassenbauer": {
+  "firmaId": "geiger-schuele-ulm",
+  "titel": "Straßenbauer/in (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du baust neue Straßen, Wege und Plätze und verlegst Kanäle, Rohre und Kabel. Du arbeitest draußen mit modernen Baugeräten. 3 Plätze frei.",
+  "anforderungen": [
+   "Handwerkliches Geschick",
+   "Gute Noten in Mathe und Physik",
+   "Körperlich fit, gern draußen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-strassenbauer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-73bc4893-b3cc-4c9f-9338-bf677d579485/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-strassenbauer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-73bc4893-b3cc-4c9f-9338-bf677d579485/",
+  "stand": "2026-12-17"
+ },
+ "geiger-schuele-ulm-gleisbauer": {
+  "firmaId": "geiger-schuele-ulm",
+  "titel": "Gleisbauer/in (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du baust und reparierst Bahngleise, Weichen und Bahnübergänge. Du arbeitest draußen in einem festen Team mit modernen Maschinen.",
+  "anforderungen": [
+   "Handwerkliches Geschick",
+   "Gute Noten in Mathe und Physik",
+   "Körperlich fit, gern draußen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-gleisbauer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-d5898272-6e15-4f43-95a5-01d5075bd5aa/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-gleisbauer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-d5898272-6e15-4f43-95a5-01d5075bd5aa/",
+  "stand": "2026-12-17"
+ },
+ "geiger-schuele-ulm-baugeraetefuehrer": {
+  "firmaId": "geiger-schuele-ulm",
+  "titel": "Baugeräteführer/in (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1182,
+   1411,
+   1670,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du fährst und wartest Baumaschinen und richtest Baustellen ein. Kleine Reparaturen und Fehlersuche an den Geräten gehören auch dazu.",
+  "anforderungen": [
+   "Interesse an Technik",
+   "Handwerkliches Geschick und Genauigkeit",
+   "Zuverlässigkeit und Teamfähigkeit",
+   "Spaß an Arbeit draußen"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-baugeraetefuehrer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-9b4f7cd6-bc68-4cbc-8eba-6d1413363d1c/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-baugeraetefuehrer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-9b4f7cd6-bc68-4cbc-8eba-6d1413363d1c/",
+  "stand": "2026-12-17"
+ },
+ "geiger-schuele-ulm-maurer": {
+  "firmaId": "geiger-schuele-ulm",
+  "titel": "Maurer/in (m/w/d) – bei Kussinger Bau",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst mauern, betonieren, verputzen und sanieren. Du arbeitest auf vielen verschiedenen Baustellen bei der Tochterfirma Kussinger Bau.",
+  "anforderungen": [
+   "Handwerkliches Geschick",
+   "Teamfähigkeit und Zuverlässigkeit",
+   "Körperliche Belastbarkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-maurer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-4b4a33cc-e471-4289-b15c-1a907a9fd5b2/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-maurer-in-m-w-d-bei-geiger-schuele-bau-gmbh-co-kg-in-ulm-4b4a33cc-e471-4289-b15c-1a907a9fd5b2/",
+  "stand": "2026-12-17"
+ },
+ "fensterle-ertingen-maurer": {
+  "firmaId": "fensterle-ertingen",
+  "titel": "Maurer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder Mittlere Reife",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust mit an Einfamilienhäusern, Mehrfamilienhäusern und großen Gewerbebauten. Du arbeitest mit Beton und Fertigteilen und lernst Baupläne lesen. Nach bestandener Prüfung bekommst du einen unbefristeten Vertrag.",
+  "anforderungen": [
+   "Gutes räumliches und mathematisches Vorstellungsvermögen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=51:maurer-m-w-d&catid=11",
+  "quelleUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=51:maurer-m-w-d&catid=11",
+  "stand": "2026-12-17"
+ },
+ "fensterle-ertingen-tief-strassenbauer": {
+  "firmaId": "fensterle-ertingen",
+  "titel": "Tief- und Straßenbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder Mittlere Reife",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du vermisst die Baustelle mit Laser, bedienst Bagger und Walzen und baust Straßen aus Asphalt oder Beton. Wer die Ausbildung schafft, wird fest übernommen.",
+  "anforderungen": [
+   "Gutes räumliches Vorstellungsvermögen",
+   "Spaß an Arbeit draußen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=25:strassenbauer-m-w-d&catid=11",
+  "quelleUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=25:strassenbauer-m-w-d&catid=11",
+  "stand": "2026-12-17"
+ },
+ "fensterle-ertingen-baumaschinenfuehrer": {
+  "firmaId": "fensterle-ertingen",
+  "titel": "Baumaschinenführer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder Mittlere Reife",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du fährst Bagger, Kräne, Radlader, Walzen und Planierraupen. Du sorgst dafür, dass die Maschinen auf der Baustelle laufen.",
+  "anforderungen": [
+   "Gutes räumliches Vorstellungsvermögen",
+   "Spaß an Arbeit draußen",
+   "Interesse an Technik"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=24:baumaschinenfuehrer-m-w-d&catid=11",
+  "quelleUrl": "https://www.fensterle.de/index.php/karriere?view=article&id=24:baumaschinenfuehrer-m-w-d&catid=11",
+  "stand": "2026-12-17"
+ },
+ "haerle-bau-maselheim-maurer": {
+  "firmaId": "haerle-bau-maselheim",
+  "titel": "Maurer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder höher",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust mit am Rohbau: Fundamente, Innen- und Außenwände, Schalung und Bewehrung. Du lernst Baupläne lesen und moderne Maschinen bedienen.",
+  "anforderungen": [
+   "Handwerkliches Geschick und Technikverständnis",
+   "Körperliche Fitness",
+   "Zuverlässigkeit",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://haerle-bau.de/berufseinsteiger/azubi-maurer-betonbauer-m-w-d/",
+  "quelleUrl": "https://haerle-bau.de/berufseinsteiger/azubi-maurer-betonbauer-m-w-d/",
+  "stand": "2026-12-17"
+ },
+ "haerle-bau-maselheim-beton-stahlbetonbauer": {
+  "firmaId": "haerle-bau-maselheim",
+  "titel": "Beton- und Stahlbetonbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder höher",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du verbindest Stahl und Beton zu stabilen Bauteilen wie Decken, Wänden und Treppen. Du arbeitest auf der Baustelle im Team.",
+  "anforderungen": [
+   "Motivation und Zuverlässigkeit",
+   "Teamfähigkeit",
+   "Technisches Verständnis"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-beton-und-stahlbetonbauerin/",
+  "quelleUrl": "https://haerle-bau.de/berufseinsteiger/",
+  "stand": "2026-12-17"
+ },
+ "haerle-bau-maselheim-betonfertigteilbauer": {
+  "firmaId": "haerle-bau-maselheim",
+  "titel": "Betonfertigteilbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder höher",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du stellst in der Halle fertige Betonteile her, zum Beispiel Stützen, Decken und Treppen. Diese werden dann auf Baustellen eingebaut.",
+  "anforderungen": [
+   "Motivation und Zuverlässigkeit",
+   "Teamfähigkeit",
+   "Technisches Verständnis"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-betonfertigteilbauerin/",
+  "quelleUrl": "https://haerle-bau.de/berufseinsteiger/",
+  "stand": "2026-12-17"
+ },
+ "haerle-bau-maselheim-tief-strassenbauer": {
+  "firmaId": "haerle-bau-maselheim",
+  "titel": "Tief- und Straßenbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder höher",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Straßen, Wege und Plätze und verlegst Pflaster, Asphalt und Entwässerung. Du sicherst Baustellen ab und arbeitest mit modernen Maschinen.",
+  "anforderungen": [
+   "Handwerkliches Geschick und Technikverständnis",
+   "Körperliche Fitness",
+   "Zuverlässigkeit",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-tief-und-strassenbauerin/",
+  "quelleUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-tief-und-strassenbauerin/",
+  "stand": "2026-12-17"
+ },
+ "haerle-bau-maselheim-baumaschinenfuehrer": {
+  "firmaId": "haerle-bau-maselheim",
+  "titel": "Baumaschinenführer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder höher",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du fährst und pflegst Bagger, Radlader, Walzen und Kräne. Du bereitest die Baustelle für die Maschinen vor und transportierst Material.",
+  "anforderungen": [
+   "Technisches Interesse",
+   "Sorgfalt und Verantwortung",
+   "Führerschein Klasse B",
+   "Körperliche Fitness"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-baumaschinenfuehrerin/",
+  "quelleUrl": "https://haerle-bau.de/berufseinsteiger/ausbildung-als-baumaschinenfuehrerin/",
+  "stand": "2026-12-17"
+ },
+ "schmid-baltringen-beton-maurer": {
+  "firmaId": "schmid-baltringen",
+  "titel": "Beton- und Stahlbetonbauer / Maurer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Schalungen, mischst Beton und baust Decken und Treppen. Auch Brücken, Türme und Kläranlagen gehören zu den Baustellen. Kein bestimmter Notenschnitt nötig.",
+  "anforderungen": [
+   "Gute Noten in Mathe und Naturwissenschaften",
+   "Handwerkliches Geschick",
+   "Räumliches Denken",
+   "Körperliche Fitness"
+  ],
+  "unterlagen": [
+   "Bewerbungsschreiben",
+   "einfacher Lebenslauf",
+   "letztes oder letzte zwei Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "jederzeit",
+  "bewerbungsUrl": "https://perfekt-bauen.de/kontakt",
+  "quelleUrl": "https://perfekt-bauen.de/karriere/ausbildung/beton-und-stahl",
+  "stand": "2026-12-17"
+ },
+ "schmid-baltringen-zimmerer": {
+  "firmaId": "schmid-baltringen",
+  "titel": "Zimmerer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Dachstühle und ganze Holzhäuser, dämmst Dächer und Fassaden und montierst Solaranlagen. Bewerben geht sogar per WhatsApp.",
+  "anforderungen": [
+   "Gute Noten in Mathe und Naturwissenschaften",
+   "Freude an Holz und Handwerk",
+   "Spaß an Arbeit draußen und in der Höhe"
+  ],
+  "unterlagen": [
+   "Bewerbungsschreiben",
+   "einfacher Lebenslauf",
+   "letztes oder letzte zwei Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "jederzeit",
+  "bewerbungsUrl": "https://perfekt-bauen.de/kontakt",
+  "quelleUrl": "https://perfekt-bauen.de/karriere/ausbildung/zimmerer",
+  "stand": "2026-12-17"
+ },
+ "schmid-baltringen-tief-strassenbauer": {
+  "firmaId": "schmid-baltringen",
+  "titel": "Tiefbau- und Straßenbauer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du pflasterst, asphaltierst und baust Straßen, Plätze und Fußgängerzonen. Dabei bedienst du auch schwere Maschinen.",
+  "anforderungen": [
+   "Gute Noten in Mathe und Naturwissenschaften",
+   "Technisches Verständnis",
+   "Handwerkliches Geschick",
+   "Spaß an Arbeit draußen"
+  ],
+  "unterlagen": [
+   "Bewerbungsschreiben",
+   "einfacher Lebenslauf",
+   "letztes oder letzte zwei Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "jederzeit",
+  "bewerbungsUrl": "https://perfekt-bauen.de/kontakt",
+  "quelleUrl": "https://perfekt-bauen.de/karriere/ausbildung/tiefbau",
+  "stand": "2026-12-17"
+ },
+ "schwenk-allmendingen-elektroniker": {
+  "firmaId": "schwenk-allmendingen",
+  "titel": "Elektroniker für Betriebstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept (Jahrgang bitte erfragen)",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du installierst, prüfst und reparierst die elektrischen Anlagen im Zementwerk. Du arbeitest an Schaltschränken, Steuerungen und Sicherheitstechnik.",
+  "anforderungen": [
+   "Gute Mathe- und Physikkenntnisse",
+   "Interesse an Technik und Elektronik",
+   "Sorgfalt und Konzentration",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend – laut Firma offene Plätze in Allmendingen",
+  "bewerbungsUrl": "https://karriere.schwenk.de/de/advertisements/d58cea86ec1a09324364d8110c2570d3adaab1064/apply",
+  "quelleUrl": "https://www.schwenk.de/ausbildungsberuf/elektroniker/",
+  "stand": "2026-12-17"
+ },
+ "schwenk-allmendingen-baustoffpruefer": {
+  "firmaId": "schwenk-allmendingen",
+  "titel": "Baustoffprüfer – Mörtel- und Betontechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept (Jahrgang bitte erfragen)",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du testest im Labor und auf Baustellen, ob Beton und Mörtel gut genug sind. Du mischst Proben, misst und schreibst die Ergebnisse auf.",
+  "anforderungen": [
+   "Technisches und naturwissenschaftliches Verständnis",
+   "Sorgfalt",
+   "Teamfähigkeit",
+   "Belastbarkeit (Hitze, Staub)"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend – laut Firma offene Plätze in Allmendingen",
+  "bewerbungsUrl": "https://karriere.schwenk.de/de/advertisements/d58cea86ec1a09324364d8110c2570d3adaab1064/apply",
+  "quelleUrl": "https://www.schwenk.de/ausbildungsberuf/baustoffpruefer/",
+  "stand": "2026-12-17"
+ },
+ "schwenk-allmendingen-industriemechaniker": {
+  "firmaId": "schwenk-allmendingen",
+  "titel": "Industriemechaniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept (Jahrgang bitte erfragen)",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "nicht angegeben",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du hältst die großen Maschinen im Zementwerk am Laufen. Du baust Teile ein und aus, findest Fehler und reparierst sie.",
+  "anforderungen": [
+   "Handwerkliches Geschick",
+   "Technisches Verständnis",
+   "Räumliches Vorstellungsvermögen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend – laut Firma offene Plätze in Allmendingen",
+  "bewerbungsUrl": "https://karriere.schwenk.de/de/advertisements/d58cea86ec1a09324364d8110c2570d3adaab1064/apply",
+  "quelleUrl": "https://www.schwenk.de/ausbildungsberuf/industriemechaniker/",
+  "stand": "2026-12-17"
+ },
+ "heidelberg-materials-schelklingen-industriemechaniker": {
+  "firmaId": "heidelberg-materials-schelklingen",
+  "titel": "Industriemechaniker/in (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Haupt- oder Realschulabschluss",
+  "gehalt": [
+   1117,
+   1324,
+   1531,
+   1738
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du wartest und reparierst Maschinen im Zementwerk, drehst, fräst und schweißt Teile. Bestnoten sind nicht nötig – Neugier zählt. Dazu 37,5-Stunden-Woche, 30 Urlaubstage und Deutschlandticket.",
+  "anforderungen": [
+   "Interesse an Technik",
+   "Spaß an praktischer Arbeit",
+   "Zuverlässigkeit und Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letztes Schulzeugnis"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://karriere.heidelbergmaterials.com/berufseinstieg/offer/ausbildung-zum-industriemechaniker-/11bfa3b9-6760-47a5-b9d5-91876f703d99?showApplicationForm=true",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-industriemechaniker-in-w-m-d-2027-bei-heidelberg-materials-ag-in-schelklingen-6c4d216b-80bd-470d-9192-58dad30bc130/",
+  "stand": "2026-12-17"
+ },
+ "heidelberg-materials-schelklingen-elektroniker-betriebstechnik": {
+  "firmaId": "heidelberg-materials-schelklingen",
+  "titel": "Elektroniker für Betriebstechnik (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Haupt- oder Realschulabschluss",
+  "gehalt": [
+   1117,
+   1324,
+   1531,
+   1738
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du kümmerst dich um Strom, Schaltschränke und Steuerungen im Zementwerk und behebst Störungen. Vorkenntnisse brauchst du nicht. Bewerben geht schnell, auch per WhatsApp.",
+  "anforderungen": [
+   "Interesse an Technik und Anlagen",
+   "Praktisches Geschick",
+   "Zuverlässigkeit und Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letztes Schulzeugnis"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://karriere.heidelbergmaterials.com/berufseinstieg/offer/ausbildung-zum-elektroniker-fur-bet/8c02e9e0-bb70-4ba8-a18a-cdba5aff1f3b?showApplicationForm=true",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-elektroniker-fuer-betriebstechnik-w-m-d-2026-bei-heidelberg-materials-ag-in-schelklingen-465f5afe-bf0b-455b-999d-5fcc339db28f/",
+  "stand": "2026-12-17"
+ },
+ "autobahn-dornstadt-strassenwaerter": {
+  "firmaId": "autobahn-dornstadt",
+  "titel": "Straßenwärter/in (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss oder Berufsbildungsreife",
+  "gehalt": [
+   1418,
+   1468,
+   1514,
+   null
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du prüfst Autobahnen, Leitplanken und Brücken auf Schäden und reparierst sie. Im Winter räumst du Schnee. Dazu gibt es eine Jahressonderzahlung und eine Abschlussprämie.",
+  "anforderungen": [
+   "Lernbereitschaft und Zuverlässigkeit",
+   "Handwerkliches Geschick",
+   "Körperlich fit für Arbeit draußen",
+   "Ideal: befriedigende Noten in Deutsch, Mathe, Technik"
+  ],
+  "unterlagen": [
+   "Bewerbungsformular",
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse",
+   "weitere Nachweise",
+   "Referenznummer 59316-136332 angeben"
+  ],
+  "deadline": null,
+  "deadlineText": "offen",
+  "bewerbungsUrl": "https://cockpit.as-mediendesign.de/jump1/136102",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/die-autobahn-gmbh-des-bundes-strassenwaerter-dornstadt-477385/",
+  "stand": "2026-12-17"
+ },
+ "elektro-forstner-uttenweiler-elektroniker-egt": {
+  "firmaId": "elektro-forstner-uttenweiler",
+  "titel": "Elektroniker Energie- und Gebäudetechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "nicht angegeben",
+  "gehalt": [
+   1140,
+   1190,
+   1290,
+   1390
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du installierst Strom in Häusern und Firmen, baust Photovoltaik und Smart-Home-Technik ein. Zwei Plätze frei, dazu 30 Urlaubstage, 13. Gehalt und Jobrad.",
+  "anforderungen": [
+   "Interesse an Elektrotechnik",
+   "Handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.e-forstner.com/jobs",
+  "quelleUrl": "https://www.e-forstner.com/jobs",
+  "stand": "2026-12-17"
+ },
+ "baur-gebaeudetechnik-laupheim-elektroniker-egt": {
+  "firmaId": "baur-gebaeudetechnik-laupheim",
+  "titel": "Elektroniker Energie- und Gebäudetechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1140,
+   1190,
+   1290,
+   1390
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust komplexe Anlagen zusammen, verkabelst sie und bringst sie zum Laufen. Dazu gehören Steuerungs- und Lichttechnik. Die Firma sitzt in einem modernen Gebäude in Laupheim.",
+  "anforderungen": [
+   "Interesse an Technik",
+   "Handwerkliches Geschick",
+   "Zuverlässigkeit",
+   "Lernbereitschaft"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207518943-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207518943-S",
+  "stand": "2026-12-17"
+ },
+ "wolfmaier-laupheim-anlagenmechaniker-shk": {
+  "firmaId": "wolfmaier-laupheim",
+  "titel": "Anlagenmechaniker/in SHK (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1140,
+   1240,
+   1340,
+   1440
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Heizungen, Bäder und Lüftungen ein und hilfst bei Sanierungen. Freitagnachmittag ist frei, gute Noten werden mit einer Prämie belohnt und du wirst übernommen.",
+  "anforderungen": [
+   "Ordentlicher Schulabschluss",
+   "Neugier und Kreativität",
+   "Handwerkliches Talent"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://wolfmaier-haustechnik.de/jobs/azubi-anlagenmechaniker-m-w-d/",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207784940-S",
+  "stand": "2026-12-17"
+ },
+ "fundel-laupheim-anlagenmechaniker-shk": {
+  "firmaId": "fundel-laupheim",
+  "titel": "Anlagenmechaniker für SHK (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Mindestens guter Hauptschulabschluss",
+  "gehalt": [
+   1140,
+   1240,
+   1340,
+   1440
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du planst und baust Bäder, Heizungen, Solar- und Lüftungsanlagen. Du startest mit einer kurzen Online-Bewerbung in zwei Schritten.",
+  "anforderungen": [
+   "Logisches Denken",
+   "Handwerkliches Geschick",
+   "Spaß an Mathe und Physik",
+   "Zuverlässigkeit und Pünktlichkeit",
+   "Gute Deutschkenntnisse"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.fundel-sanitaer.de/ausbildung-als-anlagenmechaniker-shk-mwd",
+  "quelleUrl": "https://www.fundel-sanitaer.de/ausbildung-als-anlagenmechaniker-shk-mwd",
+  "stand": "2026-12-17"
+ },
+ "dachbau-muehlen-ehingen-zimmerer": {
+  "firmaId": "dachbau-muehlen-ehingen",
+  "titel": "Zimmerer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Dachstühle, sanierst und dämmst Dächer und montierst Fassaden. Der Betrieb ist direkt in Ehingen, hilft bei Mitfahrgelegenheiten und zahlt auf Wunsch den Autoführerschein.",
+  "anforderungen": [
+   "Hauptschulabschluss",
+   "Spaß an Holz und Arbeit auf dem Dach"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206995055-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206995055-S",
+  "stand": "2026-12-17"
+ },
+ "zimmerei-stoss-allmendingen-zimmerer": {
+  "firmaId": "zimmerei-stoss-allmendingen",
+  "titel": "Zimmerer/Zimmerin (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1122,
+   1351,
+   1610,
+   null
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du baust Dächer, Wände, Decken und Gauben aus Holz. Du lernst Pläne lesen und mit modernen Maschinen arbeiten.",
+  "anforderungen": [
+   "Hauptschulabschluss",
+   "Interesse an Holz"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Schulzeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206646950-S",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206646950-S",
+  "stand": "2026-12-17"
+ },
+ "landratsamt-alb-donau-kreis-ulm-public-management": {
+  "firmaId": "landratsamt-alb-donau-kreis-ulm",
+  "titel": "Public Management (B.A.) – gehobener Verwaltungsdienst (w/m/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Abitur oder Fachhochschulreife",
+  "gehalt": [
+   1548.78,
+   1548.78,
+   1548.78
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst Verwaltung an der Hochschule Ludwigsburg oder Kehl und lernst die Praxis im Landratsamt kennen. Danach arbeitest du als Beamter in einer Behörde, zum Beispiel mit Bürgern, Bescheiden und Personal. Du bekommst von Anfang an Geld als Beamter auf Widerruf.",
+  "anforderungen": [
+   "Abitur oder Fachhochschulreife",
+   "Deutsche oder EU-Staatsangehörigkeit",
+   "gesundheitliche Eignung",
+   "Interesse an Recht und Arbeit mit Menschen"
+  ],
+  "unterlagen": [
+   "Bewerbung über Portal der Hochschule Ludwigsburg (Landratsamt als Wunsch-Ausbildungsstelle wählen)",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": "2027-07-15",
+  "deadlineText": "bis 15.07.2027",
+  "bewerbungsUrl": "https://www.hs-ludwigsburg.de/studium-lehre/bachelor/public-management-bpm/bewerbung",
+  "quelleUrl": "https://alb-donau-kreis.helixjobs.com/_/jobad?prj=100405P40",
+  "stand": "2026-12-17"
+ },
+ "landratsamt-alb-donau-kreis-ulm-vermessung-geoinformatik": {
+  "firmaId": "landratsamt-alb-donau-kreis-ulm",
+  "titel": "Studienbegleitender Bildungsvertrag Vermessung und Geoinformatik (B.Eng.) (w/m/d)",
+  "art": "Duales Studium",
+  "bereich": "Bau",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Hochschulzugangsberechtigung",
+  "gehalt": [
+   1368.26,
+   1418.2,
+   1464.02
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst Vermessung an der Hochschule für Technik Stuttgart und arbeitest in den Ferien beim Vermessungsamt Ulm oder beim Flurneuordnungsamt Ehingen. Du vermisst Grundstücke, Gebäude und Straßen – draußen und am Computer.",
+  "anforderungen": [
+   "gute Mathe- und Technikkenntnisse",
+   "logisches Denken",
+   "Interesse an Recht",
+   "selbstständiges Arbeiten"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung im Portal des Landratsamts",
+   "zusätzlich Bewerbung um Studienplatz an der HFT Stuttgart",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Bewerbung spätestens im Frühjahr 2027)",
+  "bewerbungsUrl": "https://alb-donau-kreis.helixjobs.com/_/jobad?prj=100405P67",
+  "quelleUrl": "https://alb-donau-kreis.helixjobs.com/_/jobad?prj=100405P67",
+  "stand": "2026-12-17"
+ },
+ "stadt-ehingen-erzieher-pia": {
+  "firmaId": "stadt-ehingen",
+  "titel": "Erzieher – praxisintegrierte Ausbildung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss/Fachschulreife plus weitere Voraussetzung (z. B. Berufskolleg Sozialpädagogik, Kinderpfleger, SPA oder (Fach-)Abitur mit 6 Wochen Praxis)",
+  "gehalt": [
+   1490.69,
+   1552.07,
+   1653.38
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest in einer Kita der Stadt Ehingen und gehst 2–3 Tage pro Woche zur Fachschule. Du begleitest Kinder von klein bis Schulalter, spielst, förderst und arbeitest eng mit den Eltern zusammen.",
+  "anforderungen": [
+   "Freude an der Arbeit mit Kindern",
+   "Teamfähigkeit",
+   "Zugangsvoraussetzungen der Fachschule"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.mein-check-in.de/ehingen/position-29832",
+  "quelleUrl": "https://www.mein-check-in.de/ehingen/position-29832",
+  "stand": "2026-12-17"
+ },
+ "stadt-ehingen-sozialpaedagogische-assistenz": {
+  "firmaId": "stadt-ehingen",
+  "titel": "Sozialpädagogische Assistenz – praxisintegrierte Ausbildung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss (Deutsch mind. befriedigend, Schnitt 3,0)",
+  "gehalt": [
+   1437.92,
+   1497.13,
+   1594.38
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst in einem Kindergarten oder in der Krippe der Stadt Ehingen, wie man Kinder betreut und fördert. An drei Tagen pro Woche bist du in der Fachschule. Du kannst dir die Einrichtung selbst aussuchen.",
+  "anforderungen": [
+   "Hauptschulabschluss mit Schnitt 3,0 oder besser",
+   "Freude an Kindern",
+   "Teamarbeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.mein-check-in.de/ehingen/position-180288",
+  "quelleUrl": "https://www.mein-check-in.de/ehingen/position-180288",
+  "stand": "2026-12-17"
+ },
+ "stadt-ehingen-fachangestellter-baederbetriebe": {
+  "firmaId": "stadt-ehingen",
+  "titel": "Fachangestellter für Bäderbetriebe (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (verkürzbar)",
+  "schulabschluss": "guter Hauptschulabschluss oder Mittlere Reife",
+  "gehalt": [
+   1368.26,
+   1418.2,
+   1464.02
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Im Sommer arbeitest du im Erlebnisfreibad Ehingen, im Winter in einem Hallenbad. Du passt auf die Badegäste auf, kontrollierst Technik und Wasserqualität und hältst alles sauber und sicher.",
+  "anforderungen": [
+   "gute Schwimmkenntnisse",
+   "Rettungsschwimmer Silber",
+   "Interesse an Technik",
+   "Verantwortungsbewusstsein"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Rettungsschwimmabzeichen Silber"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.mein-check-in.de/ehingen/position-530659",
+  "quelleUrl": "https://www.mein-check-in.de/ehingen/position-530659",
+  "stand": "2026-12-17"
+ },
+ "stadt-ehingen-public-management": {
+  "firmaId": "stadt-ehingen",
+  "titel": "Public Management (B.A.) – Einführungspraktikum bei der Stadt Ehingen (m/w/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Abitur oder Fachhochschulreife",
+  "gehalt": [
+   1548.78,
+   1548.78,
+   1548.78
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du startest mit einem halben Jahr Praxis im Rathaus Ehingen und studierst dann Verwaltung in Ludwigsburg oder Kehl. Später arbeitest du als Beamter im gehobenen Dienst, z. B. mit Bescheiden und Bürgerberatung.",
+  "anforderungen": [
+   "Abitur oder Fachhochschulreife",
+   "Zulassung der Hochschule Ludwigsburg oder Kehl",
+   "jünger als 32 Jahre",
+   "Deutsche oder EU-Staatsangehörigkeit"
+  ],
+  "unterlagen": [
+   "Bewerbung über Hochschulportal (Stadt Ehingen als Wunschstelle)",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": "2027-07-15",
+  "deadlineText": "bis 15.07.2027",
+  "bewerbungsUrl": "https://www.hs-ludwigsburg.de/studium-lehre/bachelor/public-management-bpm",
+  "quelleUrl": "https://www.mein-check-in.de/ehingen/position-30577",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-pflegefachkraft-klinik": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Pflegefachkraft – Generalistische Pflegeausbildung, Bereich Klinik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "April oder Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss oder Hauptschulabschluss + Ausbildung/Pflegehilfe",
+  "gehalt": [
+   1490,
+   null,
+   1650
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst im Alb-Donau Klinikum in Ehingen, kranke Menschen zu pflegen. Die Schule ist direkt in Ehingen. Du bist auch in Altenpflege, ambulanter Pflege, Kinderklinik und Psychiatrie im Einsatz.",
+  "anforderungen": [
+   "gesundheitliche Eignung",
+   "Empathie",
+   "Bereitschaft zum Schichtdienst",
+   "sorgfältige Arbeitsweise"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Auswahl seit Herbst 2026)",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-f913.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-j913.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-pflegefachkraft-seniorenzentrum": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Pflegefachkraft – Generalistische Pflegeausbildung im Seniorenzentrum (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "April, Aug oder Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss oder Hauptschulabschluss + Ausbildung/Pflegehilfe",
+  "gehalt": [
+   1490,
+   null,
+   1650
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du pflegst ältere Menschen in einem Seniorenzentrum der ADK, z. B. in Ehingen, Erbach, Schelklingen oder Dietenheim. Theorie lernst du an der Pflegeschule in Ehingen oder Ulm.",
+  "anforderungen": [
+   "gesundheitliche Eignung",
+   "Bereitschaft zum Schichtdienst",
+   "sorgfältige Arbeitsweise"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-f914.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-j914.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-pflegefachkraft-ambulant": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Pflegefachkraft – Generalistische Pflegeausbildung, Ambulanter Pflegeservice (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "April, Aug oder Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss oder Hauptschulabschluss + Ausbildung/Pflegehilfe",
+  "gehalt": [
+   1490,
+   null,
+   1650
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du fährst zu Menschen nach Hause und pflegst sie dort – Standorte u. a. Ehingen, Blaubeuren und Blaustein. Die ADK hilft dir sogar beim Führerschein.",
+  "anforderungen": [
+   "gesundheitliche Eignung",
+   "Bereitschaft zum Schichtdienst",
+   "Führerschein B wünschenswert"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-f924.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Pflegefachkraft-Generalistische-Pflegeausbildun-de-j924.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-altenpflegehilfe": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Altenpflegehilfe (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "Aug 2027",
+  "dauer": "1 Jahr",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1490
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "In nur einem Jahr lernst du, Pflegefachkräfte im Seniorenzentrum zu unterstützen. Du hilfst älteren Menschen im Alltag, z. B. beim Essen, Bewegen und bei der Hygiene. Danach kannst du die große Pflegeausbildung anhängen.",
+  "anforderungen": [
+   "Freude am Umgang mit älteren Menschen",
+   "Deutschförderung möglich"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-zur-Altenpflegehilfe-mwd-Start-2027-de-f916.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-zur-Altenpflegehilfe-mwd-Start-2027-de-j916.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-mfa": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Medizinische Fachangestellte (MFA) (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife oder guter Hauptschulabschluss",
+  "gehalt": [
+   1050,
+   null,
+   1250
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest in einer Arztpraxis (MVZ) in Ehingen, Munderkingen oder Langenau. Du betreust Patienten, machst Termine, hilfst bei Untersuchungen und erledigst Büroarbeit.",
+  "anforderungen": [
+   "gesundheitliche Eignung",
+   "sorgfältig und konzentriert"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-MFAMedizinische-Fachangestellte-mwd-Start-2027-de-f941.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-MFAMedizinische-Fachangestellte-mwd-Start-2027-de-j941.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-mtf": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Medizinische/r Technologe/in für Funktionsdiagnostik (MTF) (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss",
+  "gehalt": [
+   1365,
+   null,
+   1520
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du bedienst medizinische Geräte, z. B. für Herz-, Lungen- oder Nerven-Untersuchungen. Du bereitest Patienten vor und wertest die Messungen aus – in Ehingen oder Blaubeuren.",
+  "anforderungen": [
+   "Realschulabschluss",
+   "technisches Verständnis",
+   "Englischkenntnisse",
+   "sorgfältige Arbeitsweise"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-MTF-Medizinische-Technologen-fuer-Funktionsdiag-de-f920.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-MTF-Medizinische-Technologen-fuer-Funktionsdiag-de-j920.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-fachkraft-hauswirtschaft": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Fachkraft für Hauswirtschaft (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Gastro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlerer Schulabschluss oder Hauptschulabschluss + 2-jährige Ausbildung",
+  "gehalt": [
+   1365,
+   null,
+   1525
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du sorgst in einem Seniorenzentrum dafür, dass alles läuft: Kochen, Wäsche, Sauberkeit und Hygiene. Standorte sind u. a. Erbach, Blaustein und Dietenheim.",
+  "anforderungen": [
+   "Interesse an Hauswirtschaft",
+   "gesundheitliche Eignung",
+   "gute Umgangsformen"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Fachkraft-fuer-Hauswirtschaft-mwd-Start-2027-de-f915.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Fachkraft-fuer-Hauswirtschaft-mwd-Start-2027-de-j915.html",
+  "stand": "2026-12-17"
+ },
+ "adk-gmbh-ehingen-fachinformatiker-systemintegration": {
+  "firmaId": "adk-gmbh-ehingen",
+  "titel": "Fachinformatiker für Systemintegration (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "IT",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "guter Realschulabschluss oder höher",
+  "gehalt": [
+   1360,
+   null,
+   1460
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du kümmerst dich um Computer, Netzwerke und Server im Klinikum Ehingen. Du hilfst Kollegen bei IT-Problemen und richtest neue Systeme ein. Bei Abschluss gibt es 400 € Prämie.",
+  "anforderungen": [
+   "gute Noten in Mathe, Informatik und Englisch"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Fachinformatiker-fuer-Systemintegrationmwd-Star-de-f922.html",
+  "quelleUrl": "https://www.adk-gmbh.de/stellenangebote/Ausbildung-Fachinformatiker-fuer-Systemintegrationmwd-Star-de-j922.html",
+  "stand": "2026-12-17"
+ },
+ "uniklinik-ulm-pflegefachperson": {
+  "firmaId": "uniklinik-ulm",
+  "titel": "Pflegefachperson (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "April oder Okt 2027",
+  "dauer": "3 Jahre (Teilzeit 4 Jahre)",
+  "schulabschluss": "Mittlerer Bildungsabschluss oder Hauptschulabschluss + 1-jährige Pflegehilfe",
+  "gehalt": [
+   1752,
+   1813,
+   1909
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du pflegst Patienten im großen Uniklinikum Ulm, gibst Medikamente, versorgst Wunden und hilfst bei Untersuchungen. Es gibt auch eine Teilzeit-Variante. Die Bezahlung ist eine der besten in der Region.",
+  "anforderungen": [
+   "mind. 16 Jahre",
+   "Empathie und Belastbarkeit",
+   "Schicht- und Wochenenddienst"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Schulabschlusszeugnis",
+   "Nachweise über Praktika"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (frühestens 1 Jahr vor Start)",
+  "bewerbungsUrl": "https://uniklinik-ulm-akademie.de/LS/2046671419/OBS/UebersichtBenutzerdefiniert?wss_1=esGrid_ObsUebersicht&wss_1_anzahl=50&linktype=menue",
+  "quelleUrl": "https://www.akademie.uniklinik-ulm.de/ausbildung/pflege.html",
+  "stand": "2026-12-17"
+ },
+ "uniklinik-ulm-pflegehilfe": {
+  "firmaId": "uniklinik-ulm",
+  "titel": "Pflegehilfe (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "März oder Sept 2027",
+  "dauer": "1 Jahr",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1737
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "In einem Jahr lernst du die Grundpflege von Patienten und unterstützt die Pflegefachkräfte. Guter Einstieg – danach kannst du die 3-jährige Pflegeausbildung machen.",
+  "anforderungen": [
+   "Hauptschulabschluss",
+   "gesundheitliche Eignung"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Schulabschlusszeugnis",
+   "Nachweise über Praktika"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (ganzjährig)",
+  "bewerbungsUrl": "https://uniklinik-ulm-akademie.de/LS/2046671411/KIP?wss_1=esGrid_KipUebersicht&wss_1_anzahl=10&wss_1_sort=asc---Kursdauer%20von",
+  "quelleUrl": "https://www.akademie.uniklinik-ulm.de/ausbildung/pflegehilfe.html",
+  "stand": "2026-12-17"
+ },
+ "uniklinik-ulm-ota": {
+  "firmaId": "uniklinik-ulm",
+  "titel": "Operationstechnische Assistenz (OTA) (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "Okt 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlerer Bildungsabschluss, Fachhochschulreife oder Abitur",
+  "gehalt": [
+   1752,
+   1813,
+   1909
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest im OP-Saal: Du reichst Instrumente, bereitest Operationen vor und kümmerst dich um Hygiene und Sterilität. Ein spannender Job mitten im Geschehen.",
+  "anforderungen": [
+   "mind. 17 Jahre",
+   "gesundheitliche Eignung"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Schulabschlusszeugnis (Deutsch, Englisch, Mathe, Bio, Chemie, Physik, GK)",
+   "Nachweise über Praktika"
+  ],
+  "deadline": "2027-02-28",
+  "deadlineText": "bis 28.02.2027",
+  "bewerbungsUrl": "https://uniklinik-ulm-akademie.de/LS/2046671428/OBS/UebersichtBenutzerdefiniert?wss_1=esGrid_ObsUebersicht&wss_1_anzahl=50&linktype=menue",
+  "quelleUrl": "https://www.akademie.uniklinik-ulm.de/ausbildung/ota.html",
+  "stand": "2026-12-17"
+ },
+ "uniklinik-ulm-ata": {
+  "firmaId": "uniklinik-ulm",
+  "titel": "Anästhesietechnische Assistenz (ATA) (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Gesundheit",
+  "beginn": "Okt 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlerer Bildungsabschluss, Fachhochschulreife oder Abitur",
+  "gehalt": [
+   1752,
+   1813,
+   1909
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du hilfst den Narkoseärzten vor, während und nach einer Operation. Du bereitest Geräte und Medikamente vor und überwachst Atmung und Kreislauf der Patienten.",
+  "anforderungen": [
+   "mind. 17 Jahre",
+   "gesundheitliche Eignung"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Schulabschlusszeugnis",
+   "Nachweise über Praktika"
+  ],
+  "deadline": "2027-02-28",
+  "deadlineText": "bis 28.02.2027",
+  "bewerbungsUrl": "https://uniklinik-ulm-akademie.de/LS/2046671423/OBS/Information/02cfb188-0600-4da6-ba83-1c4895bcc83c?wss_1=esGrid_ObsUebersicht&wss_1_anzahl=50",
+  "quelleUrl": "https://www.akademie.uniklinik-ulm.de/ausbildung/ata.html",
+  "stand": "2026-12-17"
+ },
+ "uniklinik-ulm-mt-labor": {
+  "firmaId": "uniklinik-ulm",
+  "titel": "Medizinische/r Technologe/in für Laboratoriumsanalytik (MTL) (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlerer Bildungsabschluss, Fachhochschulreife oder Abitur",
+  "gehalt": [
+   1480.24,
+   1540.3,
+   1637.03
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du untersuchst im Labor Blut, Urin und Gewebe von Patienten. Deine Ergebnisse helfen den Ärzten, Krankheiten zu erkennen. Ideal, wenn du Bio und Chemie magst.",
+  "anforderungen": [
+   "gesundheitliche Eignung",
+   "Interesse an Naturwissenschaften"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Schulabschlusszeugnis",
+   "Nachweise über Praktika"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (bis alle Plätze vergeben sind)",
+  "bewerbungsUrl": "https://uniklinik-ulm-akademie.de/LS/2046671426/OBS/UebersichtBenutzerdefiniert?wss_1=esGrid_ObsUebersicht&wss_1_anzahl=50&linktype=menue",
+  "quelleUrl": "https://www.akademie.uniklinik-ulm.de/ausbildung/mt-labor.html",
+  "stand": "2026-12-17"
+ },
+ "seeberger-ulm-suesswarentechnologe": {
+  "firmaId": "seeberger-ulm",
+  "titel": "Süßwarentechnologe (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Labor",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife oder guter Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du stellst Leckereien aus Nüssen, Früchten, Schokolade und Zucker her. Du dosierst Zutaten, prüfst die Qualität und kümmerst dich um die Maschinen.",
+  "anforderungen": [
+   "Interesse an Lebensmitteln und Technik",
+   "Hygienebewusstsein",
+   "Sorgfalt und Zuverlässigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61030/apply",
+  "quelleUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61030/ausbildung-suwarentechnologe-mwd-start-2027",
+  "stand": "2026-12-17"
+ },
+ "seeberger-ulm-mechatroniker": {
+  "firmaId": "seeberger-ulm",
+  "titel": "Mechatroniker (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Mittlere Reife mit guten Mathe-Kenntnissen",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du baust, wartest und reparierst die Maschinen und Verpackungsanlagen in der Produktion. Am Anfang lernst du in der Werkstatt die Grundlagen von Metall und Elektrotechnik.",
+  "anforderungen": [
+   "gute Mathekenntnisse",
+   "technisches Verständnis",
+   "handwerkliches Geschick"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61029/apply",
+  "quelleUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61029/ausbildung-mechatroniker-mwd-start-2027",
+  "stand": "2026-12-17"
+ },
+ "seeberger-ulm-elektroniker-betriebstechnik": {
+  "firmaId": "seeberger-ulm",
+  "titel": "Elektroniker für Betriebstechnik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Elektro",
+  "beginn": "Sept 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "sehr guter Hauptschulabschluss mit guten Mathe-Kenntnissen",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du sorgst dafür, dass Strom, Steuerungen und Maschinen in der Produktion funktionieren. Du montierst, wartest und reparierst elektrische Anlagen.",
+  "anforderungen": [
+   "gutes Mathe- und Technikverständnis",
+   "handwerkliches Geschick",
+   "logisches Denken"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61027/apply",
+  "quelleUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61027/ausbildung-elektroniker-fur-betriebstechnik-mwd-start-2027",
+  "stand": "2026-12-17"
+ },
+ "seeberger-ulm-maschinen-anlagenfuehrer": {
+  "firmaId": "seeberger-ulm",
+  "titel": "Maschinen- und Anlagenführer (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Metall",
+  "beginn": "Sept 2027",
+  "dauer": "2 Jahre",
+  "schulabschluss": "guter Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du richtest Verpackungsmaschinen ein, bedienst sie und überwachst die Produktion. Du achtest darauf, dass die Qualität stimmt und alles rund läuft.",
+  "anforderungen": [
+   "Zahlen- und Technikverständnis",
+   "handwerkliches Geschick",
+   "körperliche Belastbarkeit",
+   "Hygieneverständnis"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61028/apply",
+  "quelleUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61028/ausbildung-maschinen-und-anlagenfuhrer-mwd-start-2027",
+  "stand": "2026-12-17"
+ },
+ "seeberger-ulm-fachkraft-lagerlogistik": {
+  "firmaId": "seeberger-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "guter Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du sorgst dafür, dass die Waren zur richtigen Zeit am richtigen Ort sind – vom Wareneingang über das Lager bis zum Versand. Du kommissionierst, prüfst Bestände und lernst auch Büroarbeit.",
+  "anforderungen": [
+   "Zahlenverständnis",
+   "körperliche Belastbarkeit",
+   "Zuverlässigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61032/ausbildung-als-fachkraft-fur-lagerlogistik-mwd",
+  "quelleUrl": "https://seeberger.dvinci.de/de/p/2024/jobs/61032/ausbildung-als-fachkraft-fur-lagerlogistik-mwd",
+  "stand": "2026-12-17"
+ },
+ "axians-infoma-ulm-fachinformatiker-anwendungsentwicklung": {
+  "firmaId": "axians-infoma-ulm",
+  "titel": "Fachinformatiker Anwendungsentwicklung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "IT",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife (gute Noten) oder Hochschulreife",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst programmieren und arbeitest an echter Software mit, die Städte und Gemeinden nutzen. Du planst, entwickelst und testest Programme im Team.",
+  "anforderungen": [
+   "Deutsch auf C1-Niveau",
+   "gute Englischkenntnisse",
+   "Begeisterung für Computer",
+   "logisches Denken"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=68764455",
+  "quelleUrl": "https://goausbildung.com/jobs/axians-infoma-gmbh-3eecd025/ausbildung-fachinformatiker-mwd-anwendungsentwicklung-621d9633",
+  "stand": "2026-12-17"
+ },
+ "axians-infoma-ulm-kaufmann-digitalisierungsmanagement": {
+  "firmaId": "axians-infoma-ulm",
+  "titel": "Kaufmann/-frau für Digitalisierungsmanagement (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "IT",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "guter Realschulabschluss oder (Fach-)Abitur",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du verbindest Technik und Kunden: Du findest heraus, was Kunden brauchen, testest neue Funktionen und hilfst, Software-Produkte weiterzuentwickeln.",
+  "anforderungen": [
+   "Deutsch auf C1-Niveau",
+   "gute Englischkenntnisse",
+   "Interesse an Technik",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=68768100",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-kaufmann-frau-fuer-digitalisierungsmanagement-m-w-d-bei-axians-in-ulm-005f72f3-1cb4-45f1-b45b-acb9a09598f6/",
+  "stand": "2026-12-17"
+ },
+ "axians-infoma-ulm-duales-studium-wirtschaftsinformatik": {
+  "firmaId": "axians-infoma-ulm",
+  "titel": "Duales Studium Wirtschaftsinformatik (w/m/d)",
+  "art": "Duales Studium",
+  "bereich": "IT",
+  "beginn": "Okt 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Abitur oder Fachhochschulreife (+ DHBW-Eignungstest)",
+  "gehalt": null,
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst an der DHBW Heidenheim und arbeitest in den Praxisphasen bei Axians in Ulm. Du lernst, IT-Projekte zu planen und Software zu entwickeln.",
+  "anforderungen": [
+   "Interesse an IT und Wirtschaft",
+   "gute Deutsch- und Englischkenntnisse",
+   "logisches Denken"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=67374500",
+  "quelleUrl": "https://www.ausbildung.de/stellen/duales-studium-wirtschaftsinformatik-fuer-2027-w-m-d-bei-axians-in-ulm-0c2cc1cc-4998-43c0-973e-df304c135844/",
+  "stand": "2026-12-17"
+ },
+ "zoll-ulm-beamter-mittlerer-dienst": {
+  "firmaId": "zoll-ulm",
+  "titel": "Beamter/Beamtin Zoll – mittlerer Dienst (m/w/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2028",
+  "dauer": "2 Jahre",
+  "schulabschluss": "Realschulabschluss oder Hauptschulabschluss + 2-jährige Ausbildung",
+  "gehalt": [
+   1473,
+   1473
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst beim Hauptzollamt Ulm, Waren zu kontrollieren und Zollanmeldungen zu bearbeiten. Du trägst Uniform und bist ab dem ersten Tag Beamter. Achtung: Dieser Jahrgang startet erst 2028.",
+  "anforderungen": [
+   "Deutsche/EU-Staatsangehörigkeit",
+   "Deutsches Sportabzeichen (bis 15. Mai des Einstellungsjahres)",
+   "keine Vorstrafen",
+   "Bereitschaft zu Uniform, Waffe und Schichtdienst"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung auf zoll-karriere.de",
+   "Lebenslauf",
+   "Zeugnisse",
+   "Sportabzeichen"
+  ],
+  "deadline": "2027-10-15",
+  "deadlineText": "bis 15.10.2027",
+  "bewerbungsUrl": "https://www.zoll-karriere.de/KP/DE/Bewerben_beim_zoll.html#425094",
+  "quelleUrl": "https://ausbildung.de/stellen/ausbildung-beamter-beamtin-zoll-mittlerer-dienst-m-w-d-bei-zoll-in-ulm-5a07aa21-8cbd-47b4-96fc-08ed426d8a6b",
+  "stand": "2026-12-17"
+ },
+ "zoll-ulm-duales-studium-gehobener-dienst": {
+  "firmaId": "zoll-ulm",
+  "titel": "Duales Studium Zoll – gehobener Dienst (Bachelor of Laws) (m/w/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "März 2028",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Abitur oder Fachabitur",
+  "gehalt": [
+   1744,
+   1744,
+   1744
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst Recht und Zoll in Münster und arbeitest in den Praxisphasen beim Hauptzollamt Ulm. Später übernimmst du Kontrollen, Ermittlungen und Sachbearbeitung.",
+  "anforderungen": [
+   "Abitur/Fachabitur",
+   "Deutsches Sportabzeichen",
+   "keine Vorstrafen",
+   "Fitness und Belastbarkeit"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung auf zoll-karriere.de",
+   "Lebenslauf",
+   "Zeugnisse",
+   "Sportabzeichen"
+  ],
+  "deadline": "2027-04-15",
+  "deadlineText": "bis 15.04.2027",
+  "bewerbungsUrl": "https://www.zoll-karriere.de/KP/DE/Bewerben_beim_zoll.html#425094",
+  "quelleUrl": "https://www.ausbildung.de/stellen/duales-studium-beamter-beamtin-zoll-gehobener-dienst-m-w-d-bei-zoll-in-ulm-c0b53d98-9296-473f-a3d8-f7a7020b6a31/",
+  "stand": "2026-12-17"
+ },
+ "polizei-bw-biberach-mittlerer-polizeivollzugsdienst": {
+  "firmaId": "polizei-bw-biberach",
+  "titel": "Ausbildung mittlerer Polizeivollzugsdienst (m/w/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "30 Monate",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1500,
+   1560,
+   1630
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du wirst Polizist und lernst am Polizei-Institut in Biberach. Danach bist du z. B. auf Streife, bei der Verkehrspolizei oder bei Einsätzen dabei. Du verdienst von Anfang an Geld als Beamter.",
+  "anforderungen": [
+   "Mittlere Reife oder höher",
+   "16,5 bis 32 Jahre am Einstellungstag",
+   "Führerschein Klasse B (Ausnahmen möglich)",
+   "Sporttest und Eignungstest"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung auf bewerbung.polizei-bw.de",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": "2027-01-31",
+  "deadlineText": "bis 31.01.2027",
+  "bewerbungsUrl": "https://bewerbung.polizei-bw.de",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ab-01-09-2026-ausbildung-zum-mittleren-polizeivollzugsdienst-m-w-d-bei-polizei-baden-wuerttemberg-in-biberach-an-der-riss-05cd4e15-34b9-4cd5-83a6-9236667694fa/",
+  "stand": "2026-12-17"
+ },
+ "aok-ulm-biberach-sozialversicherungsfachangestellte": {
+  "firmaId": "aok-ulm-biberach",
+  "titel": "Sozialversicherungsfachangestellte/r – 3-jährig (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "gute Mittlere Reife",
+  "gehalt": [
+   1289,
+   1390,
+   1502
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du berätst Kunden der Krankenkasse zu Gesundheit und Versicherung, z. B. im Kundencenter Ehingen. Du lernst die Regeln der Sozialversicherung und arbeitest viel mit Menschen.",
+  "anforderungen": [
+   "gute Mittlere Reife",
+   "Kommunikationsstärke",
+   "Teamfähigkeit",
+   "Servicedenken"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Nachweise über Praktika/Ehrenamt"
+  ],
+  "deadline": "2027-05-31",
+  "deadlineText": "bis 31.05.2027",
+  "bewerbungsUrl": "https://emea8.recruitmentplatform.com/apply-app/pages/application-form?jobId=PHDFK026203F3VBQB8N7VQW6R-203551&langCode=de_DE",
+  "quelleUrl": "https://www.aok.de/karriere/stellenangebote/ausbildung-zum-sozialversicherungsfachangestellten-3-jahrig-mittlere-reife-mwd-aokbw09818/",
+  "stand": "2026-12-17"
+ },
+ "aok-ulm-biberach-betriebswirt-health-care-management": {
+  "firmaId": "aok-ulm-biberach",
+  "titel": "AOK-Betriebswirt mit Bachelor Health Care Management (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "4 Jahre",
+  "schulabschluss": "Abitur oder Fachhochschulreife",
+  "gehalt": [
+   1289,
+   1390,
+   3524,
+   3712
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du machst erst die Ausbildung zum Sozialversicherungsfachangestellten und studierst dann nebenbei an der FOM-Hochschule. Ab dem 3. Jahr verdienst du schon deutlich mehr.",
+  "anforderungen": [
+   "Abitur oder Fachhochschulreife",
+   "Kommunikationsstärke",
+   "Interesse am Gesundheitswesen"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Nachweise über Praktika/Ehrenamt"
+  ],
+  "deadline": "2027-05-31",
+  "deadlineText": "bis 31.05.2027",
+  "bewerbungsUrl": "https://emea8.recruitmentplatform.com/apply-app/pages/application-form?jobId=PHDFK026203F3VBQB8N7VQW6R-203584&langCode=de_DE",
+  "quelleUrl": "https://www.aok.de/karriere/stellenangebote/aok-betriebswirt-mit-bachelor-andquothealth-care-managementandquot-mwd-aokbw09821/",
+  "stand": "2026-12-17"
+ },
+ "finanzamt-ehingen-finanzwirt": {
+  "firmaId": "finanzamt-ehingen",
+  "titel": "Finanzwirt/in – mittlerer Dienst (m/w/d)",
+  "art": "Beamtenausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "2 Jahre",
+  "schulabschluss": "Mittlere Reife oder vergleichbar",
+  "gehalt": [
+   1550,
+   1550
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst im Finanzamt Ehingen, Steuererklärungen zu prüfen und Bürger zu beraten. Die Ausbildung dauert nur 2 Jahre und du bist von Anfang an Beamter.",
+  "anforderungen": [
+   "Mittlere Reife",
+   "Interesse an Zahlen und Recht"
+  ],
+  "unterlagen": [
+   "Online-Bewerbung",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://fm.baden-wuerttemberg.de/de/amtlich-was-bewegen",
+  "quelleUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207042311-S",
+  "stand": "2026-12-17"
+ },
+ "stadt-blaubeuren-erzieher-pia": {
+  "firmaId": "stadt-blaubeuren",
+  "titel": "Praxisintegrierte Ausbildung (PIA) zum Erzieher (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1415.69,
+   1477.07,
+   1578.38
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest in einer Kita in Blaubeuren und lernst gleichzeitig an der Fachschule. Du planst Spiele, Projekte und Ausflüge und begleitest Kinder in ihrer Entwicklung.",
+  "anforderungen": [
+   "Mittlere Reife",
+   "Freude an Kindern",
+   "Einfühlungsvermögen",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.b-ite.com/jobposting/213ad03b30a81222ee687ecad9353ac2397ce13c0?ref=homepage",
+  "quelleUrl": "https://www.ausbildung.de/stellen/praxisintegrierte-ausbildung-pia-zum-erzieher-m-w-d-bei-stadt-blaubeuren-in-blaubeuren-f86953a9-ec23-461d-a1df-4fa62af56d96/",
+  "stand": "2026-12-17"
+ },
+ "stadt-blaubeuren-sozialpaedagogische-assistenz": {
+  "firmaId": "stadt-blaubeuren",
+  "titel": "Praxisintegrierte Ausbildung zur Sozialpädagogischen Assistenz (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Öffentlich",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1290.24,
+   1350.3,
+   1447.03
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Mit Hauptschulabschluss in die Kita: Du betreust Kinder in Blaubeuren, gestaltest den Alltag mit und lernst an der Fachschule. Teilzeit ist möglich.",
+  "anforderungen": [
+   "Hauptschulabschluss",
+   "Freude an Kindern",
+   "Flexibilität",
+   "Teamfähigkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.b-ite.com/jobposting/d410614c3c7695ad7a6e120e45aef09140b2bd8c0?ref=homepage",
+  "quelleUrl": "https://www.ausbildung.de/stellen/praxisintegrierte-ausbildung-zur-sozialpaedagogischen-assistenz-m-w-d-bei-stadt-blaubeuren-in-blaubeuren-a711f113-eaf6-4d68-ac34-5f0c9616cc04/",
+  "stand": "2026-12-17"
+ },
+ "stadt-blaubeuren-duales-studium-kindheitspaedagogik": {
+  "firmaId": "stadt-blaubeuren",
+  "titel": "Duales Studium Kindheitspädagogik (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Öffentlich",
+  "beginn": "Okt 2027",
+  "dauer": "3,5 Jahre",
+  "schulabschluss": "Abitur",
+  "gehalt": [
+   1293.26,
+   1343.2,
+   1369.02,
+   1452.59
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst Kindheitspädagogik an der IU und arbeitest parallel in einer Kita in Blaubeuren. Studiengebühren werden nicht übernommen.",
+  "anforderungen": [
+   "Abitur",
+   "Freude an Kindern",
+   "Belastbarkeit"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "Zeugnisse",
+   "zusätzlich Bewerbung bei der IU"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.b-ite.com/jobposting/11728c40506dc080ef62a1636a31f352f00a8fe50?ref=homepage",
+  "quelleUrl": "https://www.ausbildung.de/stellen/duales-studium-kindheitspaedagogik-m-w-d-bei-stadt-blaubeuren-in-blaubeuren-00a2c646-ca0e-49d6-a147-13b29ac788b5/",
+  "stand": "2026-12-17"
+ },
+ "vr-bank-alb-blau-donau-ehingen-bankkaufmann": {
+  "firmaId": "vr-bank-alb-blau-donau-ehingen",
+  "titel": "Bankkaufmann/-frau (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2,5 Jahre",
+  "schulabschluss": "Mittlere Reife oder (Fach-)Abitur",
+  "gehalt": [
+   1443,
+   1504,
+   1576
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du berätst Kunden rund ums Geld: Sparen, Kredite, Versicherungen. Du lernst die Bank von innen kennen und gehst auf Seminare. Die Ausbildung kann auf 2 Jahre verkürzt werden.",
+  "anforderungen": [
+   "Spaß am Umgang mit Menschen",
+   "kundenorientiert und teamfähig",
+   "Interesse an Wirtschaft"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://vr.mein-check-in.de/rb-ehingen-hochstraess?position=4582&forward=1",
+  "quelleUrl": "https://www.vr.de/karriere/jobs/bankkaufmann-frau-m-w-d-ausbildungsbeginn-01092027-vr-bank-alb-blau-donau-eg-3eWtxs.html",
+  "stand": "2026-12-17"
+ },
+ "vr-bank-alb-blau-donau-ehingen-bankkaufmann-zq": {
+  "firmaId": "vr-bank-alb-blau-donau-ehingen",
+  "titel": "Bankkaufmann/-frau mit Zusatzqualifikation Privates Vermögensmanagement (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2 Jahre",
+  "schulabschluss": "Abitur oder Fachhochschulreife",
+  "gehalt": [
+   1504,
+   1576
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Bankausbildung für Leute mit Abi oder Fachabi. Du arbeitest in Filialen und Abteilungen und lernst Konten, Kredite und Geldanlage. Dazu gibt es eine Extra-Qualifikation für Vermögensberatung.",
+  "anforderungen": [
+   "gute Auffassungsgabe",
+   "kommunikationsstark",
+   "Engagement"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://vr.mein-check-in.de/rb-ehingen-hochstraess?position=6085&forward=1",
+  "quelleUrl": "https://www.vr.de/karriere/jobs/bankkauffrau-mann-mit-zusatzqualifikation-privates-vermoegensmanagement-m-w-d-ausbildungsbeginn-01092027-vr-bank-alb-blau-donau-eg-ip78Uo.html",
+  "stand": "2026-12-17"
+ },
+ "sparkasse-ulm-bankkaufmann": {
+  "firmaId": "sparkasse-ulm",
+  "titel": "Bankkaufmann/-frau (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2,5 Jahre",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1343,
+   1389,
+   1453
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst Konten, Kredite, Geldanlage und digitale Bankangebote kennen. Du berätst Kunden und arbeitest in verschiedenen Filialen und Abteilungen. Berufsschule ist in Ulm.",
+  "anforderungen": [
+   "kommunikativ und offen",
+   "Interesse an Finanzen",
+   "Eigeninitiative und Teamgeist"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letztes Schulzeugnis",
+   "vorletztes Zeugnis (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-047.html",
+  "quelleUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-047.html",
+  "stand": "2026-12-17"
+ },
+ "sparkasse-ulm-bankkaufmann-zq": {
+  "firmaId": "sparkasse-ulm",
+  "titel": "Bankkaufmann/-frau mit Zusatzqualifikation Privates Vermögensmanagement (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2 Jahre",
+  "schulabschluss": "(Fach-)Abitur empfohlen",
+  "gehalt": [
+   1343,
+   1389
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Verkürzte Bankausbildung, ideal mit Abi oder Fachabi. Du lernst alles rund um Konten, Kredite und Geldanlage und bekommst eine Zusatzqualifikation in Vermögensberatung.",
+  "anforderungen": [
+   "kommunikativ und offen",
+   "Interesse an Finanzen",
+   "Eigeninitiative und Teamgeist"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letztes Schulzeugnis"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-048.html",
+  "quelleUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-048.html",
+  "stand": "2026-12-17"
+ },
+ "sparkasse-ulm-bwl-bank": {
+  "firmaId": "sparkasse-ulm",
+  "titel": "Duales Studium BWL-Bank (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (6 Semester)",
+  "schulabschluss": "gutes Abitur oder Fachhochschulreife (mit DHBW-Eignungstest)",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du studierst BWL mit Schwerpunkt Bank an der DHBW Ravensburg oder Heidenheim. In den Praxisphasen arbeitest du bei der Sparkasse Ulm und berätst Kunden.",
+  "anforderungen": [
+   "Zahlenverständnis",
+   "strukturiertes Denken",
+   "kommunikativ"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letztes Schulzeugnis"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-053.html",
+  "quelleUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-053.html",
+  "stand": "2026-12-17"
+ },
+ "commerzbank-ulm-bankkaufmann": {
+  "firmaId": "commerzbank-ulm",
+  "titel": "Bankkaufmann/-frau im Privat- und Unternehmerkundengeschäft (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife oder höher",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du berätst Kunden zu Konto, Sparen und Finanzierung, vor Ort, am Telefon oder per Video. Du arbeitest viel mit digitalen Tools. Bezahlt wird nach Tarif der privaten Banken plus Bonus.",
+  "anforderungen": [
+   "Interesse an Finanzen (Vorwissen nicht nötig)",
+   "Spaß an Kundenkontakt",
+   "zuverlässig und lernbereit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.commerzbank.com/index.php?ac=apply&q=ca35983d8d9f58d43fd4cb8bd8f3a837bbdb3898",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-bankkauffrau-bankkaufmann-im-privat-und-unternehmerkundengeschaeft-2027-bei-commerzbank-ag-in-ulm-832ff6f9-94b8-4f8e-bd49-abc81ef57cd6/",
+  "stand": "2026-12-17"
+ },
+ "sparda-bank-ulm-bankkaufmann": {
+  "firmaId": "sparda-bank-ulm",
+  "titel": "Bankkaufmann/-frau mit Option Zusatzqualifikation (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "2,5 Jahre (mit Abi 2 Jahre)",
+  "schulabschluss": "Mittlere Reife (mind. Note 3 in Deutsch und Mathe) oder Fachhochschulreife",
+  "gehalt": [
+   1430,
+   1480,
+   1540
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst verschiedene Bereiche der Bank kennen und führst schnell eigene Kundengespräche. Mit Abi kannst du zusätzlich Finanzassistent/in werden.",
+  "anforderungen": [
+   "offen und kontaktfreudig",
+   "teamfähig",
+   "kann Dinge gut erklären"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (nur online)",
+  "bewerbungsUrl": "https://www.sparda-bw.de/unternehmen/jobs-karriere/karriere/ausbildung",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-bankkaufmann-frau-mit-option-auf-die-zusatzqualifikation-privates-vermoegensmanagement-finanzassistenten-in-bei-sparda-bank-baden-wuerttemberg-eg-in-ulm-6f8ad591-31fe-482a-9f6c-6550eb5c550e/",
+  "stand": "2026-12-17"
+ },
+ "r-und-v-ehingen-kaufmann-versicherungen": {
+  "firmaId": "r-und-v-ehingen",
+  "titel": "Kaufmann/-frau für Versicherungen und Finanzanlagen – Bankenvertrieb (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Büro",
+  "beginn": "Aug 2027",
+  "dauer": "2,5 Jahre",
+  "schulabschluss": "Realschulabschluss oder (Fach-)Abitur",
+  "gehalt": [
+   1455,
+   1532,
+   1620
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest im Team in Filialen der Volks- und Raiffeisenbanken. Du lernst Versicherungen und Geldanlagen kennen und bereitest Beratungen vor. Dazu gibt es Urlaubs- und Weihnachtsgeld.",
+  "anforderungen": [
+   "Interesse an Beratung und Wirtschaft",
+   "Lernbereitschaft",
+   "Führerschein zum Ausbildungsstart"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Anschreiben (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.smartrecruiters.com/RVAllgemeineVersicherungenAG/744000139966703-ausbildung-zum-kaufmann-fur-versicherungen-und-finanzanlagen-bankenvertrieb-m-w-d-?oga=true",
+  "quelleUrl": "https://www.ruv.de/karriere/stellenanzeigen/ref3533o-ausbildung-zum-kaufmann-fuer-versicherungen-und-finanzanlagen-bankenvertrieb-ehingen-donau",
+  "stand": "2026-12-17"
+ },
+ "r-und-v-ehingen-duales-studium": {
+  "firmaId": "r-und-v-ehingen",
+  "titel": "Duales Studium BWL – Risk and Insurance Management (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Büro",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "(Fach-)Abitur mit guter Mathenote",
+  "gehalt": [
+   1532,
+   1620,
+   1748
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du studierst an der DHBW Heidenheim oder Stuttgart. In der Praxis arbeitest du in Bankfilialen rund um Ehingen und berätst zu Versicherungen und Geldanlage.",
+  "anforderungen": [
+   "gute Mathenote",
+   "Interesse an Beratung",
+   "Führerschein zum Start"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "Anschreiben (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.smartrecruiters.com/RVAllgemeineVersicherungenAG/744000139968428-duales-studium-bachelor-of-arts-bwl-risk-and-insurance-management-versicherung-bankenvertrieb-m-w-d-?oga=true",
+  "quelleUrl": "https://www.ruv.de/karriere/stellenanzeigen/ref3534s-duales-studium-bachelor-of-arts-bwl-risk-and-insurance-management-versicherun-ehingen-donau",
+  "stand": "2026-12-17"
+ },
+ "kaufland-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "kaufland-ehingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife (Halbjahreszeugnis reicht)",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lernst alle Abteilungen im Markt kennen: Ware bestellen, einräumen und schön präsentieren. Du hilfst Kunden und bei Aktionen. Es gibt 6 Wochen Urlaub und Urlaubs- und Weihnachtsgeld.",
+  "anforderungen": [
+   "Interesse an Lebensmitteln",
+   "freundlich zu Kunden",
+   "zuverlässig und flexibel"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letztes Zeugnis",
+   "kein Anschreiben nötig"
+  ],
+  "deadline": "2027-07-31",
+  "deadlineText": "bis 31.07.2027",
+  "bewerbungsUrl": "https://jobs.kaufland.de/jobs/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-ehingen-411979",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-bei-kaufland-in-ehingen-donau-6e3091a9-dcd4-44c9-9f3f-81cf3554eda3/",
+  "stand": "2026-12-17"
+ },
+ "kaufland-ulm-kaufmann-einzelhandel": {
+  "firmaId": "kaufland-ulm",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife (Halbjahreszeugnis reicht)",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du arbeitest in allen Bereichen des Marktes: Ware annehmen, lagern und einräumen. Du berätst Kunden und gestaltest Aktionen mit. Ein Anschreiben brauchst du nicht.",
+  "anforderungen": [
+   "Interesse an Lebensmitteln",
+   "freundlich und hilfsbereit",
+   "zuverlässig und flexibel"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letztes Zeugnis",
+   "Praktikumsnachweise (falls vorhanden)"
+  ],
+  "deadline": "2027-07-31",
+  "deadlineText": "bis 31.07.2027",
+  "bewerbungsUrl": "https://jobs.kaufland.de/jobs/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-ulm-411521",
+  "quelleUrl": "https://jobs.kaufland.de/jobs/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-ulm-411521",
+  "stand": "2026-12-17"
+ },
+ "lidl-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "lidl-ehingen",
+  "titel": "Kaufmann/-frau im Einzelhandel / Verkäufer/in (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre (Verkäufer: 2 Jahre)",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du räumst Ware ein, backst, sitzt an der Kasse und berätst Kunden. Im 3. Jahr planst du schon Schichten und leitest deine erste Schicht. Ein Anschreiben ist nicht nötig.",
+  "anforderungen": [
+   "Interesse am Handel",
+   "teamfähig und freundlich",
+   "zuverlässig und flexibel"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse",
+   "kein Anschreiben nötig"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-ehingen-717248",
+  "quelleUrl": "https://jobs.lidl.de/jobs/ausbildung-kaufmann-im-einzelhandel-verkaeufer-2027-m-w-d-ehingen-717248",
+  "stand": "2026-12-17"
+ },
+ "aldi-sued-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "aldi-sued-ehingen",
+  "titel": "Verkäufer/in / Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife (Hauptschule oder Abi auch willkommen)",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du kümmerst dich um frische Ware, sitzt an der Kasse und sorgst für guten Service. Du hilfst im Lager und bei der Inventur. Gute Chancen auf Übernahme nach der Ausbildung.",
+  "anforderungen": [
+   "positive Einstellung",
+   "Spaß an Teamarbeit",
+   "fit und aktiv",
+   "pünktlich und flexibel"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.aldi-sued.de/Karriere/job/Ehingen-Ausbildung-Verk%C3%A4ufer-Kaufmann-im-Einzelhandel-2027-%28mwd%29-BW-89584/1425594333/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-verkaeufer-kaufmann-im-einzelhandel-2027-m-w-d-bei-aldi-sued-in-ehingen-donau-30970e37-57bb-4f3b-b6ed-ba031f69b912/",
+  "stand": "2026-12-17"
+ },
+ "mueller-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "mueller-ehingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "guter Hauptschulabschluss oder Mittlere Reife",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du berätst Kunden, verkaufst Drogerie-, Spielwaren- und Parfümartikel und sorgst für schöne Regale. Du arbeitest an der Kasse und hilfst bei Lager und Inventur. Im 1. Jahr gibt es laut Anzeige 1.250 € im Monat (über Tarif).",
+  "anforderungen": [
+   "solide Deutsch- und Mathekenntnisse",
+   "Spaß am Kundenkontakt",
+   "teamfähig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://karriere.mueller.de/de/jobposting/b0e244bdbd80b8de7cf6c3f7811d08051bf8df270/apply",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-bei-mueller-holding-gmbh-co-kg-in-ehingen-donau-3253f4c9-757a-416d-93db-3158c972e565/",
+  "stand": "2026-12-17"
+ },
+ "moebel-borst-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "moebel-borst-ehingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (Teilzeit/Verkürzung möglich)",
+  "schulabschluss": "Hauptschulabschluss (gute Noten in Deutsch und Mathe)",
+  "gehalt": [
+   1100,
+   1200,
+   1350
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du verkaufst Möbel und berätst Kunden. Mit moderner Software planst du ganze Einrichtungen. Du lernst Kasse, Verkaufstechnik und viel über Produkte.",
+  "anforderungen": [
+   "kommunikativ",
+   "gepflegtes Auftreten",
+   "teamfähig und belastbar"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "aktuelles Zeugnis (alles als PDF)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-zum-zur-kaufmann-frau-im-einzelhandel-m-w-d-bei-moebel-borst-bei-hofmeister-gmbh-in-ehingen-donau-774de3ca-fb8c-4709-9026-a3d3fb4b1fad/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-zur-kaufmann-frau-im-einzelhandel-m-w-d-bei-moebel-borst-bei-hofmeister-gmbh-in-ehingen-donau-774de3ca-fb8c-4709-9026-a3d3fb4b1fad/",
+  "stand": "2026-12-17"
+ },
+ "deichmann-ehingen-kaufmann-einzelhandel": {
+  "firmaId": "deichmann-ehingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "mind. Realschulabschluss",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du berätst Kunden zu Schuhen und Mode, nimmst Ware an und kassierst. Ein eigenes Trainer-Team und E-Learning bereiten dich auf die Prüfung vor. Deichmann zahlt laut Anzeige über Tarif.",
+  "anforderungen": [
+   "Interesse an Schuhen und Mode",
+   "aktiv und zuverlässig",
+   "teamfähig"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.aplitrak.com/?adid=ZHVuaWEuc3RlZmFuLjI0NzQ3LjEyMzMzQGRlaWNobWFubi5hcGxpdHJhay5jb20",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-ehingen-bei-deichmann-se-in-ehingen-donau-c60f032d-b060-48d8-85d6-b0ef66851ca8/",
+  "stand": "2026-12-17"
+ },
+ "globetrotter-ulm-kaufmann-einzelhandel": {
+  "firmaId": "globetrotter-ulm",
+  "titel": "Kaufmann/-frau im Einzelhandel (w/m/d) – Outdoor & Sport",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (Verkürzung möglich)",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1100,
+   1200,
+   1300
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du berätst Kunden zu Outdoor- und Sportausrüstung wie Schuhen, Jacken und Zelten. Markenexperten schulen dich direkt. Für die Bewerbung reicht ein Lebenslauf.",
+  "anforderungen": [
+   "offen und hilfsbereit",
+   "Interesse am Handel",
+   "Samstagsarbeit ok",
+   "Spaß an Natur (kein Muss)"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Fragen im Formular beantworten",
+   "kein Anschreiben, keine Zeugnisse nötig"
+  ],
+  "deadline": "2027-08-31",
+  "deadlineText": "bis 31.08.2027",
+  "bewerbungsUrl": "https://karriere.globetrotter.de/jobs/8808023-ausbildung-zum-kaufmann-im-einzelhandel-w-m-d-in-ulm-ab-01-09",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-w-m-d-x-bei-globetrotter-ausruestung-gmbh-in-ulm-c3f89525-bd22-4f4b-b178-d835d9d1fe79/",
+  "stand": "2026-12-17"
+ },
+ "globetrotter-ulm-verkaeufer": {
+  "firmaId": "globetrotter-ulm",
+  "titel": "Verkäufer/in (w/m/d) – Outdoor & Sport",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "Sept 2027",
+  "dauer": "2 Jahre",
+  "schulabschluss": "Hauptschulabschluss",
+  "gehalt": [
+   1100,
+   1200
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Kurze Ausbildung im Sport- und Outdoorhandel. Du lernst alle Abteilungen kennen und berätst Kunden auf der Fläche. Für die Bewerbung reicht ein Lebenslauf.",
+  "anforderungen": [
+   "kontaktfreudig",
+   "Interesse am Handel",
+   "Samstagsarbeit ok"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "Fragen im Formular beantworten",
+   "kein Anschreiben, keine Zeugnisse nötig"
+  ],
+  "deadline": "2027-08-31",
+  "deadlineText": "bis 31.08.2027",
+  "bewerbungsUrl": "https://karriere.globetrotter.de/jobs/8808047-ausbildung-zum-verkaeufer-w-m-d-in-ulm-ab-01-09",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-verkaeufer-w-m-d-x-bei-globetrotter-ausruestung-gmbh-in-ulm-692f5242-3092-4593-a5b6-5a5046d916e9/",
+  "stand": "2026-12-17"
+ },
+ "ikea-ulm-kaufmann-einzelhandel": {
+  "firmaId": "ikea-ulm",
+  "titel": "Kaufmann/-frau im Einzelhandel (w/m/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Hauptschulabschluss, Mittlere Reife oder Abitur",
+  "gehalt": [
+   1017,
+   1077,
+   1227
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du berätst Kunden beim Einrichten, präsentierst Möbel und füllst Regale auf. Du lernst jede Abteilung des Hauses kennen. Statt Anschreiben beantwortest du drei kurze Fragen. Es gibt ein 13. Gehalt.",
+  "anforderungen": [
+   "motiviert und freundlich",
+   "Teamgeist",
+   "Verantwortung übernehmen"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "3 kurze Fragen statt Anschreiben",
+   "Schul- und Praktikumszeugnisse (1 PDF)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://ars2.equest.com/?response_id=90a0c12cf8ec34f24dfa4938bea50c67",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-kaufmann-w-m-d-im-einzelhandel-ulm-bei-ikea-deutschland-gmbh-co-kg-in-ulm-3d772711-405e-4e86-8f52-adbb7d897764/",
+  "stand": "2026-12-17"
+ },
+ "e-center-ulm-lehr-kaufmann-einzelhandel": {
+  "firmaId": "e-center-ulm-lehr",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "mind. Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du lernst den ganzen Weg der Ware: Einkauf, Lager und Verkauf. Du gestaltest Regale und Theken, berätst Kunden und arbeitest an der Kasse.",
+  "anforderungen": [
+   "Interesse an Lebensmitteln",
+   "kaufmännisches Denken",
+   "Motivation"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://bewerbermanagement.edeka-suedwest.de/bewerber/landingpage.php?prj=1901P41620&lang=de_DE&ie=1&oid=4284",
+  "quelleUrl": "https://www.aubi-plus.de/ausbildung/e-center-ulm-lehr-kaufmann-im-einzelhandel-ulm-471361/",
+  "stand": "2026-12-17"
+ },
+ "e-center-sigmund-riedlingen-kaufmann-einzelhandel": {
+  "firmaId": "e-center-sigmund-riedlingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "mind. Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du kümmerst dich um den Warenfluss vom Einkauf bis zum Regal. Du berätst Kunden, arbeitest an der Kasse und lernst, Verkaufszahlen zu lesen.",
+  "anforderungen": [
+   "Leidenschaft für Lebensmittel",
+   "gute Selbstorganisation",
+   "Motivation"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://bewerbermanagement.edeka-suedwest.de/bewerber/landingpage.php?prj=1901P41268&lang=de_DE&ie=1&bw=F&oid=8784",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-kaufmann-im-einzelhandel-m-w-d-2027-bei-edeka-verbund-in-riedlingen-2ca47209-945e-419c-8431-f7f12459b0a3/",
+  "stand": "2026-12-17"
+ },
+ "e-center-laupheim-frischespezialist": {
+  "firmaId": "e-center-laupheim",
+  "titel": "Frischespezialist/in (Kaufmann/-frau im Einzelhandel) (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "mind. Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Kaufmann-Ausbildung mit Schwerpunkt Frische: Obst, Gemüse, Theke. Du lernst das ganze Sortiment kennen und berätst Kunden zu Lebensmitteln.",
+  "anforderungen": [
+   "Leidenschaft für Lebensmittel",
+   "guter Kundenservice",
+   "selbstständig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://bewerbermanagement.edeka-suedwest.de/bewerber/landingpage.php?prj=1901P42230&lang=de_DE&ie=1&bw=F&oid=4123",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zum-frischespezialist-m-w-d-2027-bei-edeka-verbund-in-laupheim-4aba1101-8a8f-4f11-b20e-15b0d46cac7b/",
+  "stand": "2026-12-17"
+ },
+ "globus-baumarkt-laupheim-kaufmann-einzelhandel": {
+  "firmaId": "globus-baumarkt-laupheim",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1200,
+   1325,
+   1475
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du berätst Heimwerker bei ihren Projekten und hilfst im Markt mit. Ideal, wenn du gern mit Werkzeug, Holz und Garten zu tun hast.",
+  "anforderungen": [
+   "Interesse an Bauen und Heimwerken",
+   "freundlich zu Kunden",
+   "packt mit an"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69450438",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-auszubildender-m-w-d-zum-einzelhandelskaufmann-ab-september-2027-bei-globus-baumarkt-globus-fachmaerkte-gmbh-co-kg-in-laupheim-2d7fb1bb-e4ca-4a18-ab4b-10bb533061b9/",
+  "stand": "2026-12-17"
+ },
+ "globus-baumarkt-laupheim-lagerlogistik": {
+  "firmaId": "globus-baumarkt-laupheim",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1200,
+   1325,
+   1475
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du kümmerst dich um das Lager im Baumarkt: Ware annehmen, prüfen, einlagern und verwalten. Gut für alle, die gern organisieren und anpacken.",
+  "anforderungen": [
+   "organisiert gern",
+   "Teamplayer",
+   "packt mit an"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=69450343",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-auszubildender-m-w-d-zur-fachkraft-fuer-lagerlogistik-ab-september-2027-bei-globus-baumarkt-globus-fachmaerkte-gmbh-co-kg-in-laupheim-42057959-e24b-4071-bee6-6fb5b7500e4e/",
+  "stand": "2026-12-17"
+ },
+ "penny-schelklingen-kaufmann-einzelhandel": {
+  "firmaId": "penny-schelklingen",
+  "titel": "Kaufmann/-frau im Einzelhandel (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Handel",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Haupt- oder Realschulabschluss",
+  "gehalt": [
+   1250,
+   1350,
+   1500
+  ],
+  "gehaltQuelle": "Tarif (Richtwert)",
+  "beschreibung": "Du lernst alles von der Bestellung bis zum Regal und bedienst Kunden an der Kasse. Ziel ist, später stellvertretende Marktleitung zu werden. Es gibt Urlaubsgeld und ab dem 2. Jahr Weihnachtsgeld.",
+  "anforderungen": [
+   "Interesse am Handel",
+   "Spaß am Kontakt mit Menschen",
+   "zuverlässig und flexibel"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (nur online)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://karriere.rewe-group.com/penny/job/Schelklingen-Ausbildung-Kaufmann-im-Einzelhandel-%28mwd%29-Bade-89601/1432404733/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-kaufmann-im-einzelhandel-m-w-d-bei-penny-markt-gmbh-in-schelklingen-bdb98f3e-a958-41ad-84e4-865889f12325/",
+  "stand": "2026-12-17"
+ },
+ "uzin-utz-ulm-lagerlogistik": {
+  "firmaId": "uzin-utz-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre (Verkürzung möglich)",
+  "schulabschluss": "Mittlere Reife",
+  "gehalt": [
+   1210,
+   1286,
+   1353
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du nimmst Ware an, lagerst sie ein und versorgst die Produktion. Du planst Touren, verschickst Pakete und fährst Stapler.",
+  "anforderungen": [
+   "Teamgeist",
+   "gutes Zahlengedächtnis",
+   "sorgfältig und organisiert"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse (als ein PDF)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (alte Frist 30.09.2026 – nachfragen)",
+  "bewerbungsUrl": "https://de.uzin-utz.com/karriere/jobportal/detail/492/auszubildende-zur-fachkraft-fuer-lagerlogistik-m-w-d",
+  "quelleUrl": "https://www.ausbildung.de/stellen/auszubildenden-m-w-d-zur-fachkraft-fuer-lagerlogistik-bei-uzin-utz-se-in-ulm-0f46c788-3f38-41a2-9b37-54e2a7be76fc/",
+  "stand": "2026-12-17"
+ },
+ "winkler-ulm-lagerlogistik": {
+  "firmaId": "winkler-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "mind. guter Hauptschulabschluss",
+  "gehalt": [
+   1140,
+   1193,
+   1250
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du lagerst Lkw-Ersatzteile ein, packst Bestellungen und verschickst sie. Du arbeitest mit moderner Lager-Software und machst den Staplerschein. Das Lager zieht bald nach Langenau.",
+  "anforderungen": [
+   "zuverlässiger Teamplayer",
+   "lernbereit",
+   "Spaß an praktischer Arbeit"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letztes Zeugnis",
+   "Anschreiben (optional)"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobdb.softgarden.de/jobdb/public/jobposting/applyonline/click?jp=66991165",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-fachkraft-fuer-lagerlogistik-m-w-d-bei-winkler-unternehmensgruppe-in-ulm-e91559e9-a934-4b3c-8616-bcba05feb760/",
+  "stand": "2026-12-17"
+ },
+ "jacob-bek-ulm-lagerlogistik": {
+  "firmaId": "jacob-bek-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife oder höhere Handelsschule",
+  "gehalt": [
+   1390,
+   1443,
+   1500
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du packst und verschickst Ware, kümmerst dich um Lagerbestände und arbeitest mit SAP. Im August gibt es eine Entdeckerwoche zum Kennenlernen. Dazu Urlaubsgeld und Gewinnbeteiligung.",
+  "anforderungen": [
+   "gutes Deutsch und Mathe",
+   "technisches Verständnis",
+   "ordentlich und zuverlässig"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://jobs.thyssenkrupp.com/clients/tkag/apply/apply-tkag/apply.html?jobId=QYEFK026203F3VBQB7V8MF6GM-975342&langCode=de_DE&sType=Ausbildung",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zur-fachkraft-fuer-lagerlogistik-m-w-d-start-2027-bei-thyssenkrupp-in-ulm-0e1e4646-4737-4b8e-a658-8aa009ed50d8/",
+  "stand": "2026-12-17"
+ },
+ "kuehne-nagel-dornstadt-lagerlogistik": {
+  "firmaId": "kuehne-nagel-dornstadt",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "guter Haupt- oder Realschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du entlädst, sortierst und lagerst Ware und stellst Lieferungen zusammen. Du arbeitest in der Halle und am PC mit Lager-Software.",
+  "anforderungen": [
+   "Spaß an praktischer Arbeit",
+   "Ordnungssinn",
+   "zuverlässiger Teamplayer"
+  ],
+  "unterlagen": [
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://kuhne-nagel-ag-co-kg.contactrh.com/jobs/11871/44492438",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-zur-fachkraft-fuer-lagerlogistik-m-w-d-2027-bei-kuehne-nagel-ag-co-kg-in-dornstadt-d14ca4ea-d5e1-4c79-9ffd-68a18aab203d/",
+  "stand": "2026-12-17"
+ },
+ "ulrich-medical-ulm-lagerlogistik": {
+  "firmaId": "ulrich-medical-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife oder guter Hauptschulabschluss",
+  "gehalt": [
+   1315,
+   1376,
+   1443
+  ],
+  "gehaltQuelle": "Firma",
+  "beschreibung": "Du packst und verschickst Medizintechnik, nimmst Ware an und bearbeitest Rücksendungen. Du schaust auch in Produktion und Qualität rein. Berufsschule ist in Laupheim.",
+  "anforderungen": [
+   "gute PC-Kenntnisse",
+   "organisiert",
+   "zuverlässig und teamfähig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ulrichmedical.com/de/karriere/stellenangebote",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-fachkraft-fuer-lagerlogistik-m-w-d-bei-ulrich-medical-in-ulm-5aa7edd4-5b14-4a2e-8478-c1e80ade90c0/",
+  "stand": "2026-12-17"
+ },
+ "hofmeister-meincke-ulm-lagerlogistik": {
+  "firmaId": "hofmeister-meincke-ulm",
+  "titel": "Fachkraft für Lagerlogistik (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Logistik",
+  "beginn": "Aug 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss oder guter Hauptschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du lernst Wareneingang, Lagerung und Versand. Du schaust auch in kaufmännische Abteilungen. Einsätze an anderen Standorten, sogar im Ausland, sind möglich.",
+  "anforderungen": [
+   "Interesse an Logistik und Handel",
+   "gewissenhaft",
+   "teamfähig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 3 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.ausbildung.de/direktbewerbung/ausbildung-fachkraft-fuer-lagerlogistik-m-w-d-bei-fricke-group-se-co-kg-in-ulm-c2ee539f-f41f-4f9a-892c-919f95e8b973/",
+  "quelleUrl": "https://www.ausbildung.de/stellen/ausbildung-fachkraft-fuer-lagerlogistik-m-w-d-bei-fricke-group-se-co-kg-in-ulm-c2ee539f-f41f-4f9a-892c-919f95e8b973/",
+  "stand": "2026-12-17"
+ },
+ "david-therapie-training-neu-ulm-sport-fitnesskaufmann": {
+  "firmaId": "david-therapie-training-neu-ulm",
+  "titel": "Sport- und Fitnesskaufmann/-frau (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "Sept 2027",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Realschulabschluss",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du betreust und berätst Mitglieder im Studio und hilfst beim Training. Dazu kommen Büro- und Organisationsaufgaben. Ideal, wenn Sport dein Ding ist.",
+  "anforderungen": [
+   "Spaß an Sport und Fitness",
+   "freundlich und kommunikativ",
+   "Realschulabschluss"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "quelleUrl": "https://www.ausbildungsanzeigen.de/ausbildung-ulm/ausbildungsplatz-sport-und-fitnesskaufmann.html",
+  "stand": "2026-12-17"
+ },
+ "fitness-first-laupheim-sport-fitnesskaufmann": {
+  "firmaId": "fitness-first-laupheim",
+  "titel": "Sport- und Fitnesskaufmann/-frau – duale Ausbildung (m/w/d)",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "nach Absprache",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife empfohlen",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du lernst Kaufmännisches und motivierst Mitglieder auf der Trainingsfläche. Fitness First bietet dazu Fitness-Lizenzen an. Die Anzeige ist älter – frag am besten direkt im Club nach.",
+  "anforderungen": [
+   "Begeisterung für Fitness",
+   "Spaß am Umgang mit Menschen",
+   "motivierend"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend (Anzeige von 2024 – nachfragen)",
+  "bewerbungsUrl": "https://www.fitnessfirst.de/karriere",
+  "quelleUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "stand": "2026-12-17"
+ },
+ "integrawell-neu-ulm-sport-fitnesskaufmann": {
+  "firmaId": "integrawell-neu-ulm",
+  "titel": "Sport- und Fitnesskaufmann/-frau / Sport- und Gesundheitstrainer/in",
+  "art": "Ausbildung",
+  "bereich": "Sport",
+  "beginn": "nach Absprache",
+  "dauer": "3 Jahre",
+  "schulabschluss": "Mittlere Reife empfohlen",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Ausbildung im Fitness- und Gesundheitsbereich: Mitglieder betreuen, Trainingspläne erstellen und Büroaufgaben erledigen. Genaue Details bitte direkt erfragen.",
+  "anforderungen": [
+   "Spaß an Sport",
+   "kommunikativ",
+   "zuverlässig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "quelleUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "stand": "2026-12-17"
+ },
+ "kieser-ulm-duales-studium": {
+  "firmaId": "kieser-ulm",
+  "titel": "Duales Studium Fitnessökonomie / Gesundheitsmanagement / Fitnesstraining (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Sport",
+  "beginn": "nach Absprache",
+  "dauer": "3–3,5 Jahre",
+  "schulabschluss": "Fachabitur oder Abitur",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du studierst Fitness oder Gesundheit (mit der DHfPG) und arbeitest im Kieser-Studio in Ulm. Du machst die Kieser-Instruktor-Ausbildung und hast einen Mentor.",
+  "anforderungen": [
+   "Fachabi oder Abi",
+   "Interesse an Gesundheit und Training",
+   "selbstständig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "quelleUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "stand": "2026-12-17"
+ },
+ "mcfit-neu-ulm-duales-studium": {
+  "firmaId": "mcfit-neu-ulm",
+  "titel": "Duales Studium Bachelor Fitnesswissenschaft und Fitnessökonomie (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Sport",
+  "beginn": "ab sofort / nach Absprache",
+  "dauer": "ca. 3,5 Jahre (7 Semester)",
+  "schulabschluss": "Fachabitur oder Abitur",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du studierst Fitness und Fitness-Wirtschaft an der IST-Hochschule und lernst im Studio, wie man es führt. McFIT übernimmt laut Anzeige die Studiengebühren.",
+  "anforderungen": [
+   "Fachabi oder Abi",
+   "Begeisterung für Fitness",
+   "Organisationstalent"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "quelleUrl": "https://www.ausbildungsanzeigen.de/ausbildung-ulm/ausbildungsplatz-sport-und-fitnesskaufmann.html",
+  "stand": "2026-12-17"
+ },
+ "rehamed-neu-ulm-duales-studium": {
+  "firmaId": "rehamed-neu-ulm",
+  "titel": "Duales Studium Therapie, Sport, Fitness & Gesundheitsmanagement (m/w/d)",
+  "art": "Duales Studium",
+  "bereich": "Sport",
+  "beginn": "nach Absprache",
+  "dauer": "ca. 3 Jahre",
+  "schulabschluss": "Fachabitur oder Abitur",
+  "gehalt": null,
+  "gehaltQuelle": "",
+  "beschreibung": "Du betreust Mitglieder beim Training, führst Beratungen und leitest Kurse. Nebenbei studierst du im Bereich Fitness und Gesundheit.",
+  "anforderungen": [
+   "Interesse an Sport und Therapie",
+   "selbstständig",
+   "teamfähig"
+  ],
+  "unterlagen": [
+   "Anschreiben",
+   "Lebenslauf",
+   "letzte 2 Zeugnisse"
+  ],
+  "deadline": null,
+  "deadlineText": "laufend",
+  "bewerbungsUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "quelleUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "stand": "2026-12-17"
+ }
+}

@@ -1,0 +1,682 @@
+{
+ "liebherr-ehingen": {
+  "name": "Liebherr-Werk Ehingen GmbH",
+  "branche": "Industrie",
+  "ort": "Ehingen",
+  "adresse": "Dr.-Hans-Liebherr-Straße 1, 89584 Ehingen (Donau)",
+  "lat": 48.272,
+  "lng": 9.745,
+  "karriereUrl": "https://www.liebherr.com/de-de/karriere/schueler/ausbildung",
+  "kurz": "Baut große Fahrzeug- und Raupenkrane, die auf der ganzen Welt im Einsatz sind."
+ },
+ "diehl-aviation-laupheim": {
+  "name": "Diehl Aviation Laupheim GmbH",
+  "branche": "Industrie",
+  "ort": "Laupheim",
+  "adresse": "88471 Laupheim",
+  "lat": 48.226,
+  "lng": 9.878,
+  "karriereUrl": "https://www.diehl.com/career/de/",
+  "kurz": "Baut Kabinen, Toiletten und Innenausstattung für Flugzeuge, z. B. für Airbus."
+ },
+ "wieland-ulm": {
+  "name": "Wieland-Werke AG",
+  "branche": "Industrie",
+  "ort": "Ulm",
+  "adresse": "Graf-Arco-Straße 36, 89079 Ulm",
+  "lat": 48.381,
+  "lng": 9.948,
+  "karriereUrl": "https://www.wieland.com/de/karriere",
+  "kurz": "Einer der weltweit größten Hersteller von Produkten aus Kupfer und Kupferlegierungen."
+ },
+ "teva-ulm": {
+  "name": "Teva / ratiopharm",
+  "branche": "Industrie",
+  "ort": "Ulm",
+  "adresse": "Graf-Arco-Straße 3, 89079 Ulm (Ausbildung auch in Blaubeuren-Weiler)",
+  "lat": 48.378,
+  "lng": 9.944,
+  "karriereUrl": "https://www.careers.teva/",
+  "kurz": "Großer Arzneimittelhersteller (Marke ratiopharm) mit Werken in Ulm und Blaubeuren."
+ },
+ "rentschler-laupheim": {
+  "name": "Rentschler Biopharma SE",
+  "branche": "Industrie",
+  "ort": "Laupheim",
+  "adresse": "Erwin-Rentschler-Straße 21, 88471 Laupheim",
+  "lat": 48.237,
+  "lng": 9.885,
+  "karriereUrl": "https://rentschler.wd3.myworkdayjobs.com/Rentschler_Career",
+  "kurz": "Stellt im Auftrag anderer Firmen biotechnologische Medikamente her (ca. 1.400 Beschäftigte)."
+ },
+ "hensoldt-ulm": {
+  "name": "HENSOLDT",
+  "branche": "Industrie",
+  "ort": "Ulm",
+  "adresse": "Wörthstraße 85, 89077 Ulm",
+  "lat": 48.392,
+  "lng": 9.962,
+  "karriereUrl": "https://jobs.hensoldt.net/",
+  "kurz": "Entwickelt Radar- und Sensortechnik für Luftfahrt und Sicherheit."
+ },
+ "uhlmann-laupheim": {
+  "name": "Uhlmann Pac-Systeme GmbH & Co. KG",
+  "branche": "Industrie",
+  "ort": "Laupheim",
+  "adresse": "Uhlmannstraße 14-18, 88471 Laupheim",
+  "lat": 48.228,
+  "lng": 9.874,
+  "karriereUrl": "https://career.uhlmann.de/",
+  "kurz": "Baut Verpackungsmaschinen für Tabletten und Medikamente."
+ },
+ "jermi-laupheim": {
+  "name": "Jermi Käsewerk GmbH",
+  "branche": "Industrie",
+  "ort": "Laupheim",
+  "adresse": "Ritter-Heinrich-Straße 2-4, 88471 Laupheim",
+  "lat": 48.232,
+  "lng": 9.88,
+  "karriereUrl": "https://www.jermi.de/",
+  "kurz": "Käserei mit rund 500 Beschäftigten, die Käse in großen Produktionsanlagen herstellt."
+ },
+ "ulrich-medical-ulm": {
+  "name": "ulrich medical",
+  "branche": "Logistik",
+  "ort": "Ulm",
+  "adresse": "Buchbrunnenweg 12, 89081 Ulm",
+  "lat": 48.447,
+  "lng": 9.967,
+  "karriereUrl": "https://www.ulrichmedical.com/de/karriere/stellenangebote",
+  "kurz": "Medizintechnik-Hersteller aus Ulm-Jungingen mit eigenem Logistikzentrum."
+ },
+ "man-neu-ulm": {
+  "name": "MAN Truck & Bus Deutschland GmbH",
+  "branche": "Kfz",
+  "ort": "Neu-Ulm",
+  "adresse": "89231 Neu-Ulm",
+  "lat": 48.375,
+  "lng": 10.01,
+  "karriereUrl": "https://jobs.man.eu/",
+  "kurz": "Service-Werkstatt für LKW, Busse und Transporter der Marke MAN."
+ },
+ "schoeler-ulm": {
+  "name": "Schöler Fördertechnik AG",
+  "branche": "Kfz",
+  "ort": "Ulm",
+  "adresse": "89081 Ulm",
+  "lat": 48.43,
+  "lng": 9.95,
+  "karriereUrl": "https://www.schoeler.ag/jobs/offene-stellen",
+  "kurz": "Verkauft, vermietet und repariert Gabelstapler und Lagertechnik."
+ },
+ "db-regio-ulm": {
+  "name": "Deutsche Bahn (DB Regio, Werk Ulm)",
+  "branche": "Industrie",
+  "ort": "Ulm",
+  "adresse": "89073 Ulm (Ausbildungswerkstatt im Donautal)",
+  "lat": 48.396,
+  "lng": 9.982,
+  "karriereUrl": "https://jobs.deutschebahngroup.careers/",
+  "kurz": "Im Werk Ulm werden Regionalzüge und Loks gewartet und repariert."
+ },
+ "swu-ulm": {
+  "name": "SWU Stadtwerke Ulm/Neu-Ulm",
+  "branche": "Energie",
+  "ort": "Ulm",
+  "adresse": "Karlstraße 1, 89073 Ulm",
+  "lat": 48.403,
+  "lng": 9.993,
+  "karriereUrl": "https://www.swu.de/azubis",
+  "kurz": "Stadtwerke für Strom, Gas, Wasser, Fernwärme und Nahverkehr in Ulm und Neu-Ulm."
+ },
+ "leonhard-weiss-ulm": {
+  "name": "LEONHARD WEISS GmbH & Co. KG",
+  "branche": "Bau",
+  "ort": "Ulm",
+  "adresse": "Mörikestraße 17, 89077 Ulm",
+  "lat": 48.3955,
+  "lng": 9.96,
+  "karriereUrl": "https://www.leonhard-weiss.jobs/ausbildung/",
+  "kurz": "Großes Bauunternehmen für Straßenbau, Tiefbau und Gleisbau mit Niederlassung in Ulm."
+ },
+ "geiger-schuele-ulm": {
+  "name": "Geiger + Schüle Bau GmbH & Co. KG",
+  "branche": "Bau",
+  "ort": "Ulm",
+  "adresse": "Ernst-Abbe-Straße 26, 89079 Ulm",
+  "lat": 48.362,
+  "lng": 9.95,
+  "karriereUrl": "https://www.ausbildung.de/unternehmen/geiger-schuele-bau-gmbh-co-kg/stellen/",
+  "kurz": "Familienunternehmen aus Ulm (rund 370 Mitarbeitende) für Straßen-, Gleis- und Hochbau, inkl. Tochter Kussinger Bau."
+ },
+ "fensterle-ertingen": {
+  "name": "Fensterle Bauunternehmen GmbH",
+  "branche": "Bau",
+  "ort": "Ertingen",
+  "adresse": "Schwarzachstraße 14, 88521 Ertingen",
+  "lat": 48.1,
+  "lng": 9.464,
+  "karriereUrl": "https://www.fensterle.de/karriere/",
+  "kurz": "Bauunternehmen für Hochbau, Tiefbau und Straßenbau in Oberschwaben (ca. 33 km von Ehingen)."
+ },
+ "haerle-bau-maselheim": {
+  "name": "Härle Bau (Härle Hoch- und Tiefbau Betonfertigteile GmbH & Co. KG)",
+  "branche": "Bau",
+  "ort": "Maselheim",
+  "adresse": "Gartenstraße 5, 88437 Maselheim",
+  "lat": 48.134,
+  "lng": 9.874,
+  "karriereUrl": "https://haerle-bau.de/berufseinsteiger/",
+  "kurz": "Bauunternehmen für Hochbau, Tiefbau und Betonfertigteile bei Biberach (ca. 32 km von Ehingen)."
+ },
+ "schmid-baltringen": {
+  "name": "Bauunternehmen Matthäus Schmid GmbH & Co. KG",
+  "branche": "Bau",
+  "ort": "Mietingen-Baltringen",
+  "adresse": "88482 Mietingen-Baltringen",
+  "lat": 48.178,
+  "lng": 9.86,
+  "karriereUrl": "https://www.perfekt-bauen.de/ausbildung",
+  "kurz": "Familienunternehmen mit rund 350 Mitarbeitenden für Hochbau, Holzbau, Tiefbau und Stahlbau."
+ },
+ "schwenk-allmendingen": {
+  "name": "SCHWENK Zement (Werk Allmendingen)",
+  "branche": "Bau",
+  "ort": "Allmendingen",
+  "adresse": "Zementwerk Allmendingen, 89604 Allmendingen",
+  "lat": 48.329,
+  "lng": 9.738,
+  "karriereUrl": "https://www.schwenk.de/karriere/ausbildung/",
+  "kurz": "Großer Baustoffhersteller aus Ulm; im Werk Allmendingen wird Zement produziert."
+ },
+ "heidelberg-materials-schelklingen": {
+  "name": "Heidelberg Materials AG (Zementwerk Schelklingen)",
+  "branche": "Bau",
+  "ort": "Schelklingen",
+  "adresse": "Zementwerk 1/1, 89601 Schelklingen",
+  "lat": 48.372,
+  "lng": 9.736,
+  "karriereUrl": "https://www.ausbildung.de/unternehmen/heidelberg-materials-ag/stellen/",
+  "kurz": "Internationaler Baustoffkonzern; im Werk Schelklingen wird Zement hergestellt."
+ },
+ "autobahn-dornstadt": {
+  "name": "Die Autobahn GmbH des Bundes (Autobahnmeisterei Ulm-Dornstadt)",
+  "branche": "Bau",
+  "ort": "Dornstadt",
+  "adresse": "Autobahnmeisterei Ulm-Dornstadt, 89160 Dornstadt",
+  "lat": 48.468,
+  "lng": 9.945,
+  "karriereUrl": "https://www.aubi-plus.de/ausbildung/die-autobahn-gmbh-des-bundes-strassenwaerter-dornstadt-477385/",
+  "kurz": "Bundesgesellschaft, die Autobahnen betreibt, repariert und im Winter räumt (ca. 30 km von Ehingen)."
+ },
+ "elektro-forstner-uttenweiler": {
+  "name": "Elektro Forstner GmbH",
+  "branche": "Handwerk",
+  "ort": "Uttenweiler",
+  "adresse": "88524 Uttenweiler",
+  "lat": 48.152,
+  "lng": 9.615,
+  "karriereUrl": "https://www.e-forstner.com/jobs",
+  "kurz": "Familien-Elektrobetrieb seit 1984: Elektroinstallation, Photovoltaik, Smart Home und Wärmepumpen."
+ },
+ "baur-gebaeudetechnik-laupheim": {
+  "name": "BAUR Gebäudetechnik GmbH & Co. KG",
+  "branche": "Handwerk",
+  "ort": "Laupheim",
+  "adresse": "Karl-Schlecht-Str. 10, 88471 Laupheim",
+  "lat": 48.238,
+  "lng": 9.865,
+  "karriereUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207518943-S",
+  "kurz": "Gebäudetechnik-Firma in Laupheim für Elektro, Steuerungs- und Lichttechnik."
+ },
+ "wolfmaier-laupheim": {
+  "name": "Wolfmaier Haustechnik GmbH",
+  "branche": "Handwerk",
+  "ort": "Laupheim",
+  "adresse": "Riedweg 22, 88471 Laupheim",
+  "lat": 48.225,
+  "lng": 9.89,
+  "karriereUrl": "https://wolfmaier-haustechnik.de/jobs/azubi-anlagenmechaniker-m-w-d/",
+  "kurz": "Haustechnik-Betrieb seit 1953 mit rund 80 Mitarbeitenden: Heizung, Sanitär, Lüftung."
+ },
+ "fundel-laupheim": {
+  "name": "Fundel Sanitär GmbH",
+  "branche": "Handwerk",
+  "ort": "Laupheim",
+  "adresse": "Lange Str. 57, 88471 Laupheim",
+  "lat": 48.229,
+  "lng": 9.88,
+  "karriereUrl": "https://www.fundel-sanitaer.de/ueber-uns/ausbildung",
+  "kurz": "Fachbetrieb für Sanitär, Heizung und Lüftung im Raum Laupheim."
+ },
+ "dachbau-muehlen-ehingen": {
+  "name": "DACHBAU MÜHLEN GmbH",
+  "branche": "Handwerk",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Otto-Hahn-Str. 16, 89584 Ehingen (Donau)",
+  "lat": 48.288,
+  "lng": 9.74,
+  "karriereUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206995055-S",
+  "kurz": "Zimmerei und Dachbau-Betrieb in Ehingen mit über 50 Jahren Erfahrung (13 Mitarbeitende)."
+ },
+ "zimmerei-stoss-allmendingen": {
+  "name": "Zimmerei Stoss GmbH",
+  "branche": "Handwerk",
+  "ort": "Allmendingen",
+  "adresse": "Hauptstr. 111, 89604 Allmendingen",
+  "lat": 48.33,
+  "lng": 9.728,
+  "karriereUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206646950-S",
+  "kurz": "Zimmerei in Allmendingen für Dachstühle, Holzbau und Gauben."
+ },
+ "landratsamt-alb-donau-kreis-ulm": {
+  "name": "Landratsamt Alb-Donau-Kreis",
+  "branche": "Öffentlich",
+  "ort": "Ulm",
+  "adresse": "Schillerstraße 30, 89077 Ulm",
+  "lat": 48.3966,
+  "lng": 9.979,
+  "karriereUrl": "https://alb-donau-kreis.helixjobs.com",
+  "kurz": "Die Kreisverwaltung für Ehingen und Umgebung – bildet in Verwaltung, Technik und Vermessung aus."
+ },
+ "stadt-ehingen": {
+  "name": "Stadt Ehingen (Donau)",
+  "branche": "Öffentlich",
+  "ort": "Ehingen",
+  "adresse": "Marktplatz 1, 89584 Ehingen (Donau)",
+  "lat": 48.2834,
+  "lng": 9.7244,
+  "karriereUrl": "https://www.mein-check-in.de/ehingen",
+  "kurz": "Die Stadtverwaltung Ehingen bildet in Kitas, im Freibad und in der Verwaltung aus."
+ },
+ "adk-gmbh-ehingen": {
+  "name": "ADK GmbH für Gesundheit und Soziales (Alb-Donau Klinikum)",
+  "branche": "Gesundheit",
+  "ort": "Ehingen",
+  "adresse": "Spitalstraße 29, 89584 Ehingen (Donau)",
+  "lat": 48.2806,
+  "lng": 9.729,
+  "karriereUrl": "https://www.adk-gmbh.de/stellenangebote/stellenangebote.html",
+  "kurz": "Kliniken, Seniorenzentren, Pflegedienst und Arztpraxen im Alb-Donau-Kreis, Sitz in Ehingen."
+ },
+ "uniklinik-ulm": {
+  "name": "Universitätsklinikum Ulm – Akademie für Gesundheitsberufe",
+  "branche": "Gesundheit",
+  "ort": "Ulm",
+  "adresse": "Albert-Einstein-Allee 23, 89081 Ulm",
+  "lat": 48.422,
+  "lng": 9.956,
+  "karriereUrl": "https://www.akademie.uniklinik-ulm.de/",
+  "kurz": "Größtes Krankenhaus der Region mit eigener Schule für neun Gesundheitsberufe."
+ },
+ "seeberger-ulm": {
+  "name": "Seeberger GmbH",
+  "branche": "Lebensmittel",
+  "ort": "Ulm",
+  "adresse": "Hans-Lorenser-Straße 36, 89079 Ulm",
+  "lat": 48.374,
+  "lng": 9.939,
+  "karriereUrl": "https://gruppe.seeberger.de/de/karriere/stellenangebote/",
+  "kurz": "Bekannter Hersteller von Trockenfrüchten und Nüssen mit großer Produktion in Ulm-Donautal."
+ },
+ "axians-infoma-ulm": {
+  "name": "Axians Infoma GmbH",
+  "branche": "IT",
+  "ort": "Ulm",
+  "adresse": "Hörvelsinger Weg 17, 89081 Ulm",
+  "lat": 48.418,
+  "lng": 10.004,
+  "karriereUrl": "https://www.ausbildung.de/stellen/duales-studium-wirtschaftsinformatik-fuer-2027-w-m-d-bei-axians-in-ulm-0c2cc1cc-4998-43c0-973e-df304c135844/",
+  "kurz": "Software-Firma in Ulm, die Programme für Städte, Gemeinden und Rechenzentren entwickelt."
+ },
+ "zoll-ulm": {
+  "name": "Zoll – Hauptzollamt Ulm",
+  "branche": "Öffentlich",
+  "ort": "Ulm",
+  "adresse": "Magirusstraße 39/2, 89077 Ulm",
+  "lat": 48.395,
+  "lng": 9.965,
+  "karriereUrl": "https://www.zoll-karriere.de",
+  "kurz": "Bundesbehörde: kontrolliert Waren, erhebt Steuern und bekämpft Schwarzarbeit."
+ },
+ "polizei-bw-biberach": {
+  "name": "Polizei Baden-Württemberg",
+  "branche": "Öffentlich",
+  "ort": "Biberach an der Riß",
+  "adresse": "Birkenharder Str. 61, 88400 Biberach an der Riß",
+  "lat": 48.089,
+  "lng": 9.792,
+  "karriereUrl": "https://bewerbung.polizei-bw.de",
+  "kurz": "Landespolizei – Ausbildung am Institut in Biberach (ca. 35 km von Ehingen), Einsatz später im ganzen Land."
+ },
+ "aok-ulm-biberach": {
+  "name": "AOK Baden-Württemberg (Region Ulm-Biberach)",
+  "branche": "Gesundheit",
+  "ort": "Ehingen",
+  "adresse": "Kundencenter Ehingen u. a. (Ulm, Laupheim, Riedlingen, Laichingen)",
+  "lat": 48.284,
+  "lng": 9.723,
+  "karriereUrl": "https://www.aok.de/karriere/stellenangebote/",
+  "kurz": "Große Krankenkasse mit Kundencentern in Ehingen, Ulm, Laupheim und Riedlingen."
+ },
+ "finanzamt-ehingen": {
+  "name": "Finanzamt Ehingen (Steuerverwaltung BW)",
+  "branche": "Öffentlich",
+  "ort": "Ehingen",
+  "adresse": "Hehlestraße 19, 89584 Ehingen (Donau)",
+  "lat": 48.2843,
+  "lng": 9.7262,
+  "karriereUrl": "https://fm.baden-wuerttemberg.de/de/amtlich-was-bewegen",
+  "kurz": "Das Finanzamt in Ehingen bildet Finanzwirte aus – Beamte ab dem ersten Tag."
+ },
+ "stadt-blaubeuren": {
+  "name": "Stadt Blaubeuren",
+  "branche": "Öffentlich",
+  "ort": "Blaubeuren",
+  "adresse": "Karlstraße 2, 89143 Blaubeuren",
+  "lat": 48.412,
+  "lng": 9.785,
+  "karriereUrl": "https://www.ausbildung.de/unternehmen/stadt-blaubeuren/stellen/",
+  "kurz": "Stadtverwaltung Blaubeuren – bildet vor allem für ihre Kitas aus."
+ },
+ "vr-bank-alb-blau-donau-ehingen": {
+  "name": "VR Bank Alb-Blau-Donau eG",
+  "branche": "Bank",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Ehingen (Donau)",
+  "lat": 48.284,
+  "lng": 9.726,
+  "karriereUrl": "https://www.vrbankabd.de/kontext?as_kontext=weitere-themen/karriere",
+  "kurz": "Genossenschaftsbank aus Ehingen (früher Raiffeisenbank Ehingen-Hochsträß) mit Filialen in der Region."
+ },
+ "sparkasse-ulm": {
+  "name": "Sparkasse Ulm",
+  "branche": "Bank",
+  "ort": "Ulm",
+  "adresse": "Neue Straße 66, 89073 Ulm",
+  "lat": 48.397,
+  "lng": 9.992,
+  "karriereUrl": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+  "kurz": "Größte Bank in Ulm und im Alb-Donau-Kreis, auch mit Filialen rund um Ehingen."
+ },
+ "commerzbank-ulm": {
+  "name": "Commerzbank AG",
+  "branche": "Bank",
+  "ort": "Ulm",
+  "adresse": "Neue Straße 80, 89073 Ulm",
+  "lat": 48.397,
+  "lng": 9.994,
+  "karriereUrl": "https://jobs.commerzbank.com",
+  "kurz": "Große deutsche Privatbank mit Filiale in der Ulmer Innenstadt."
+ },
+ "sparda-bank-ulm": {
+  "name": "Sparda-Bank Baden-Württemberg eG",
+  "branche": "Bank",
+  "ort": "Ulm",
+  "adresse": "Küfergasse 10, 89073 Ulm",
+  "lat": 48.397,
+  "lng": 9.99,
+  "karriereUrl": "https://www.sparda-bw.de/unternehmen/jobs-karriere/karriere/ausbildung",
+  "kurz": "Genossenschaftliche Privatkundenbank mit Filiale in Ulm."
+ },
+ "r-und-v-ehingen": {
+  "name": "R+V Versicherung (Bankenvertrieb)",
+  "branche": "Bank",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Ehingen (Donau)",
+  "lat": 48.283,
+  "lng": 9.725,
+  "karriereUrl": "https://www.ruv.de/karriere",
+  "kurz": "Versicherung der Volks- und Raiffeisenbanken, Ausbildung in Bankfilialen rund um Ehingen."
+ },
+ "kaufland-ehingen": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Biberacher Straße 69, 89584 Ehingen (Donau)",
+  "lat": 48.274,
+  "lng": 9.742,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt mit riesigem Sortiment, direkt in Ehingen."
+ },
+ "kaufland-ulm": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Blaubeurer Straße 29, 89077 Ulm",
+  "lat": 48.402,
+  "lng": 9.965,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt in Ulm-Weststadt."
+ },
+ "lidl-ehingen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Münsinger Straße 33, 89584 Ehingen (Donau)",
+  "lat": 48.287,
+  "lng": 9.715,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Ehingen."
+ },
+ "aldi-sued-ehingen": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Adolffstraße 44, 89584 Ehingen (Donau)",
+  "lat": 48.279,
+  "lng": 9.733,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Ehingen."
+ },
+ "mueller-ehingen": {
+  "name": "Müller Drogerie",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Marktstraße 1-3, 89584 Ehingen (Donau)",
+  "lat": 48.283,
+  "lng": 9.724,
+  "karriereUrl": "https://karriere.mueller.de",
+  "kurz": "Drogeriemarkt-Kette mit Sitz in Ulm, Filiale in der Ehinger Innenstadt."
+ },
+ "moebel-borst-ehingen": {
+  "name": "Möbel Borst (Hofmeister GmbH)",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Karpfenweg 8, 89584 Ehingen (Donau)",
+  "lat": 48.27,
+  "lng": 9.738,
+  "karriereUrl": "https://www.moebel-borst.de",
+  "kurz": "Großes Möbelhaus in Ehingen."
+ },
+ "deichmann-ehingen": {
+  "name": "Deichmann",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Talstraße 59, 89584 Ehingen (Donau)",
+  "lat": 48.281,
+  "lng": 9.727,
+  "karriereUrl": "https://karriere.deichmann.com",
+  "kurz": "Größter Schuhhändler Europas, Filiale in Ehingen."
+ },
+ "globetrotter-ulm": {
+  "name": "Globetrotter Ausrüstung",
+  "branche": "Sport",
+  "ort": "Ulm",
+  "adresse": "Hirschstraße 21, 89073 Ulm",
+  "lat": 48.399,
+  "lng": 9.99,
+  "karriereUrl": "https://karriere.globetrotter.de",
+  "kurz": "Großer Outdoor- und Sportausrüster in der Ulmer Innenstadt."
+ },
+ "ikea-ulm": {
+  "name": "IKEA Deutschland",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "89077 Ulm",
+  "lat": 48.408,
+  "lng": 9.945,
+  "karriereUrl": "https://jobs.ikea.com",
+  "kurz": "Großes Einrichtungshaus in Ulm."
+ },
+ "e-center-ulm-lehr": {
+  "name": "E center Ulm-Lehr (EDEKA)",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "89081 Ulm-Lehr",
+  "lat": 48.428,
+  "lng": 9.955,
+  "karriereUrl": "https://bewerbermanagement.edeka-suedwest.de",
+  "kurz": "Großer EDEKA-Markt im Ulmer Norden."
+ },
+ "e-center-sigmund-riedlingen": {
+  "name": "E Center Sigmund (EDEKA)",
+  "branche": "Handel",
+  "ort": "Riedlingen",
+  "adresse": "Daimlerstraße 1, 88499 Riedlingen",
+  "lat": 48.152,
+  "lng": 9.483,
+  "karriereUrl": "https://bewerbermanagement.edeka-suedwest.de",
+  "kurz": "Großer EDEKA-Markt in Riedlingen."
+ },
+ "e-center-laupheim": {
+  "name": "E center Laupheim (EDEKA)",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Erwin-Rentschler-Straße 9, 88471 Laupheim",
+  "lat": 48.227,
+  "lng": 9.887,
+  "karriereUrl": "https://bewerbermanagement.edeka-suedwest.de",
+  "kurz": "Großer EDEKA-Markt in Laupheim."
+ },
+ "globus-baumarkt-laupheim": {
+  "name": "Globus Baumarkt",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Neue Welt, 88471 Laupheim",
+  "lat": 48.236,
+  "lng": 9.878,
+  "karriereUrl": "https://karriere.globus-baumarkt.de",
+  "kurz": "Großer Baumarkt in Laupheim."
+ },
+ "penny-schelklingen": {
+  "name": "PENNY Markt",
+  "branche": "Handel",
+  "ort": "Schelklingen",
+  "adresse": "89601 Schelklingen",
+  "lat": 48.374,
+  "lng": 9.733,
+  "karriereUrl": "https://karriere.rewe-group.com/penny",
+  "kurz": "Discounter der REWE Group mit Markt in Schelklingen."
+ },
+ "uzin-utz-ulm": {
+  "name": "Uzin Utz SE",
+  "branche": "Logistik",
+  "ort": "Ulm",
+  "adresse": "Dieselstraße 3, 89079 Ulm",
+  "lat": 48.366,
+  "lng": 9.948,
+  "karriereUrl": "https://de.uzin-utz.com/karriere",
+  "kurz": "Hersteller von Bodenbau-Produkten mit Sitz im Ulmer Donautal."
+ },
+ "winkler-ulm": {
+  "name": "Winkler Unternehmensgruppe (Winkler Logistik)",
+  "branche": "Logistik",
+  "ort": "Ulm",
+  "adresse": "Siemensstraße 11, 89079 Ulm",
+  "lat": 48.367,
+  "lng": 9.952,
+  "karriereUrl": "https://www.winkler.de/karriere",
+  "kurz": "Großhändler für Lkw-Ersatzteile mit großem Lager."
+ },
+ "jacob-bek-ulm": {
+  "name": "Jacob Bek GmbH (thyssenkrupp)",
+  "branche": "Logistik",
+  "ort": "Ulm",
+  "adresse": "89079 Ulm",
+  "lat": 48.365,
+  "lng": 9.945,
+  "karriereUrl": "https://jobs.thyssenkrupp.com",
+  "kurz": "Unternehmen von thyssenkrupp im Ulmer Donautal."
+ },
+ "kuehne-nagel-dornstadt": {
+  "name": "Kühne+Nagel",
+  "branche": "Logistik",
+  "ort": "Dornstadt",
+  "adresse": "89160 Dornstadt",
+  "lat": 48.468,
+  "lng": 9.95,
+  "karriereUrl": "https://kuhne-nagel-ag-co-kg.contactrh.com",
+  "kurz": "Weltweiter Logistik-Konzern mit Standort bei Ulm."
+ },
+ "hofmeister-meincke-ulm": {
+  "name": "Hofmeister & Meincke (FRICKE Group)",
+  "branche": "Logistik",
+  "ort": "Ulm",
+  "adresse": "Dieselstraße 10, 89079 Ulm",
+  "lat": 48.366,
+  "lng": 9.946,
+  "karriereUrl": "https://www.fricke.de/karriere",
+  "kurz": "Großhändler für Fahrrad- und Zweiradteile im Ulmer Donautal."
+ },
+ "david-therapie-training-neu-ulm": {
+  "name": "David Therapie + Training",
+  "branche": "Sport",
+  "ort": "Neu-Ulm",
+  "adresse": "Neu-Ulm",
+  "lat": 48.392,
+  "lng": 10.011,
+  "karriereUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "kurz": "Fitness- und Therapiezentrum in Neu-Ulm."
+ },
+ "fitness-first-laupheim": {
+  "name": "Fitness First",
+  "branche": "Sport",
+  "ort": "Laupheim",
+  "adresse": "Laupheim",
+  "lat": 48.23,
+  "lng": 9.88,
+  "karriereUrl": "https://www.fitnessfirst.de/karriere",
+  "kurz": "Fitnessstudio-Kette mit Club in Laupheim."
+ },
+ "integrawell-neu-ulm": {
+  "name": "IntegraWell",
+  "branche": "Sport",
+  "ort": "Neu-Ulm",
+  "adresse": "Neu-Ulm",
+  "lat": 48.392,
+  "lng": 10.011,
+  "karriereUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "kurz": "Gesundheits- und Fitnessanbieter in Neu-Ulm."
+ },
+ "kieser-ulm": {
+  "name": "Kieser Training Ulm",
+  "branche": "Sport",
+  "ort": "Ulm",
+  "adresse": "Ulm",
+  "lat": 48.398,
+  "lng": 9.983,
+  "karriereUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "kurz": "Studio für gesundheitsorientiertes Krafttraining in Ulm."
+ },
+ "mcfit-neu-ulm": {
+  "name": "McFIT (RSG Group)",
+  "branche": "Sport",
+  "ort": "Neu-Ulm",
+  "adresse": "Neu-Ulm",
+  "lat": 48.392,
+  "lng": 10.011,
+  "karriereUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "kurz": "Große Fitnessstudio-Kette mit Studio in Neu-Ulm."
+ },
+ "rehamed-neu-ulm": {
+  "name": "REHAMED",
+  "branche": "Sport",
+  "ort": "Neu-Ulm",
+  "adresse": "Neu-Ulm",
+  "lat": 48.392,
+  "lng": 10.011,
+  "karriereUrl": "https://www.jobs-in-ulm.de/ausbildung/sport-und-fitnesskaufmann-ulm",
+  "kurz": "Therapie- und Trainingszentrum (Physio, Fitness) in Neu-Ulm."
+ }
+}

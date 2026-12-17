@@ -42,7 +42,11 @@ h2{font-size:30px;line-height:1.05;font-weight:900;margin:8px 0 6px}
 .big{display:block;width:100%;min-height:58px;border-radius:18px;background:var(--y);color:#fff;font-weight:800;font-size:18px;margin-top:20px}
 .ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
 /* swipe card */
-.stage{position:relative;height:min(62vh,540px);margin-top:4px}
+.stage{position:relative;height:min(58vh,520px);margin-top:4px}
+.prefbar{display:flex;gap:8px;margin-bottom:12px}
+.prefs{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:14px;flex:1;text-align:left}
+.prefs svg{width:20px;height:20px;flex:none}.prefs span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mute)}.prefs b{color:light-dark(#13295b,#9db5ee)}
+.prefs.undo{flex:none;color:var(--mute)}
 .card{position:absolute;inset:0;background:var(--card);border-radius:26px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;transition:transform .25s ease,opacity .25s}
 .card.drag{transition:none}
 .card .firm{font-weight:700;color:var(--mute);font-size:15px}
@@ -173,16 +177,17 @@ function render(){
 
 /* Entdecken: erst Interessen, dann Karten wischen */
 function renderSwipe(){
-  if(!S.likes){
-    const pick=new Set(ls.get("pick",[]));
+  if(!S.likes||S.edit){
+    const pick=new Set(S.likes?.length?S.likes:ls.get("pick",[]));
     const counts={};for(const j of all())counts[j.bereich]=(counts[j.bereich]||0)+1;
     const opts=BEREICHE.filter(b=>counts[b]);
     $("view").innerHTML=`<h2>Was macht dir Spaß?</h2><p class="lead">Tipp alles an, was dich interessiert. Du kannst es später ändern.</p>
     <div class="chips" id="pick">${opts.map(b=>`<button class="chip" data-b="${esc(b)}" aria-pressed="${pick.has(b)}">${esc(b)} <small>${counts[b]}</small></button>`).join("")}</div>
-    <button class="big" id="go">Los geht's</button><button class="big ghost" id="allb">Zeig mir einfach alles</button>`;
+    <button class="big" id="go">${S.edit?"Speichern":"Los geht's"}</button><button class="big ghost" id="allb">Zeig mir einfach alles</button>${S.edit?`<button class="big ghost" id="cancel">Abbrechen</button>`:""}`;
+    if(S.edit)$("cancel").onclick=()=>{S.edit=false;render()};
     $("pick").onclick=e=>{const c=e.target.closest(".chip");if(!c)return;const on=c.getAttribute("aria-pressed")!=="true";c.setAttribute("aria-pressed",on);on?pick.add(c.dataset.b):pick.delete(c.dataset.b);ls.set("pick",[...pick])};
-    $("go").onclick=()=>{S.likes=[...pick];ls.set("likes",S.likes);render()};
-    $("allb").onclick=()=>{S.likes=[];ls.set("likes",[]);render()};
+    $("go").onclick=()=>{S.likes=[...pick];S.edit=false;ls.set("likes",S.likes);ls.set("pick",S.likes);render()};
+    $("allb").onclick=()=>{S.likes=[];S.edit=false;ls.set("likes",[]);render()};
     return;
   }
   const deck=all().filter(j=>!S.seen[j.id]&&!S.saved[j.id]&&(!S.likes.length||S.likes.includes(j.bereich))).sort((a,b)=>((a.days??999)<=45?a.days:999)-((b.days??999)<=45?b.days:999)||(a.km??99)-(b.km??99));
@@ -193,7 +198,9 @@ function renderSwipe(){
     return;
   }
   const j=deck[0];
-  $("view").innerHTML=`<div class="stage"><article class="card" id="card">
+  const nSeen=Object.keys(S.seen).length;
+  $("view").innerHTML=`<div class="prefbar"><button class="prefs" id="prefs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>${S.likes.length?esc(S.likes.join(", ")):"Alle Bereiche"}</span><b>ändern</b></button>${nSeen?`<button class="prefs undo" id="undo" aria-label="Weggewischte Stellen zurückholen">↺ ${nSeen}</button>`:""}</div>
+  <div class="stage"><article class="card" id="card">
     <div class="stamp yes">MERKEN</div><div class="stamp no">NÖ</div>
     <div class="firm">${esc(j.firm.name||"")} · ${esc(j.firm.ort||"")}</div>
     <h3>${esc(j.titel)}</h3>
@@ -216,6 +223,8 @@ function renderSwipe(){
   const decide=yes=>{card.style.transform=`translateX(${yes?120:-120}%) rotate(${yes?18:-18}deg)`;card.style.opacity=0;
     if(yes){toggleSave(j.id,true);toast("Gemerkt ❤")}else{S.seen[j.id]=1;ls.set("seen",S.seen)}
     setTimeout(render,230)};
+  $("prefs").onclick=()=>{S.edit=true;render();$("view").scrollTop=0};
+  if(nSeen)$("undo").onclick=()=>{S.seen={};ls.set("seen",{});toast("Weggewischte sind wieder da");render()};
   $("bNo").onclick=()=>decide(false);$("bYes").onclick=()=>decide(true);$("bInfo").onclick=()=>openDetail(j.id);
   card.onclick=e=>{if(!card._moved)openDetail(j.id)};
   let x0=null,dx=0;

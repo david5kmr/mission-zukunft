@@ -105,6 +105,11 @@ textarea{width:100%;min-height:220px;border-radius:14px;border:2px solid var(--l
 .note{font-size:13px;color:var(--mute)}
 [hidden]{display:none!important}
 .inst{display:flex;align-items:center;gap:10px;background:#0c1b3d;color:#fff;padding:10px 14px;font-size:14px;font-weight:600}.inst span{flex:1}.instb{background:#fff;color:#13295b;border-radius:99px;padding:0 14px;min-height:40px;font-weight:800}.instx{color:#fff;font-size:24px;width:40px;height:40px}
+.seg{display:flex;background:var(--y2);border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;min-height:44px;border-radius:11px;font-weight:800;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.cnt{font-size:13px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--y);color:#fff;white-space:nowrap}
+.firmlink{font-weight:700;color:var(--mute);text-decoration:underline;text-underline-offset:3px;padding:6px 0;min-height:32px;text-align:left}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;z-index:20;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -129,7 +134,7 @@ textarea{width:100%;min-height:220px;border-radius:14px;border:2px solid var(--l
 const HOME={lat:48.2833,lng:9.7236}; // Ehingen (Donau)
 const BEREICHE=["Metall","Elektro","Kfz","Bau","Handwerk","Handel","Sport","Büro","Logistik","IT","Gesundheit","Labor","Gastro","Lebensmittel","Grün","Medien","Öffentlich"];
 const STATUS=["Gemerkt","Beworben","Gespräch","Zusage","Absage"];
-const S={jobs:[],firms:{},saved:{},seen:{},likes:[],view:"swipe",q:"",fB:"",fA:"",fK:"999",sort:"km",loaded:false};
+const S={jobs:[],firms:{},saved:{},seen:{},likes:[],view:"swipe",q:"",fB:"",fA:"",fK:"999",sort:"km",mode:"jobs",fq:"",loaded:false};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const url=u=>/^https:\/\//.test(u||"")?esc(u):"";
@@ -220,13 +225,53 @@ function renderSwipe(){
 }
 
 /* Suchen: Liste mit Filtern */
+const segHtml=()=>`<div class="seg" id="seg"><button data-m="jobs" aria-pressed="${S.mode==="jobs"}">Berufe</button><button data-m="firms" aria-pressed="${S.mode==="firms"}">Firmen</button></div>`;
+function bindSeg(){$("seg").onclick=e=>{const b=e.target.closest("[data-m]");if(!b||b.dataset.m===S.mode)return;S.mode=b.dataset.m;renderList();$("view").scrollTop=0}}
+function firmList(){
+  const by={};for(const j of all())(by[j.firmaId]??=[]).push(j);
+  const q=S.fq.toLowerCase();
+  return Object.entries(by).map(([id,jobs])=>({id,f:jobs[0].firm,jobs,km:jobs[0].km,next:jobs.filter(j=>j.days!=null).sort((a,b)=>a.days-b.days)[0]}))
+    .filter(x=>!q||((x.f.name||"")+" "+(x.f.ort||"")+" "+(x.f.branche||"")).toLowerCase().includes(q))
+    .sort((a,b)=>b.jobs.length-a.jobs.length||(a.f.name||"").localeCompare(b.f.name||"","de"));
+}
+function firmRows(list){
+  if(!list.length)return`<div class="empty"><b>Keine Firma gefunden</b>Versuch einen anderen Namen.</div>`;
+  return`<p class="note">${list.length} Firmen</p>`+list.map(x=>`<div class="item ${x.next?urg(x.next):""}" data-firm="${esc(x.id)}" role="button" tabindex="0">
+    <div class="t"><b>${esc(x.f.name||x.id)}</b><small>${esc(x.f.ort||"")}${x.km!=null&&x.km>=3?" · "+x.km+" km":""}${x.f.branche?" · "+esc(x.f.branche):""}</small>${x.next?`<span class="pill ${urg(x.next)}" style="display:table;margin-top:6px">${esc(deadlineShort(x.next))}</span>`:""}</div>
+    <span class="cnt">${x.jobs.length} ${x.jobs.length===1?"Stelle":"Stellen"}</span></div>`).join("");
+}
+function renderFirms(){
+  $("view").innerHTML=segHtml()+`<input class="search" id="fq" type="search" placeholder="Firma suchen, z. B. Liebherr" value="${esc(S.fq)}" aria-label="Firma suchen">
+  <div id="rows" style="margin-top:12px">${firmRows(firmList())}</div>`;
+  bindSeg();
+  $("fq").oninput=e=>{S.fq=e.target.value;$("rows").innerHTML=firmRows(firmList())};
+  $("view").onclick=e=>{const f=e.target.closest("[data-firm]");if(f)openFirm(f.dataset.firm)};
+  $("view").onkeydown=e=>{if(e.key==="Enter"){const f=e.target.closest("[data-firm]");if(f)openFirm(f.dataset.firm)}};
+}
+function openFirm(id){
+  const jobs=all().filter(j=>j.firmaId===id).sort((a,b)=>(a.days??999)-(b.days??999)||a.titel.localeCompare(b.titel,"de"));
+  const f=S.firms[id]||{};if(!jobs.length&&!f.name)return;
+  const k=jobs[0]?.km,m=jobs[0]?.min;
+  $("panel").innerHTML=`<div class="grab"></div><button class="close" id="x" aria-label="Schließen">×</button>
+  <div class="firm" style="color:var(--mute);font-weight:700">${esc(f.ort||"")}${k!=null&&k>=3?` · ${k} km / ca. ${m} Min`:""}</div>
+  <h3>${esc(f.name||id)}</h3>
+  ${f.kurz?`<p>${esc(f.kurz)}</p>`:""}
+  ${f.adresse?`<p class="note">${esc(f.adresse)}</p>`:""}
+  ${url(f.karriereUrl)?`<a class="apply" href="${url(f.karriereUrl)}" target="_blank" rel="noopener">Karriereseite der Firma →</a>`:""}
+  <h4>${jobs.length} ${jobs.length===1?"Ausbildungsplatz":"Ausbildungsplätze"} hier</h4>
+  <div id="fjobs">${rowsHtml(jobs).replace(/<p class="note">.*?<\/p>/,"")}</div>`;
+  $("sheet").classList.add("open");$("panel").scrollTop=0;
+  $("x").onclick=closeDetail;
+  $("fjobs").onclick=e=>{const h=e.target.closest("[data-h]");if(h){toggleSave(h.dataset.h);openFirm(id);return}const it=e.target.closest(".item");if(it)openDetail(it.dataset.id)};
+}
 function renderList(){
+  if(S.mode==="firms")return renderFirms();
   const list=all();
   const opts=[...new Set(list.map(j=>j.bereich))].sort();
   const q=S.q.toLowerCase();
   const rows=list.filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q)))
     .sort((a,b)=>S.sort==="geld"?(b.gehalt?.[0]||0)-(a.gehalt?.[0]||0):S.sort==="frist"?(a.days??999)-(b.days??999):(a.km??99)-(b.km??99));
-  $("view").innerHTML=`<input class="search" id="q" type="search" placeholder="Beruf oder Firma suchen" value="${esc(S.q)}" aria-label="Suchen">
+  $("view").innerHTML=segHtml()+`<input class="search" id="q" type="search" placeholder="Beruf suchen, z. B. Mechatroniker" value="${esc(S.q)}" aria-label="Suchen">
   <div class="row">
     <select id="fB" aria-label="Bereich"><option value="">Alle Bereiche</option>${opts.map(o=>`<option ${o===S.fB?"selected":""}>${esc(o)}</option>`).join("")}</select>
     <select id="fK" aria-label="Umkreis">${[[10,"bis 10 km"],[20,"bis 20 km"],[30,"bis 30 km"],[999,"Alle Orte"]].map(([k,t])=>`<option value="${k}" ${String(k)===S.fK?"selected":""}>${t}</option>`).join("")}</select>
@@ -239,7 +284,7 @@ function renderList(){
   <div id="rows">${rowsHtml(rows)}</div>`;
   $("q").oninput=e=>{S.q=e.target.value;$("rows").innerHTML=rowsHtml(filterAgain())};
   for(const id of["fB","fK","fA","sort"])$(id).onchange=e=>{S[id]=e.target.value;renderList()};
-  bindRows();
+  bindRows();bindSeg();
 }
 function filterAgain(){const q=S.q.toLowerCase();return all().filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q))).sort((a,b)=>S.sort==="geld"?(b.gehalt?.[0]||0)-(a.gehalt?.[0]||0):S.sort==="frist"?(a.days??999)-(b.days??999):(a.km??99)-(b.km??99))}
 function dueBox(list,title){
@@ -275,7 +320,7 @@ function openDetail(id){
   const sv=S.saved[id];const max=Math.max(...(j.gehalt||[]).filter(Boolean),1);
   const docs=j.unterlagen?.length?j.unterlagen:["Anschreiben","Lebenslauf","Letzte zwei Zeugnisse"];
   $("panel").innerHTML=`<div class="grab"></div><button class="close" id="x" aria-label="Schließen">×</button>
-  <div class="firm" style="color:var(--mute);font-weight:700">${esc(j.firm.name||"")} · ${esc(j.firm.ort||"")}</div>
+  <button class="firmlink" id="tofirm">${esc(j.firm.name||"")} · ${esc(j.firm.ort||"")} – alle Stellen ›</button>
   <h3>${esc(j.titel)}</h3>
   <p class="note">${esc(j.art||"Ausbildung")} · ${esc(j.dauer||"")} · Start ${esc(j.beginn||"–")}${j.km!=null?` · ${j.km} km / ca. ${j.min} Min`:""}</p>
   <p>${esc(j.beschreibung)}</p>
@@ -294,6 +339,7 @@ function openDetail(id){
   <p class="src">${url(j.firm.karriereUrl)?`<a href="${url(j.firm.karriereUrl)}" target="_blank" rel="noopener">Karriereseite der Firma</a> · `:""}${url(j.quelleUrl)?`<a href="${url(j.quelleUrl)}" target="_blank" rel="noopener">Quelle</a> · `:""}Stand ${esc(j.stand||"")}</p>`;
   $("sheet").classList.add("open");
   $("x").onclick=closeDetail;
+  $("tofirm").onclick=()=>openFirm(j.firmaId);
   $("docs").onchange=e=>{const i=e.target.dataset.d;if(!S.saved[id])toggleSave(id,true);const s=S.saved[id];s.docs={...s.docs,[i]:e.target.checked};persist(id)};
   $("st").onclick=e=>{const c=e.target.closest("[data-s]");if(!c)return;if(!S.saved[id])toggleSave(id,true);S.saved[id].status=c.dataset.s;persist(id);for(const b of $("st").children)b.setAttribute("aria-pressed",b===c);toast("Status: "+c.dataset.s)};
   $("share").onclick=async()=>{const t=`${j.titel} bei ${j.firm.name||""} (${j.firm.ort||""}) – Frist: ${deadlineLabel(j)}`,u=j.bewerbungsUrl||location.href;

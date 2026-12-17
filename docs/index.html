@@ -42,21 +42,24 @@ h2{font-size:30px;line-height:1.05;font-weight:900;margin:8px 0 6px}
 .big{display:block;width:100%;min-height:58px;border-radius:18px;background:var(--y);color:#fff;font-weight:800;font-size:18px;margin-top:20px}
 .ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
 /* swipe card */
-.stage{position:relative;height:min(58vh,520px);margin-top:4px}
+.stage{position:relative;height:clamp(300px,calc(100dvh - 322px),540px);margin-top:4px}
 .prefbar{display:flex;gap:8px;margin-bottom:12px}
 .prefs{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:14px;flex:1;text-align:left}
 .prefs svg{width:20px;height:20px;flex:none}.prefs span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--mute)}.prefs b{color:light-dark(#13295b,#9db5ee)}
 .prefs.undo{flex:none;color:var(--mute)}
-.card{position:absolute;inset:0;background:var(--card);border-radius:26px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;transition:transform .25s ease,opacity .25s}
+.card{position:absolute;inset:0;background:var(--card);border-radius:26px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.08);padding:22px;display:flex;flex-direction:column;touch-action:pan-y;user-select:none;transition:transform .25s ease,opacity .25s;overflow:hidden}
 .card.drag{transition:none}
 .card .firm{font-weight:700;color:var(--mute);font-size:15px}
 h3{hyphens:auto;overflow-wrap:break-word}
-.card h3{font-size:clamp(22px,7vw,28px);line-height:1.08;font-weight:900;margin:6px 0 14px}
+.card h3{font-size:clamp(22px,7vw,28px);line-height:1.08;font-weight:900;margin:6px 0 14px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;flex:none}
+.card .facts,.card .dl{flex:none}
+@media(max-height:740px),(max-width:360px){.card{padding:16px}.card h3{font-size:clamp(20px,6.4vw,24px);margin:4px 0 10px;-webkit-line-clamp:3}.fact{padding:8px 10px}.fact b{font-size:17px}.card .dl{margin-bottom:10px;padding:8px 12px}.card p{-webkit-line-clamp:2;margin-top:10px}.acts{margin-top:12px}.round{width:60px;height:60px}}
+@media(max-height:700px){.card .facts .fact:nth-child(n+3){display:none}}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .fact{background:var(--y2);border-radius:14px;padding:10px 12px}
 .fact b{display:block;font-size:20px;font-weight:800;line-height:1.15}
 .fact span{font-size:13px;color:var(--mute)}
-.card p{margin:14px 0 0;color:var(--mute);overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical}
+.card p{margin:14px 0 0;color:var(--mute);overflow:hidden;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;flex:0 1 auto;min-height:0;-webkit-mask-image:linear-gradient(#000 calc(100% - 1.4em),transparent);mask-image:linear-gradient(#000 calc(100% - 1.4em),transparent)}
 .stamp{position:absolute;top:22px;right:22px;font-weight:900;font-size:22px;padding:4px 12px;border:4px solid;border-radius:10px;opacity:0;transform:rotate(12deg)}
 .stamp.yes{color:var(--grn)}.stamp.no{color:var(--red);left:22px;right:auto;transform:rotate(-12deg)}
 .acts{display:flex;justify-content:center;gap:18px;margin-top:18px}
@@ -70,7 +73,8 @@ h3{hyphens:auto;overflow-wrap:break-word}
 .row{display:flex;gap:10px;align-items:center;margin:12px 0}
 .row select{flex:1;min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:0 10px;font-size:16px}
 .item{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px;width:100%;text-align:left}
-.item .t{flex:1}
+.item .t{flex:1;min-width:0}
+.item b,.item small,.due b,.due small,.firm{overflow-wrap:anywhere;hyphens:auto}
 .item b{display:block;font-size:17px;line-height:1.2}
 .item small{color:var(--mute);font-size:14px}
 .pill{font-size:13px;font-weight:700;border-radius:99px;padding:3px 10px;background:var(--y2);white-space:nowrap}
@@ -80,8 +84,8 @@ h3{hyphens:auto;overflow-wrap:break-word}
 .dl.hot{background:var(--red);color:#fff}.dl.soon{background:var(--soon);color:#fff}.dl.set{background:var(--y);color:#fff}.dl.open{background:var(--y2);color:var(--ink)}
 .item.hot{border-left:6px solid var(--red)}.item.soon{border-left:6px solid var(--soon)}
 .due{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:16px}
-.due h4{margin:0 0 8px;font-size:15px}.due button{display:flex;width:100%;gap:10px;align-items:center;text-align:left;padding:8px 0;min-height:44px;border-top:1px solid var(--line)}
-.due button b{flex:1;font-size:15px;line-height:1.25}
+.due h4{margin:0 0 8px;font-size:15px}.due button{display:block;width:100%;text-align:left;padding:8px 0;min-height:44px;border-top:1px solid var(--line)}
+.due button b{display:block;font-size:15px;line-height:1.25}.due button .pill{display:inline-block;margin-top:5px}
 .heart{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;flex:none}
 .heart svg{width:24px;height:24px}
 .heart[aria-pressed=true]{color:var(--red)}
@@ -93,7 +97,7 @@ h3{hyphens:auto;overflow-wrap:break-word}
 .panel{background:var(--bg);width:100%;max-width:640px;max-height:92vh;overflow-y:auto;border-radius:26px 26px 0 0;padding:10px 20px calc(env(safe-area-inset-bottom) + 24px)}
 .grab{width:44px;height:5px;background:var(--line);border-radius:9px;margin:4px auto 10px}
 .close{float:right;width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:22px;line-height:1}
-.panel h3{font-size:28px;line-height:1.08;font-weight:900;margin:4px 0 4px}
+.panel h3{font-size:clamp(22px,7vw,28px);line-height:1.08;font-weight:900;margin:4px 0 4px}
 .panel h4{font-size:15px;margin:22px 0 8px;font-weight:800}
 .panel ul{margin:0;padding-left:20px}
 .bars{display:grid;gap:6px}
@@ -118,8 +122,9 @@ textarea{width:100%;min-height:220px;border-radius:14px;border:2px solid var(--l
 .tier.A{background:#c8920c}.tier.B{background:#5b78b8}.tier.C{background:#a0683d}.tier.x{background:var(--line);color:var(--mute)}
 .tierbox{display:flex;gap:12px;align-items:flex-start;background:var(--y2);border-radius:14px;padding:12px 14px;margin:12px 0}
 .tierbox .tier{width:38px;height:38px;font-size:20px;border-radius:10px;margin:0}
-.tierbox p{margin:0}.legend{font-size:13px;color:var(--mute);margin-top:6px}
-.tchips{display:flex;gap:6px;margin:10px 0 0}.tchips .chip{min-height:40px;padding:4px 10px;font-size:14px;flex:1;white-space:nowrap}.tchips .tier{margin-right:4px}
+.tierbox p{margin:0}.tierbox p+p{margin-top:4px;font-size:15px}.legend{font-size:13px;color:var(--mute);margin-top:6px}
+.tchips{display:flex;gap:6px;margin:10px 0 0}.tchips .chip{min-height:40px;padding:4px 8px;font-size:14px;flex:1 1 auto;white-space:nowrap;min-width:0}.tchips .tier{margin-right:4px}
+@media(max-width:380px){.tchips{gap:4px}.tchips .chip{font-size:13px;padding:4px 6px}.tchips .tier{width:18px;height:18px;font-size:11px;margin-right:3px}}
 #map{height:calc(100dvh - 300px);min-height:360px;border-radius:18px;border:1px solid var(--line);z-index:0}
 .leaflet-popup-content{font:14px/1.4 Archivo,system-ui,sans-serif;margin:12px 14px}
 .leaflet-popup-content b{display:block;font-size:15px}.mapbtn{margin-top:8px;background:#13295b;color:#fff;border-radius:99px;padding:6px 14px;font-weight:800}
@@ -300,7 +305,7 @@ function renderMap(){
   bindSeg();bindTier(renderMap);
   loadLeaflet().then(L=>{
     if(mapObj){mapObj.remove();mapObj=null}
-    mapObj=L.map("map",{zoomControl:true}).setView([HOME.lat,HOME.lng],10);
+    mapObj=L.map("map",{zoomControl:true,scrollWheelZoom:false}).setView([HOME.lat,HOME.lng],10);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(mapObj);
     const ring=L.circle([HOME.lat,HOME.lng],{radius:30000,color:"#13295b",weight:1,fillOpacity:.04}).addTo(mapObj);mapObj.fitBounds(ring.getBounds(),{padding:[4,4]});
     L.circleMarker([HOME.lat,HOME.lng],{radius:7,color:"#fff",weight:2,fillColor:"#d1342f",fillOpacity:1}).addTo(mapObj).bindTooltip("Ehingen");

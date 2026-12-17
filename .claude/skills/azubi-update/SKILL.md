@@ -1,11 +1,11 @@
 ---
 name: azubi-update
-description: Aktualisiert die Ausbildungsplätze in der App "Mission Zukunft" (GitHub Pages, Repo azubi-finder). Verwenden bei "/azubi-update", "aktualisiere die Ausbildungsplätze", "Firma X neu einlesen", "nimm Firma Y dazu", "wirf Firma Z raus", "check die Fristen".
+description: Aktualisiert die Ausbildungsplätze in der App "Mission Zukunft" (GitHub Pages, Repo mission-zukunft). Verwenden bei "/azubi-update", "aktualisiere die Ausbildungsplätze", "Firma X neu einlesen", "nimm Firma Y dazu", "wirf Firma Z raus", "check die Fristen".
 ---
 
 # Azubi Finder aktualisieren
 
-Die App liegt in `docs/` und wird über GitHub Pages ausgeliefert (https://david5kmr.github.io/azubi-finder/).
+Die App liegt in `docs/` und wird über GitHub Pages ausgeliefert (https://david5kmr.github.io/mission-zukunft/).
 Sie lädt ihre Stellen aus `docs/data.json`. Quelle der Wahrheit: `data/firms.json` und `data/jobs.json`;
 `tools/merge.mjs` erzeugt daraus `docs/data.json`. Gemerkte Stellen liegen auf dem Handy des Nutzers
 und bleiben bei jedem Update erhalten.

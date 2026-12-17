@@ -5,6 +5,7 @@
 //
 //   node tools/merge.mjs [recherche1.json recherche2.json ...]
 //   node tools/merge.mjs --remove-firm liebherr-ehingen
+// Recherche-Datei mit "replaceFirms": [ids] ersetzt alle Stellen dieser Firmen.
 import fs from "node:fs";
 import path from "node:path";
 
@@ -33,6 +34,12 @@ const problems = [];
 for (const file of args) {
   const r = read(file, null);
   if (!r) { problems.push(`${file}: nicht lesbar`); continue; }
+  // replaceFirms: diese Firmen wurden vollständig neu erfasst -> alte Stellen vorher entfernen
+  for (const fid of r.replaceFirms || []) {
+    const id = slug(fid);
+    if (!(r.jobs || []).some(j => slug(j.firmaId) === id)) { problems.push(`replaceFirms ${id}: keine neuen Stellen, Bestand bleibt`); continue; }
+    for (const [k, j] of Object.entries(jobs)) if (j.firmaId === id) { delete jobs[k]; removed.add(k); }
+  }
   for (const f of r.firms || []) {
     if (!f.id || !f.name) { problems.push(`Firma ohne id/name in ${file}`); continue; }
     const id = slug(f.id);
@@ -64,10 +71,18 @@ fs.writeFileSync(D("jobs.json"), JSON.stringify(jobs, null, 1));
 
 
 const byB = {}; for (const j of Object.values(jobs)) byB[j.bereich] = (byB[j.bereich] || 0) + 1;
-console.log(`Firmen: ${Object.keys(firms).length}  Stellen: ${Object.keys(jobs).length}  Entfernt: ${removed.size}`);
+console.log(`Firmen: ${Object.keys(firms).length}  Stellen: ${Object.keys(jobs).length}  Entfernt: ${[...removed].filter(k => !k.startsWith("firm:") && !jobs[k]).length}`);
 console.log("Bereiche:", byB);
 if (problems.length) console.log("Hinweise:\n - " + problems.join("\n - "));
 
 // Datendatei für die App (wird mit publish_files als data.json neben index.html hochgeladen)
-fs.writeFileSync(path.join(root, "docs", "data.json"), JSON.stringify({ stand: today, firms, jobs }));
+// Einstufung A/B/C aus data/tiers.json ({id:{tier,mitarbeiter,tarif,grund,quelle}}) an die Firmen hängen
+const tiers = read(D("tiers.json"), {});
+const outFirms = Object.fromEntries(Object.entries(firms).map(([id, f]) => {
+  const t = tiers[id];
+  return [id, t ? { ...f, tier: t.tier, mitarbeiter: t.mitarbeiter, tarif: t.tarif, tierGrund: t.grund } : f];
+}));
+const untiered = Object.keys(firms).filter(id => !tiers[id]);
+if (untiered.length) console.log(`Ohne Einstufung (${untiered.length}): ${untiered.join(", ")}`);
+fs.writeFileSync(path.join(root, "docs", "data.json"), JSON.stringify({ stand: today, firms: outFirms, jobs }));
 console.log(`data.json geschrieben (${Math.round(fs.statSync(path.join(root, "docs", "data.json")).size / 1024)} KB)`);

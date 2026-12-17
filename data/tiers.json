@@ -1,0 +1,1416 @@
+{
+ "liebherr-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "Liebherr-Gruppe ca. 50.000 (Werk Ehingen ca. 3.500)",
+  "tarif": "ja",
+  "grund": "Weltkonzern, im Werk Ehingen arbeiten mehrere tausend Leute, Tarifgehalt (IG Metall).",
+  "quelle": ""
+ },
+ "diehl-aviation-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "Diehl-Konzern ca. 17.000 (Laupheim über 1.000)",
+  "tarif": "ja",
+  "grund": "Großer Konzern der Luftfahrtbranche, Standort Laupheim mit über 1.000 Leuten, Tarifgehalt.",
+  "quelle": ""
+ },
+ "wieland-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 9.000 weltweit (Ulm ca. 3.000)",
+  "tarif": "ja",
+  "grund": "Weltweit tätiger Metallkonzern mit Sitz in Ulm, Tarifgehalt.",
+  "quelle": ""
+ },
+ "teva-ulm": {
+  "tier": "A",
+  "mitarbeiter": "Teva Deutschland ca. 2.500 (Ulm/Blaubeuren)",
+  "tarif": "ja",
+  "grund": "Großer Pharmakonzern (ratiopharm), über tausend Leute in der Region, Tarifgehalt (Chemie).",
+  "quelle": ""
+ },
+ "rentschler-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.500 (Hauptsitz Laupheim)",
+  "tarif": "unbekannt",
+  "grund": "Großes Biotech-Unternehmen mit über 1.000 Leuten in Laupheim.",
+  "quelle": ""
+ },
+ "hensoldt-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 8.000 weltweit (Ulm ca. 3.000)",
+  "tarif": "ja",
+  "grund": "Großer Rüstungselektronik-Konzern mit tausenden Leuten in Ulm, Tarifgehalt.",
+  "quelle": ""
+ },
+ "uhlmann-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "ca. 2.700 weltweit (Laupheim ca. 1.800)",
+  "tarif": "ja",
+  "grund": "Großer Maschinenbauer aus Laupheim mit weit über 1.000 Leuten, Tarifgehalt.",
+  "quelle": ""
+ },
+ "jermi-laupheim": {
+  "tier": "B",
+  "mitarbeiter": "ca. 400–600",
+  "tarif": "unbekannt",
+  "grund": "Mittelständisches Familienunternehmen (Käserei) mit mehreren hundert Mitarbeitenden.",
+  "quelle": "https://www.yumda.com/de/firmen/1029207/jermi-kaesewerk-gmbh.html"
+ },
+ "ulrich-medical-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 600 (davon ca. 550 in Ulm)",
+  "tarif": "unbekannt",
+  "grund": "Mittelständischer Medizintechnik-Hersteller mit rund 600 Mitarbeitenden.",
+  "quelle": "https://www.ihk.de/ulm/online-magazin/neuer-inhalt15-jahre-wachstum-am-stueck-6653356"
+ },
+ "man-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "MAN Truck & Bus ca. 30.000 (Traton/VW)",
+  "tarif": "ja",
+  "grund": "Großer Lkw-Konzern (Volkswagen-Gruppe), Tarifgehalt.",
+  "quelle": ""
+ },
+ "schoeler-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 300 (Stand 2012)",
+  "tarif": "unbekannt",
+  "grund": "Mittelständischer Gabelstapler-Händler mit mehreren hundert Mitarbeitenden an mehreren Standorten.",
+  "quelle": "https://www.wirtschaftsforum.de/interviews/schoeler-foerdertechnik-ag/es-geht-hoch-hinaus"
+ },
+ "db-regio-ulm": {
+  "tier": "A",
+  "mitarbeiter": "DB-Konzern ca. 330.000",
+  "tarif": "ja",
+  "grund": "Deutsche Bahn – einer der größten Arbeitgeber Deutschlands, Tarifgehalt.",
+  "quelle": ""
+ },
+ "swu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.200",
+  "tarif": "ja",
+  "grund": "Stadtwerke im Besitz der Städte Ulm und Neu-Ulm, über 1.000 Leute, Tarifgehalt (TV-V).",
+  "quelle": ""
+ },
+ "leonhard-weiss-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 7.000",
+  "tarif": "ja",
+  "grund": "Großes Bauunternehmen mit mehreren tausend Leuten, Tarifgehalt (Bau).",
+  "quelle": ""
+ },
+ "geiger-schuele-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 370",
+  "tarif": "unbekannt",
+  "grund": "Mittelständisches Bauunternehmen aus Ulm mit rund 370 Mitarbeitenden (Teil der Geiger-Gruppe).",
+  "quelle": "https://www.ausbildung.de/unternehmen/geiger-schuele-bau-gmbh-co-kg/stellen/"
+ },
+ "fensterle-ertingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 200",
+  "tarif": "unbekannt",
+  "grund": "Mittelständisches Bauunternehmen mit rund 200 Mitarbeitenden.",
+  "quelle": "https://talents.studysmarter.de/companies/fensterle-bauunternehmen-gmbh/"
+ },
+ "haerle-bau-maselheim": {
+  "tier": "B",
+  "mitarbeiter": "ca. 90–100",
+  "tarif": "unbekannt",
+  "grund": "Familien-Bauunternehmen in 4. Generation mit rund 100 Mitarbeitenden.",
+  "quelle": "https://baukobox.de/en/producers/438-harle-hoch-und-tiefbau-betonfertigteile-gmbh-co-kg"
+ },
+ "schmid-baltringen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 350",
+  "tarif": "unbekannt",
+  "grund": "Familien-Bauunternehmen mit rund 350 Mitarbeitenden.",
+  "quelle": "https://www.schwaebische.de/regional/biberach/baltringen/bauunternehmen-schmid-feiert-60-jahre-1753129"
+ },
+ "schwenk-allmendingen": {
+  "tier": "A",
+  "mitarbeiter": "SCHWENK-Gruppe ca. 5.000",
+  "tarif": "ja",
+  "grund": "Großer Baustoffkonzern aus Ulm mit tausenden Mitarbeitenden, Tarifgehalt.",
+  "quelle": ""
+ },
+ "heidelberg-materials-schelklingen": {
+  "tier": "A",
+  "mitarbeiter": "Konzern ca. 50.000 weltweit",
+  "tarif": "ja",
+  "grund": "Weltgrößter Zementkonzern (DAX), Tarifgehalt.",
+  "quelle": ""
+ },
+ "autobahn-dornstadt": {
+  "tier": "A",
+  "mitarbeiter": "ca. 14.000",
+  "tarif": "ja",
+  "grund": "Bundeseigene Gesellschaft (öffentlicher Arbeitgeber) mit tausenden Leuten, Tarifgehalt.",
+  "quelle": ""
+ },
+ "elektro-forstner-uttenweiler": {
+  "tier": "C",
+  "mitarbeiter": "6–50 (laut Stellenanzeige)",
+  "tarif": "unbekannt",
+  "grund": "Familienbetrieb im Elektrohandwerk mit weniger als 50 Mitarbeitenden.",
+  "quelle": "https://www.make-it-in-germany.com/de/arbeiten-in-deutschland/jobboerse/job/job-10000-1208015205-S"
+ },
+ "baur-gebaeudetechnik-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbetrieb (Gebäudetechnik) in Laupheim, genaue Größe unbekannt – vermutlich eher klein.",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207518943-S"
+ },
+ "wolfmaier-laupheim": {
+  "tier": "B",
+  "mitarbeiter": "ca. 80",
+  "tarif": "unbekannt",
+  "grund": "Familienbetrieb (seit 1953) mit rund 80 Mitarbeitenden.",
+  "quelle": "https://adresse.dastelefonbuch.de/Laupheim/3-Haustechnik-Wolfmaier-Haustechnik-GmbH-Laupheim-Riedweg.html"
+ },
+ "fundel-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Kleiner Familienbetrieb (Sanitär/Heizung), genaue Größe unbekannt.",
+  "quelle": "https://www.fundel-sanitaer.de/ueber-uns/ausbildung"
+ },
+ "dachbau-muehlen-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "6–50 (laut Stellenanzeige)",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbetrieb (Dach) mit weniger als 50 Mitarbeitenden, seit über 50 Jahren in Ehingen.",
+  "quelle": "https://www.make-it-in-germany.com/de/arbeiten-in-deutschland/jobboerse/job/job-10000-1206995055-S"
+ },
+ "zimmerei-stoss-allmendingen": {
+  "tier": "C",
+  "mitarbeiter": "unter 6 (laut Stellenanzeige)",
+  "tarif": "unbekannt",
+  "grund": "Sehr kleiner Handwerksbetrieb mit weniger als 6 Mitarbeitenden – sehr persönlich.",
+  "quelle": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1206646950-S"
+ },
+ "landratsamt-alb-donau-kreis-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.700 (Kreisverwaltung)",
+  "tarif": "ja",
+  "grund": "Öffentliche Verwaltung des Landkreises, sicherer Arbeitsplatz, Tarifgehalt (TVöD).",
+  "quelle": ""
+ },
+ "stadt-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "ca. 500 (Stadtverwaltung)",
+  "tarif": "ja",
+  "grund": "Öffentlicher Arbeitgeber (Stadtverwaltung), sicherer Job mit Tarifgehalt (TVöD).",
+  "quelle": ""
+ },
+ "adk-gmbh-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "ca. 2.000",
+  "tarif": "ja",
+  "grund": "Kreiseigener Klinikverbund (Alb-Donau-Kreis) mit rund 2.000 Leuten, Tarifgehalt.",
+  "quelle": ""
+ },
+ "uniklinik-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 6.000",
+  "tarif": "ja",
+  "grund": "Großes Universitätsklinikum mit tausenden Beschäftigten, Tarifgehalt.",
+  "quelle": ""
+ },
+ "seeberger-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 800",
+  "tarif": "unbekannt",
+  "grund": "Mittelständisches Familienunternehmen (Nüsse/Trockenfrüchte) mit rund 800 Mitarbeitenden.",
+  "quelle": "https://innovationsregion-ulm.de/mitgliederliste/seeberger-gmbh/?lang=en"
+ },
+ "axians-infoma-ulm": {
+  "tier": "A",
+  "mitarbeiter": "unbekannt (Teil von VINCI Energies, weltweit über 90.000)",
+  "tarif": "unbekannt",
+  "grund": "Software-Firma aus Ulm, gehört zum Weltkonzern VINCI; eigene Größe nicht gefunden.",
+  "quelle": "https://www.webvalid.de/company/Axians+Infoma+GmbH,+Ulm/HRB+1961"
+ },
+ "zoll-ulm": {
+  "tier": "A",
+  "mitarbeiter": "Zoll bundesweit ca. 48.000",
+  "tarif": "ja",
+  "grund": "Bundesbehörde – Ausbildung als Beamter, sehr sicherer Arbeitsplatz.",
+  "quelle": ""
+ },
+ "polizei-bw-biberach": {
+  "tier": "A",
+  "mitarbeiter": "Polizei BW ca. 35.000",
+  "tarif": "ja",
+  "grund": "Landesbehörde – Ausbildung als Beamter, sehr sicherer Arbeitsplatz.",
+  "quelle": ""
+ },
+ "aok-ulm-biberach": {
+  "tier": "A",
+  "mitarbeiter": "AOK BW ca. 11.000",
+  "tarif": "ja",
+  "grund": "Große gesetzliche Krankenkasse (öffentlich-rechtlich), Tarifgehalt.",
+  "quelle": ""
+ },
+ "finanzamt-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "Steuerverwaltung BW ca. 15.000",
+  "tarif": "ja",
+  "grund": "Landesbehörde – Ausbildung als Beamter, sehr sicherer Arbeitsplatz.",
+  "quelle": ""
+ },
+ "stadt-blaubeuren": {
+  "tier": "A",
+  "mitarbeiter": "ca. 200 (Stadtverwaltung)",
+  "tarif": "ja",
+  "grund": "Öffentlicher Arbeitgeber (Stadtverwaltung), sicherer Job mit Tarifgehalt (TVöD).",
+  "quelle": ""
+ },
+ "vr-bank-alb-blau-donau-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 157 (2025)",
+  "tarif": "ja",
+  "grund": "Regionale Genossenschaftsbank mit rund 160 Mitarbeitenden und 10 Filialen, Tarifgehalt.",
+  "quelle": "https://www.schwaebische.de/regional/ulm-alb-donau/ehingen/vr-bank-alb-blau-donau-will-generalversammlung-abschaffen-3697244"
+ },
+ "sparkasse-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.100",
+  "tarif": "ja",
+  "grund": "Öffentlich-rechtliche Bank mit über 1.000 Leuten, Tarifgehalt (TVöD-S).",
+  "quelle": ""
+ },
+ "commerzbank-ulm": {
+  "tier": "A",
+  "mitarbeiter": "Konzern ca. 40.000",
+  "tarif": "ja",
+  "grund": "Große deutsche Bank (DAX), Tarifgehalt.",
+  "quelle": ""
+ },
+ "sparda-bank-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 665",
+  "tarif": "ja",
+  "grund": "Genossenschaftsbank in ganz Baden-Württemberg mit rund 665 Mitarbeitenden, Tarifgehalt.",
+  "quelle": "https://www.ausbildung.de/unternehmen/sparda-bank-bw/faq/"
+ },
+ "r-und-v-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "R+V-Konzern ca. 16.000",
+  "tarif": "ja",
+  "grund": "Großer Versicherungskonzern, Tarifgehalt.",
+  "quelle": ""
+ },
+ "kaufland-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "Kaufland Deutschland ca. 90.000",
+  "tarif": "ja",
+  "grund": "Bundesweite Supermarkt-Kette (Schwarz-Gruppe), Tarifgehalt.",
+  "quelle": ""
+ },
+ "kaufland-ulm": {
+  "tier": "A",
+  "mitarbeiter": "Kaufland Deutschland ca. 90.000",
+  "tarif": "ja",
+  "grund": "Bundesweite Supermarkt-Kette (Schwarz-Gruppe), Tarifgehalt.",
+  "quelle": ""
+ },
+ "lidl-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "Lidl Deutschland ca. 100.000",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discounter-Kette (Schwarz-Gruppe) mit strukturierter Ausbildung.",
+  "quelle": ""
+ },
+ "aldi-sued-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "ALDI SÜD Deutschland ca. 50.000",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discounter-Kette mit strukturierter Ausbildung und guter Vergütung.",
+  "quelle": ""
+ },
+ "mueller-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "ca. 35.000 Europa",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette aus Ulm mit über 900 Filialen.",
+  "quelle": ""
+ },
+ "moebel-borst-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 200",
+  "tarif": "unbekannt",
+  "grund": "Regionales Möbelhaus mit rund 200 Mitarbeitenden.",
+  "quelle": "https://www.aroundhome.de/fachfirmen/firma/mobel-borst-gmbh-co-kg/"
+ },
+ "deichmann-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "Deichmann Deutschland ca. 16.000",
+  "tarif": "ja",
+  "grund": "Bundesweite Schuh-Kette, Tarifgehalt.",
+  "quelle": ""
+ },
+ "globetrotter-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.700 (Teil von Fenix Outdoor)",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Outdoor-Kette mit über 1.000 Mitarbeitenden.",
+  "quelle": ""
+ },
+ "ikea-ulm": {
+  "tier": "A",
+  "mitarbeiter": "IKEA Deutschland ca. 20.000",
+  "tarif": "ja",
+  "grund": "Weltweiter Möbelkonzern, Tarifgehalt.",
+  "quelle": ""
+ },
+ "e-center-ulm-lehr": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt (selbstständiger EDEKA-Kaufmann)",
+  "tarif": "unbekannt",
+  "grund": "Selbstständig geführter EDEKA-Markt im großen EDEKA-Verbund, Größe des Betriebs nicht geprüft.",
+  "quelle": ""
+ },
+ "e-center-sigmund-riedlingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 80 im Markt Riedlingen (Kaufmann mit 3 Märkten)",
+  "tarif": "unbekannt",
+  "grund": "Selbstständiger EDEKA-Kaufmann mit 3 Märkten, rund 80 Leute im Markt Riedlingen.",
+  "quelle": "https://verbund.edeka/verbunds-website/regionsseiten_ez/sw/presse/pressemitteilungen/2026_02_25_neue-fuehrung_e-center-riedlingen.pdf"
+ },
+ "e-center-laupheim": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt (selbstständiger EDEKA-Kaufmann)",
+  "tarif": "unbekannt",
+  "grund": "Selbstständig geführter EDEKA-Markt im großen EDEKA-Verbund, Größe des Betriebs nicht geprüft.",
+  "quelle": ""
+ },
+ "globus-baumarkt-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "Globus Baumarkt ca. 8.000",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Baumarkt-Kette mit tausenden Mitarbeitenden.",
+  "quelle": ""
+ },
+ "penny-schelklingen": {
+  "tier": "A",
+  "mitarbeiter": "REWE Group ca. 390.000",
+  "tarif": "ja",
+  "grund": "Bundesweite Discounter-Kette (REWE Group), Tarifgehalt.",
+  "quelle": ""
+ },
+ "uzin-utz-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.500 weltweit",
+  "tarif": "unbekannt",
+  "grund": "Börsennotiertes Bauchemie-Unternehmen aus Ulm mit über 1.000 Mitarbeitenden.",
+  "quelle": ""
+ },
+ "winkler-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.600 (Gruppe, über 40 Standorte)",
+  "tarif": "unbekannt",
+  "grund": "Großer Lkw-Teile-Händler mit über 1.600 Mitarbeitenden an mehr als 40 Standorten.",
+  "quelle": "https://www.winkler.de/en/company/"
+ },
+ "jacob-bek-ulm": {
+  "tier": "A",
+  "mitarbeiter": "thyssenkrupp-Konzern ca. 95.000",
+  "tarif": "ja",
+  "grund": "Teil des Weltkonzerns thyssenkrupp, Tarifgehalt.",
+  "quelle": ""
+ },
+ "kuehne-nagel-dornstadt": {
+  "tier": "A",
+  "mitarbeiter": "weltweit ca. 80.000",
+  "tarif": "unbekannt",
+  "grund": "Einer der größten Logistik-Konzerne der Welt.",
+  "quelle": ""
+ },
+ "hofmeister-meincke-ulm": {
+  "tier": "A",
+  "mitarbeiter": "FRICKE Gruppe ca. 3.500",
+  "tarif": "unbekannt",
+  "grund": "Teil der FRICKE Gruppe (bundesweiter Nutzfahrzeugteile-Händler) mit tausenden Mitarbeitenden.",
+  "quelle": "https://www.wirtschaftsforum.de/portraits/hofmeister-meincke-gmbh/vorgelebte-kompetenz-fuer-nutzfahrzeuge"
+ },
+ "david-therapie-training-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Einzelnes Therapie- und Trainingsstudio in Neu-Ulm, eher kleines Team (genaue Zahl unbekannt).",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206698708-S"
+ },
+ "fitness-first-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "Fitness First Deutschland ca. 3.000",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Fitnessstudio-Kette.",
+  "quelle": ""
+ },
+ "integrawell-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Einzelnes Gesundheits-/Fitnessstudio, genaue Größe nicht gefunden – vermutlich klein.",
+  "quelle": ""
+ },
+ "kieser-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt (Franchise-Studio)",
+  "tarif": "unbekannt",
+  "grund": "Einzelnes Kieser-Studio (Franchise einer bekannten Marke), meist kleines Team.",
+  "quelle": ""
+ },
+ "mcfit-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "RSG Group ca. 5.000+",
+  "tarif": "unbekannt",
+  "grund": "Studio der bundesweiten Fitness-Kette McFIT (RSG Group).",
+  "quelle": ""
+ },
+ "rehamed-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "11–50 (laut Stellenportal)",
+  "tarif": "unbekannt",
+  "grund": "Therapie- und Trainingszentrum mit weniger als 50 Mitarbeitenden.",
+  "quelle": "https://join.com/companies/rehamed-neuulm/jobs/14182766"
+ },
+ "held-stroehle-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 400 (VW Group Retail ca. 9.000)",
+  "tarif": "ja",
+  "grund": "Autohaus mit rund 400 Leuten, gehört zum Volkswagen-Konzern, Tarifgehalt.",
+  "quelle": "https://www.autoscout24.de/haendler/held-und-stroehle-gmbh-und-co-kg-ulm/ueber-uns"
+ },
+ "volvo-trucks-ulm": {
+  "tier": "A",
+  "mitarbeiter": "Volvo-Konzern ca. 100.000",
+  "tarif": "unbekannt",
+  "grund": "Werkstatt des Weltkonzerns Volvo.",
+  "quelle": ""
+ },
+ "autohaus-denzel-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt (3 Autohäuser, ca. 15 Azubis)",
+  "tarif": "unbekannt",
+  "grund": "Familien-Autohaus mit 3 Standorten und rund 15 Azubis – vermutlich mittelgroß.",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207441126-S"
+ },
+ "tip-trailer-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "TIP Group ca. 1.500 (Europa)",
+  "tarif": "unbekannt",
+  "grund": "Europaweiter Anhänger-Service-Konzern; Werkstatt in Neu-Ulm eher klein.",
+  "quelle": ""
+ },
+ "donautal-galabau-oberdischingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familien-Gartenbaubetrieb, genaue Größe nicht gefunden – vermutlich klein.",
+  "quelle": "https://www.aubi-plus.de/ausbildung/donautal-garten-landschaftsbau-gmbh-co-kg-gaertner-oberdischingen-351359/"
+ },
+ "hans-app-unlingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familien-Gartenbaubetrieb, genaue Größe nicht gefunden.",
+  "quelle": "https://www.aubi-plus.de/ausbildung/hans-app-gmbh-garten-und-landschaftsbau-kg-gaertner-unlingen-477470/"
+ },
+ "sprint-sanierung-blaubeuren": {
+  "tier": "B",
+  "mitarbeiter": "ca. 670 (bundesweit, Schätzung)",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Sanierungsfirma mit mehreren hundert Mitarbeitenden in vielen Niederlassungen.",
+  "quelle": "https://www.reveliolabs.com/companies/sprint-sanierung/employees"
+ },
+ "wies-maler-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Maler-Familienbetrieb in 5. Generation, kleines Team.",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207291394-S"
+ },
+ "ls-dach-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Dach-Fachbetrieb in Laupheim/Ulm, genaue Größe unbekannt – vermutlich klein.",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207683937-S"
+ },
+ "heldele-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 300 (Standort Ulm ca. 50–60)",
+  "tarif": "unbekannt",
+  "grund": "Mittelgroßer Elektrotechnik-Betrieb mit mehreren Standorten.",
+  "quelle": "https://www.aubi-plus.de/unternehmen/heldele-ulm/"
+ },
+ "honold-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 1.400",
+  "tarif": "unbekannt",
+  "grund": "Große Logistikgruppe mit ca. 1.400 Mitarbeitenden.",
+  "quelle": "https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hellmann-uebernimmt-honold-sammelgutaktivitaeten-in-neu-ulm-3914548"
+ },
+ "telekom-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 200.000 (Konzern)",
+  "tarif": "ja",
+  "grund": "Riesiger Telekommunikationskonzern mit Tarifvertrag.",
+  "quelle": ""
+ },
+ "dhl-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 190.000 (Deutsche Post in Deutschland)",
+  "tarif": "ja",
+  "grund": "Bundesweiter Post- und Logistikkonzern mit Tarifvertrag.",
+  "quelle": ""
+ },
+ "dhl-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "ca. 190.000 (Deutsche Post in Deutschland)",
+  "tarif": "ja",
+  "grund": "Bundesweiter Post- und Logistikkonzern mit Tarifvertrag.",
+  "quelle": ""
+ },
+ "duss-dornstadt": {
+  "tier": "A",
+  "mitarbeiter": "ca. 220.000 (DB in Deutschland)",
+  "tarif": "ja",
+  "grund": "Gehört zur Deutschen Bahn, großer Konzern mit Tarifvertrag.",
+  "quelle": ""
+ },
+ "bosch-thermotechnik-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 400.000 (Bosch-Gruppe)",
+  "tarif": "ja",
+  "grund": "Teil des Bosch-Konzerns, großer Arbeitgeber mit Tarif.",
+  "quelle": ""
+ },
+ "vergoelst-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Continental-Konzern)",
+  "tarif": "unbekannt",
+  "grund": "Reifenservice-Kette, gehört zum Continental-Konzern.",
+  "quelle": ""
+ },
+ "ikk-classic-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 7.000",
+  "tarif": "ja",
+  "grund": "Große gesetzliche Krankenkasse (öffentlicher Bereich) mit Tarifgehalt.",
+  "quelle": ""
+ },
+ "rewe-erbach": {
+  "tier": "A",
+  "mitarbeiter": "über 380.000 (REWE Group)",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Supermarktkette (Markt evtl. von selbstständigem Kaufmann geführt).",
+  "quelle": ""
+ },
+ "rewe-schelklingen": {
+  "tier": "A",
+  "mitarbeiter": "über 380.000 (REWE Group)",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Supermarktkette (Markt evtl. von selbstständigem Kaufmann geführt).",
+  "quelle": ""
+ },
+ "edeka-doerflinger-ulm": {
+  "tier": "A",
+  "mitarbeiter": "unbekannt (EDEKA-Kaufmann)",
+  "tarif": "unbekannt",
+  "grund": "Teil der bundesweiten EDEKA-Kette, Markt von selbstständigem Kaufmann geführt.",
+  "quelle": ""
+ },
+ "maritim-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Maritim-Kette)",
+  "tarif": "unbekannt",
+  "grund": "Große deutsche Hotelkette mit vielen Häusern.",
+  "quelle": ""
+ },
+ "motel-one-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Motel-One-Gruppe)",
+  "tarif": "unbekannt",
+  "grund": "Große internationale Hotelkette.",
+  "quelle": ""
+ },
+ "bechtle-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 15.000",
+  "tarif": "nein",
+  "grund": "Großer IT-Konzern mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "allianz-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "über 25.000 (Allianz Deutschland)",
+  "tarif": "ja",
+  "grund": "Großer Versicherungskonzern mit Tarif.",
+  "quelle": ""
+ },
+ "marsh-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Marsh-Konzern)",
+  "tarif": "unbekannt",
+  "grund": "Weltweiter Versicherungsmakler-Konzern.",
+  "quelle": ""
+ },
+ "veolia-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Veolia Deutschland)",
+  "tarif": "unbekannt",
+  "grund": "Großer Umwelt- und Entsorgungskonzern.",
+  "quelle": ""
+ },
+ "schwabengarage-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Emil Frey Gruppe)",
+  "tarif": "unbekannt",
+  "grund": "Gehört zur großen Emil-Frey-Autohandelsgruppe.",
+  "quelle": ""
+ },
+ "dsv-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (DSV-Konzern)",
+  "tarif": "unbekannt",
+  "grund": "Weltweiter Logistikkonzern.",
+  "quelle": ""
+ },
+ "geers-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (GEERS/Sonova)",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Hörakustik-Kette.",
+  "quelle": ""
+ },
+ "kfh-nierenzentrum-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (KfH bundesweit)",
+  "tarif": "unbekannt",
+  "grund": "Großer gemeinnütziger Träger von Dialysezentren in ganz Deutschland.",
+  "quelle": ""
+ },
+ "brillux-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Brillux)",
+  "tarif": "unbekannt",
+  "grund": "Großer Farbenhersteller mit vielen Niederlassungen.",
+  "quelle": ""
+ },
+ "noerpel-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 3.400 (Noerpel-Gruppe)",
+  "tarif": "unbekannt",
+  "grund": "Große Logistikgruppe aus Ulm mit über 1.000 Mitarbeitenden.",
+  "quelle": "https://www.autobahn-baustellen.de/spedition/noerpel-gruppe/"
+ },
+ "drk-rettungsdienst-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 600",
+  "tarif": "ja",
+  "grund": "Gemeinnütziger Rettungsdienst mit ca. 600 Mitarbeitenden und Tarifvertrag (DRK-Tarif).",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207335056-S"
+ },
+ "pfeiffer-may-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 2.300 (Gruppe)",
+  "tarif": "unbekannt",
+  "grund": "Großer Haustechnik-Großhändler mit über 2.000 Mitarbeitenden.",
+  "quelle": "https://talents.studysmarter.de/companies/pfeiffer-may-gruppe/"
+ },
+ "hti-zehnter-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.300 (HTI-Gruppe)",
+  "tarif": "unbekannt",
+  "grund": "Teil der HTI-Großhandelsgruppe mit über 1.300 Mitarbeitenden.",
+  "quelle": "https://www.ausbildung.de/stellen/kauffrau-kaufmann-fuer-gross-und-aussenhandelsmanagement-w-m-d-bei-hti-gruppe-in-chemnitz-9becbcb6-b11b-43f7-9aa6-e1b2037444fd/"
+ },
+ "hagos-neu-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 280",
+  "tarif": "unbekannt",
+  "grund": "Mittelgroße Großhandels-Genossenschaft mit ca. 280 Mitarbeitenden.",
+  "quelle": "https://dewiki.de/Lexikon/HAGOS"
+ },
+ "ehinger-energie-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 50 (Schätzung, Angaben 11–249)",
+  "tarif": "unbekannt",
+  "grund": "Regionaler Energieversorger in Familienhand, eher mittelgroß.",
+  "quelle": "https://join.com/companies/ehinger-energie/16103877-kaufmaennische-fachkraft-netzwirtschaft-netznutzung-w-m-d"
+ },
+ "muellerblaustein-blaustein": {
+  "tier": "B",
+  "mitarbeiter": "ca. 50",
+  "tarif": "unbekannt",
+  "grund": "Holzbau-Firma mit ca. 50 Mitarbeitenden.",
+  "quelle": "https://www.aroundhome.de/fachfirmen/firma/mullerblaustein-holzbau-gmbh/"
+ },
+ "abm-mess-service-dornstadt": {
+  "tier": "B",
+  "mitarbeiter": "ca. 100–500",
+  "tarif": "unbekannt",
+  "grund": "Mittelgroßes Familienunternehmen für Energieabrechnung.",
+  "quelle": "https://talents.studysmarter.de/companies/abm-mess-service-gmbh/"
+ },
+ "tzb-blaubeuren": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt (laut Register Kleinunternehmen)",
+  "tarif": "unbekannt",
+  "grund": "Tagungshotel, laut Firmenregister ein kleines Unternehmen.",
+  "quelle": "https://implisense.com/en/companies/tzb-service-gmbh-blaubeuren-DE2OGC18TL60"
+ },
+ "berg-brauerei-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt (ca. 30.000 hl Bier/Jahr)",
+  "tarif": "unbekannt",
+  "grund": "Familienbrauerei in 9. Generation, Größe geschätzt mittelgroß.",
+  "quelle": "https://en.wikipedia.org/wiki/Berg_Brauerei"
+ },
+ "baeckerei-staib-ulm": {
+  "tier": "B",
+  "mitarbeiter": "ca. 700",
+  "tarif": "unbekannt",
+  "grund": "Große regionale Bäckerei mit ca. 700 Mitarbeitenden und über 40 Filialen.",
+  "quelle": "https://www.schwaebische.de/regional/ulm-alb-donau/ulm/15-000-brezeln-am-tag-exklusiver-einblick-in-ulmer-backstube-1864723"
+ },
+ "baeckerei-heckenberger-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "über 40",
+  "tarif": "unbekannt",
+  "grund": "Familienbäckerei in 4. Generation mit gut 40 Mitarbeitenden.",
+  "quelle": "https://www.schwaebische.de/sonderthemen/ehingen/wir-werden-natuerlich-auch-in-zukunft-der-buck-s-hoeflesbeck-bleiben-107248"
+ },
+ "dr-schur-ehingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 60",
+  "tarif": "unbekannt",
+  "grund": "Steuerkanzlei mit ca. 60 Mitarbeitenden an mehreren Standorten.",
+  "quelle": "https://www.talentrocket.de/arbeitgeberfinder/profil/dr-schur-kollegen"
+ },
+ "anderer-stahlbau-erbach": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt (laut Register Kleinunternehmen)",
+  "tarif": "unbekannt",
+  "grund": "Kleiner Stahlbau-Betrieb.",
+  "quelle": "https://implisense.com/en/companies/andreas-anderer-gmbh-co-kg-erbach-DESQDAJO2A55"
+ },
+ "locher-haustechnik-erbach": {
+  "tier": "C",
+  "mitarbeiter": "ca. 46",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbetrieb mit ca. 46 Mitarbeitenden, legt Wert auf Ausbildung.",
+  "quelle": "https://www.schwaebische.de/sonderthemen/blaesiberg/laupheim/locher-haustechnik-erbach-hausmesse-programm-shk-ausbildungsbetrieb-186380"
+ },
+ "moll-uttenweiler": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familienbetrieb in 6. Generation, eher klein.",
+  "quelle": "https://www.moll-schreinerei.de/schreinerei/"
+ },
+ "romer-sonnenschutz-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "ca. 10",
+  "tarif": "unbekannt",
+  "grund": "Kleiner Meisterbetrieb mit familiärem Team (ca. 10 Personen).",
+  "quelle": "https://www.romer-sonnenschutz.de"
+ },
+ "strobl-elektrotechnik-schelklingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt (Schwesterfirma 6–50)",
+  "tarif": "unbekannt",
+  "grund": "Kleiner Elektro-Fachbetrieb, gegründet 1996.",
+  "quelle": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1206949304-S"
+ },
+ "fischer-elektrotechnik-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "unter 6",
+  "tarif": "unbekannt",
+  "grund": "Sehr kleiner Elektro-Handwerksbetrieb mit weniger als 6 Mitarbeitenden.",
+  "quelle": "https://trustlocal.de/baden-württemberg/ehingen-an-der-donau/elektriker/fischer-elektrotechnik-gmbh/"
+ },
+ "haeckel-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Elektro-Handwerksbetrieb aus Ulm, Größe nicht bekannt (vermutlich klein).",
+  "quelle": ""
+ },
+ "b-r-autohaus-ulm": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Nutzfahrzeug- und Autohändler mit 3 Standorten (Ulm, Kempten, Aalen), Größe geschätzt mittel.",
+  "quelle": "https://www.bur.de"
+ },
+ "elektro-deutschmann-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Elektro-Handwerksbetrieb in Ulm, Größe nicht sicher bekannt (vermutlich klein).",
+  "quelle": ""
+ },
+ "stocker-fensterbau-uttenweiler": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Fensterbau-Handwerksbetrieb auf dem Land, vermutlich klein.",
+  "quelle": "https://www.fensterbau-stocker.de"
+ },
+ "scheffold-holzbau-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Holzbau-Handwerksbetrieb, vermutlich klein.",
+  "quelle": ""
+ },
+ "schlegel-rollladen-duermentingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Rollladen- und Sonnenschutz-Fachbetrieb, vermutlich klein.",
+  "quelle": "https://www.gelbeseiten.de/gsbiz/b1b5e7fd-00e2-40c1-9afe-7605cfd3ecf8"
+ },
+ "hummler-zimmerei-schemmerhofen": {
+  "tier": "C",
+  "mitarbeiter": "6–50",
+  "tarif": "unbekannt",
+  "grund": "Zimmerei mit 6 bis 50 Mitarbeitenden.",
+  "quelle": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1203417469-S"
+ },
+ "elektro-fuchs-munderkingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Kleiner Elektro-Handwerksbetrieb in Munderkingen.",
+  "quelle": ""
+ },
+ "schlegel-werbung-unterstadion": {
+  "tier": "B",
+  "mitarbeiter": "ca. 120",
+  "tarif": "unbekannt",
+  "grund": "Familienunternehmen seit 1986 mit rund 120 Mitarbeitenden.",
+  "quelle": "https://www.schlegel-werbung.de/"
+ },
+ "stuetzle-schelklingen": {
+  "tier": "B",
+  "mitarbeiter": "ca. 65",
+  "tarif": "unbekannt",
+  "grund": "Familienunternehmen (Arbeitsbühnen-Vermietung) mit ca. 65 Mitarbeitenden.",
+  "quelle": "https://www.liebherr.com/de-at/n/erster-mobilkran-im-fuhrpark-stützle-späth-übernimmt-liebherr-ltm-1110-5-2-27811-4445452"
+ },
+ "isotec-ziegler-blaustein": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "nein",
+  "grund": "Kleiner Fachbetrieb, der als Partner der ISOTEC-Gruppe arbeitet.",
+  "quelle": ""
+ },
+ "haas-formenbau-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerklicher Formenbau-Betrieb, vermutlich klein.",
+  "quelle": ""
+ },
+ "bierkulturhotel-schwanen-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familiengeführtes Hotel, eher kleiner Betrieb.",
+  "quelle": ""
+ },
+ "hotel-rose-ehingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Landgasthof mit Hotel, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "laupheimer-hof-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Inhabergeführtes Hotel mit ca. 32 Zimmern, kleiner Betrieb.",
+  "quelle": "https://www.cvent.com/venues/it-IT/laupheim/hotel/akzent-hotel-laupheimer-hof/venue-1919e4e2-023e-416b-ad1c-0662e0e183e5?p=18"
+ },
+ "hotel-ochsen-blaubeuren": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familiengeführtes Hotel-Restaurant (Fam. Unsöld).",
+  "quelle": ""
+ },
+ "hotel-hirsch-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familiengeführter Landgasthof mit Hotel.",
+  "quelle": ""
+ },
+ "wilken-gourmet-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Catering- und Betriebsrestaurant-Firma der Wilken-Gruppe, eigene Größe unbekannt.",
+  "quelle": "https://www.heycater.com/en/caterers/ulm/wilken-gourmet-fleur-de-cuisine-catering-service-aus-leidenschaft"
+ },
+ "hotel-post-laichingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Kleines Hotel auf der Alb, eher kleiner Betrieb.",
+  "quelle": ""
+ },
+ "gasthof-adler-obermarchtal": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Dorfgasthof, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "metzgerei-buck-obermarchtal": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerks-Metzgerei mit Partyservice, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "metzgerei-schmid-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerks-Metzgerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "metzgerei-durst-blaustein": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerks-Metzgerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "metzgerei-bolkart-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerks-Metzgerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "baeckerei-frenz-allmendingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbäckerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "baeckerei-mast-laupheim": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbäckerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "baeckerei-traub-uttenweiler": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Handwerksbäckerei, kleiner Familienbetrieb.",
+  "quelle": ""
+ },
+ "baeckerei-boeck-riedlingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Familiengeführte Traditionsbäckerei aus Riedlingen.",
+  "quelle": ""
+ },
+ "baeckerei-betz-neu-ulm": {
+  "tier": "B",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Bäckerei mit eigener Produktion und mehreren Filialen in Neu-Ulm und Ulm, Größe geschätzt mittel.",
+  "quelle": "https://www.dasoertliche.de/Themen/Backwarenhandel/Neu--Ulm.html"
+ },
+ "cutz-n-stylz-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Einzelner Friseursalon, kleines Team.",
+  "quelle": ""
+ },
+ "sami-hair-beauty-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Einzelner Friseur- und Beautysalon, kleines Team.",
+  "quelle": ""
+ },
+ "friseur-befurt-neu-ulm": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Friseursalon, kleiner Betrieb.",
+  "quelle": ""
+ },
+ "hof-ulmer-muensingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Landwirtschaftlicher Familienbetrieb, sehr kleines Team.",
+  "quelle": ""
+ },
+ "sv-versicherung-erbach": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Ausbildung in einer kleinen Versicherungsagentur der SV SparkassenVersicherung.",
+  "quelle": ""
+ },
+ "lvm-schelklingen": {
+  "tier": "C",
+  "mitarbeiter": "unbekannt",
+  "tarif": "unbekannt",
+  "grund": "Ausbildung in einer kleinen LVM-Versicherungsagentur.",
+  "quelle": ""
+ },
+ "daimler-buses-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "ca. 3.000 (Werk Neu-Ulm)",
+  "tarif": "ja",
+  "grund": "Großes Bus-Werk von Daimler Truck, Tarifgehalt.",
+  "quelle": ""
+ },
+ "gardena-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 in Ulm",
+  "tarif": "unbekannt",
+  "grund": "Bekannter Gartengeräte-Hersteller, Teil der Husqvarna-Gruppe.",
+  "quelle": ""
+ },
+ "stadt-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 3.000",
+  "tarif": "ja",
+  "grund": "Öffentlicher Dienst der Stadt Ulm, Tarifgehalt.",
+  "quelle": ""
+ },
+ "bundeswehr-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 1.000 (Krankenhaus)",
+  "tarif": "ja",
+  "grund": "Bundeswehrkrankenhaus, öffentlicher Dienst.",
+  "quelle": ""
+ },
+ "kaufland-erbach": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "ja",
+  "grund": "Große Handelskette, Tarifgehalt.",
+  "quelle": ""
+ },
+ "kaufland-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "ja",
+  "grund": "Große Handelskette, Tarifgehalt.",
+  "quelle": ""
+ },
+ "kaufland-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "ja",
+  "grund": "Große Handelskette, Tarifgehalt.",
+  "quelle": ""
+ },
+ "kaufland-muensingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "ja",
+  "grund": "Große Handelskette, Tarifgehalt.",
+  "quelle": ""
+ },
+ "lidl-munderkingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-erbach": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-blaubeuren": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-schemmerhofen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-blaustein": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-ulm-woerthstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-ulm-wielandstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-ulm-haslacher-weg": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-neu-ulm-wegenerstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-neu-ulm-starkfeld": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-laichingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-muensingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "lidl-riedlingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-blaubeuren": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-blaustein": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-erbach": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-laichingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-laupheim-berblingerstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-laupheim-ulmer-strasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-munderkingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-neu-ulm-pfaffenweg": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-neu-ulm-wegenerstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-neu-ulm-adenauerstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-riedlingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-ulm-bahnhofstrasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-ulm-blaubeurer-strasse": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "aldi-sued-ulm-wiblingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Bundesweite Discount-Kette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-ehingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-laupheim": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-schemmerhofen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-erbach": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-muensingen": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-ulm-albert-einstein-platz": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "dm-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Drogeriekette mit eigener Ausbildungsabteilung.",
+  "quelle": ""
+ },
+ "volksbank-ulm-biberach": {
+  "tier": "B",
+  "mitarbeiter": "ca. 600",
+  "tarif": "ja",
+  "grund": "Regionale Genossenschaftsbank, mittelgroß.",
+  "quelle": ""
+ },
+ "bauhaus-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000 in Deutschland",
+  "tarif": "unbekannt",
+  "grund": "Große Baumarkt-Kette.",
+  "quelle": ""
+ },
+ "hornbach-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000",
+  "tarif": "unbekannt",
+  "grund": "Große Baumarkt-Kette.",
+  "quelle": ""
+ },
+ "hornbach-neu-ulm": {
+  "tier": "A",
+  "mitarbeiter": "über 10.000",
+  "tarif": "unbekannt",
+  "grund": "Große Baumarkt-Kette.",
+  "quelle": ""
+ },
+ "max-wild-dornstadt": {
+  "tier": "B",
+  "mitarbeiter": "ca. 600",
+  "tarif": "ja",
+  "grund": "Mittelständisches Bau- und Abbruchunternehmen, Bautarif.",
+  "quelle": ""
+ }
+}

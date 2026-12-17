@@ -114,6 +114,15 @@ textarea{width:100%;min-height:220px;border-radius:14px;border:2px solid var(--l
 .seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .cnt{font-size:13px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--y);color:#fff;white-space:nowrap}
 .firmlink{font-weight:700;color:var(--mute);text-decoration:underline;text-underline-offset:3px;padding:6px 0;min-height:32px;text-align:left}
+.tier{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;font-size:13px;font-weight:900;color:#fff;vertical-align:-4px;margin-right:6px;flex:none}
+.tier.A{background:#c8920c}.tier.B{background:#5b78b8}.tier.C{background:#a0683d}.tier.x{background:var(--line);color:var(--mute)}
+.tierbox{display:flex;gap:12px;align-items:flex-start;background:var(--y2);border-radius:14px;padding:12px 14px;margin:12px 0}
+.tierbox .tier{width:38px;height:38px;font-size:20px;border-radius:10px;margin:0}
+.tierbox p{margin:0}.legend{font-size:13px;color:var(--mute);margin-top:6px}
+.tchips{display:flex;gap:6px;margin:10px 0 0}.tchips .chip{min-height:40px;padding:4px 10px;font-size:14px;flex:1;white-space:nowrap}.tchips .tier{margin-right:4px}
+#map{height:calc(100dvh - 300px);min-height:360px;border-radius:18px;border:1px solid var(--line);z-index:0}
+.leaflet-popup-content{font:14px/1.4 Archivo,system-ui,sans-serif;margin:12px 14px}
+.leaflet-popup-content b{display:block;font-size:15px}.mapbtn{margin-top:8px;background:#13295b;color:#fff;border-radius:99px;padding:6px 14px;font-weight:800}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-weight:700;z-index:20;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -138,7 +147,7 @@ textarea{width:100%;min-height:220px;border-radius:14px;border:2px solid var(--l
 const HOME={lat:48.2833,lng:9.7236}; // Ehingen (Donau)
 const BEREICHE=["Metall","Elektro","Kfz","Bau","Handwerk","Handel","Sport","Büro","Logistik","IT","Gesundheit","Labor","Gastro","Lebensmittel","Grün","Medien","Öffentlich"];
 const STATUS=["Gemerkt","Beworben","Gespräch","Zusage","Absage"];
-const S={jobs:[],firms:{},saved:{},seen:{},likes:[],view:"swipe",q:"",fB:"",fA:"",fK:"999",sort:"km",mode:"jobs",fq:"",loaded:false};
+const S={jobs:[],firms:{},saved:{},seen:{},likes:[],view:"swipe",q:"",fB:"",fA:"",fK:"999",sort:"km",mode:"jobs",fq:"",fT:"",loaded:false};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const url=u=>/^https:\/\//.test(u||"")?esc(u):"";
@@ -152,6 +161,8 @@ function daysLeft(j){if(!j.deadline)return null;const [y,m,d]=j.deadline.split("
 function money(n){return n?Math.round(n).toLocaleString("de-DE")+"\u00a0€":"–"}
 function enrich(j){const f=S.firms[j.firmaId]||{};const k=km(f);return{...j,firm:f,km:k,min:minutes(k),days:daysLeft(j)}}
 function all(){return S.jobs.map(enrich).filter(j=>j.days==null||j.days>=0)}
+const TIER_TXT={A:"Großer Arbeitgeber: meist über 1.000 Leute, Konzern oder öffentlicher Dienst, oft Tarifgehalt und feste Ausbildungsabteilung.",B:"Mittelständischer Betrieb: etwa 50 bis 1.000 Leute.",C:"Kleiner Betrieb: unter 50 Leute, oft familiär und sehr persönlich."};
+function tierB(f){const t=f?.tier;return t?`<span class="tier ${t}" title="${esc("Klasse "+t+": "+TIER_TXT[t])}" aria-label="Klasse ${t}">${t}</span>`:""}
 function urg(j){return j.days==null?"open":j.days<=14?"hot":j.days<=45?"soon":"set"}
 function deadlineShort(j){if(j.days==null)return"Frist offen";if(j.days===0)return"Frist heute!";if(j.days===1)return"Frist morgen!";if(j.days<=45)return"noch "+j.days+" Tage";return"bis "+new Date(j.deadline+"T12:00").toLocaleDateString("de-DE",{day:"numeric",month:"short"})}
 function deadlineLabel(j){if(j.days==null)return j.deadlineText||"laufend";if(j.days===0)return"heute!";if(j.days===1)return"morgen!";if(j.days<=60)return"noch "+j.days+" Tage";return new Date(j.deadline+"T12:00").toLocaleDateString("de-DE",{day:"numeric",month:"short",year:"numeric"})}
@@ -202,7 +213,7 @@ function renderSwipe(){
   $("view").innerHTML=`<div class="prefbar"><button class="prefs" id="prefs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>${S.likes.length?esc(S.likes.join(", ")):"Alle Bereiche"}</span><b>ändern</b></button>${nSeen?`<button class="prefs undo" id="undo" aria-label="Weggewischte Stellen zurückholen">↺ ${nSeen}</button>`:""}</div>
   <div class="stage"><article class="card" id="card">
     <div class="stamp yes">MERKEN</div><div class="stamp no">NÖ</div>
-    <div class="firm">${esc(j.firm.name||"")} · ${esc(j.firm.ort||"")}</div>
+    <div class="firm">${tierB(j.firm)}${esc(j.firm.name||"")} · ${esc(j.firm.ort||"")}</div>
     <h3>${esc(j.titel)}</h3>
     <div class="dl ${urg(j)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div>${esc(j.days==null?"Bewerben jederzeit möglich":"Bewerbungsfrist: "+deadlineLabel(j))}<small>${esc(j.days==null?(j.deadlineText||"laufend")+" – lieber früh bewerben":new Date(j.deadline+"T12:00").toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric"}))}</small></div></div>
     <div class="facts">
@@ -234,25 +245,29 @@ function renderSwipe(){
 }
 
 /* Suchen: Liste mit Filtern */
-const segHtml=()=>`<div class="seg" id="seg"><button data-m="jobs" aria-pressed="${S.mode==="jobs"}">Berufe</button><button data-m="firms" aria-pressed="${S.mode==="firms"}">Firmen</button></div>`;
+const segHtml=()=>`<div class="seg" id="seg"><button data-m="jobs" aria-pressed="${S.mode==="jobs"}">Berufe</button><button data-m="firms" aria-pressed="${S.mode==="firms"}">Firmen</button><button data-m="map" aria-pressed="${S.mode==="map"}">Karte</button></div>`;
 function bindSeg(){$("seg").onclick=e=>{const b=e.target.closest("[data-m]");if(!b||b.dataset.m===S.mode)return;S.mode=b.dataset.m;renderList();$("view").scrollTop=0}}
+const tierChips=()=>`<div class="tchips" id="tch">${[["","Alle"],["A","A"],["B","B"],["C","C"]].map(([v,t])=>`<button class="chip" data-t="${v}" aria-pressed="${S.fT===v}">${v?`<span class="tier ${v}">${v}</span>`:""}${v?{A:"Groß",B:"Mittel",C:"Klein"}[v]:t}</button>`).join("")}</div>`;
+function bindTier(fn){$("tch").onclick=e=>{const c=e.target.closest("[data-t]");if(!c)return;S.fT=c.dataset.t;fn()}}
+const tierOk=f=>!S.fT||f?.tier===S.fT;
 function firmList(){
   const by={};for(const j of all())(by[j.firmaId]??=[]).push(j);
   const q=S.fq.toLowerCase();
   return Object.entries(by).map(([id,jobs])=>({id,f:jobs[0].firm,jobs,km:jobs[0].km,next:jobs.filter(j=>j.days!=null).sort((a,b)=>a.days-b.days)[0]}))
-    .filter(x=>!q||((x.f.name||"")+" "+(x.f.ort||"")+" "+(x.f.branche||"")).toLowerCase().includes(q))
-    .sort((a,b)=>b.jobs.length-a.jobs.length||(a.f.name||"").localeCompare(b.f.name||"","de"));
+    .filter(x=>tierOk(x.f)&&(!q||((x.f.name||"")+" "+(x.f.ort||"")+" "+(x.f.branche||"")).toLowerCase().includes(q)))
+    .sort((a,b)=>(a.f.tier||"Z").localeCompare(b.f.tier||"Z")||b.jobs.length-a.jobs.length||(a.f.name||"").localeCompare(b.f.name||"","de"));
 }
 function firmRows(list){
   if(!list.length)return`<div class="empty"><b>Keine Firma gefunden</b>Versuch einen anderen Namen.</div>`;
   return`<p class="note">${list.length} Firmen</p>`+list.map(x=>`<div class="item ${x.next?urg(x.next):""}" data-firm="${esc(x.id)}" role="button" tabindex="0">
-    <div class="t"><b>${esc(x.f.name||x.id)}</b><small>${esc(x.f.ort||"")}${x.km!=null&&x.km>=3?" · "+x.km+" km":""}${x.f.branche?" · "+esc(x.f.branche):""}</small>${x.next?`<span class="pill ${urg(x.next)}" style="display:table;margin-top:6px">${esc(deadlineShort(x.next))}</span>`:""}</div>
+    <div class="t"><b>${tierB(x.f)}${esc(x.f.name||x.id)}</b><small>${esc(x.f.ort||"")}${x.km!=null&&x.km>=3?" · "+x.km+" km":""}${x.f.branche?" · "+esc(x.f.branche):""}</small>${x.next?`<span class="pill ${urg(x.next)}" style="display:table;margin-top:6px">${esc(deadlineShort(x.next))}</span>`:""}</div>
     <span class="cnt">${x.jobs.length} ${x.jobs.length===1?"Stelle":"Stellen"}</span></div>`).join("");
 }
 function renderFirms(){
   $("view").innerHTML=segHtml()+`<input class="search" id="fq" type="search" placeholder="Firma suchen, z. B. Liebherr" value="${esc(S.fq)}" aria-label="Firma suchen">
+  ${tierChips()}
   <div id="rows" style="margin-top:12px">${firmRows(firmList())}</div>`;
-  bindSeg();
+  bindSeg();bindTier(renderFirms);
   $("fq").oninput=e=>{S.fq=e.target.value;$("rows").innerHTML=firmRows(firmList())};
   $("view").onclick=e=>{const f=e.target.closest("[data-firm]");if(f)openFirm(f.dataset.firm)};
   $("view").onkeydown=e=>{if(e.key==="Enter"){const f=e.target.closest("[data-firm]");if(f)openFirm(f.dataset.firm)}};
@@ -265,6 +280,7 @@ function openFirm(id){
   <div class="firm" style="color:var(--mute);font-weight:700">${esc(f.ort||"")}${k!=null&&k>=3?` · ${k} km / ca. ${m} Min`:""}</div>
   <h3>${esc(f.name||id)}</h3>
   ${f.kurz?`<p>${esc(f.kurz)}</p>`:""}
+  ${f.tier?`<div class="tierbox">${tierB(f)}<div><p><b>Klasse ${esc(f.tier)}</b>${f.mitarbeiter&&f.mitarbeiter!=="unbekannt"?`<br>Mitarbeitende: ${esc(f.mitarbeiter)}`:""}${f.tarif==="ja"?" · Tarif":""}</p><p>${esc(f.tierGrund||TIER_TXT[f.tier])}</p><p class="legend">A = groß · B = mittel · C = klein. Sagt etwas über Größe und Sicherheit, nicht ob die Ausbildung gut oder schlecht ist.</p></div></div>`:""}
   ${f.adresse?`<p class="note">${esc(f.adresse)}</p>`:""}
   ${url(f.karriereUrl)?`<a class="apply" href="${url(f.karriereUrl)}" target="_blank" rel="noopener">Karriereseite der Firma →</a>`:""}
   <h4>${jobs.length} ${jobs.length===1?"Ausbildungsplatz":"Ausbildungsplätze"} hier</h4>
@@ -273,12 +289,43 @@ function openFirm(id){
   $("x").onclick=closeDetail;
   $("fjobs").onclick=e=>{const h=e.target.closest("[data-h]");if(h){toggleSave(h.dataset.h);openFirm(id);return}const it=e.target.closest(".item");if(it)openDetail(it.dataset.id)};
 }
+let L=null,mapObj=null;
+function loadLeaflet(){
+  if(L)return Promise.resolve(L);
+  return new Promise((ok,no)=>{const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";document.head.append(c);
+    const sc=document.createElement("script");sc.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";sc.onload=()=>{L=window.L;ok(L)};sc.onerror=no;document.head.append(sc)});
+}
+function renderMap(){
+  $("view").innerHTML=segHtml()+tierChips()+`<p class="note" id="mapnote">Karte lädt …</p><div id="map"></div><p class="note">Punkte sind Firmen, größer = mehr Stellen. Antippen für Details. Kartendaten © OpenStreetMap.</p>`;
+  bindSeg();bindTier(renderMap);
+  loadLeaflet().then(L=>{
+    if(mapObj){mapObj.remove();mapObj=null}
+    mapObj=L.map("map",{zoomControl:true}).setView([HOME.lat,HOME.lng],10);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:18,attribution:"© OpenStreetMap"}).addTo(mapObj);
+    const ring=L.circle([HOME.lat,HOME.lng],{radius:30000,color:"#13295b",weight:1,fillOpacity:.04}).addTo(mapObj);mapObj.fitBounds(ring.getBounds(),{padding:[4,4]});
+    L.circleMarker([HOME.lat,HOME.lng],{radius:7,color:"#fff",weight:2,fillColor:"#d1342f",fillOpacity:1}).addTo(mapObj).bindTooltip("Ehingen");
+    const col={A:"#c8920c",B:"#5b78b8",C:"#a0683d"};
+    const by={};for(const j of all())(by[j.firmaId]??=[]).push(j);
+    let n=0;const used={};
+    for(const [id,jobs] of Object.entries(by)){
+      const f=jobs[0].firm;if(f.lat==null||!tierOk(f))continue;n++;
+      const key=f.lat.toFixed(3)+","+f.lng.toFixed(3),dup=(used[key]=(used[key]||0)+1)-1;
+      const m=L.circleMarker([f.lat+dup*0.0012,f.lng+dup*0.0018],{radius:Math.min(6+jobs.length*1.5,18),color:"#fff",weight:2,fillColor:col[f.tier]||"#13295b",fillOpacity:.95}).addTo(mapObj);
+      const box=document.createElement("div");const b=document.createElement("b");b.textContent=(f.tier?f.tier+" · ":"")+(f.name||id);
+      const sm=document.createElement("span");sm.textContent=`${f.ort||""} · ${jobs.length} ${jobs.length===1?"Stelle":"Stellen"}`;
+      const bt=document.createElement("button");bt.className="mapbtn";bt.textContent="Stellen ansehen";bt.onclick=()=>openFirm(id);
+      box.append(b,sm,document.createElement("br"),bt);m.bindPopup(box);
+    }
+    $("mapnote").textContent=`${n} Firmen auf der Karte`;
+  }).catch(()=>{$("mapnote").textContent="Die Karte konnte nicht geladen werden. Bitte Internetverbindung prüfen."});
+}
 function renderList(){
   if(S.mode==="firms")return renderFirms();
+  if(S.mode==="map")return renderMap();
   const list=all();
   const opts=[...new Set(list.map(j=>j.bereich))].sort();
   const q=S.q.toLowerCase();
-  const rows=list.filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q)))
+  const rows=list.filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&tierOk(j.firm)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q)))
     .sort((a,b)=>S.sort==="geld"?(b.gehalt?.[0]||0)-(a.gehalt?.[0]||0):S.sort==="frist"?(a.days??999)-(b.days??999):(a.km??99)-(b.km??99));
   $("view").innerHTML=segHtml()+`<input class="search" id="q" type="search" placeholder="Beruf suchen, z. B. Mechatroniker" value="${esc(S.q)}" aria-label="Suchen">
   <div class="row">
@@ -289,13 +336,15 @@ function renderList(){
     <select id="fA" aria-label="Art"><option value="">Ausbildung + Studium</option>${["Ausbildung","Duales Studium","Beamtenausbildung"].map(o=>`<option ${o===S.fA?"selected":""}>${o}</option>`).join("")}</select>
     <select id="sort" aria-label="Sortieren">${[["km","Am nächsten"],["geld","Meistes Geld"],["frist","Frist zuerst"]].map(([v,t])=>`<option value="${v}" ${v===S.sort?"selected":""}>${t}</option>`).join("")}</select>
   </div>
+  ${tierChips()}
   ${dueBox(list,"Fristen bald – jetzt bewerben")}
   <div id="rows">${rowsHtml(rows)}</div>`;
   $("q").oninput=e=>{S.q=e.target.value;$("rows").innerHTML=rowsHtml(filterAgain())};
   for(const id of["fB","fK","fA","sort"])$(id).onchange=e=>{S[id]=e.target.value;renderList()};
+  bindTier(renderList);
   bindRows();bindSeg();
 }
-function filterAgain(){const q=S.q.toLowerCase();return all().filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q))).sort((a,b)=>S.sort==="geld"?(b.gehalt?.[0]||0)-(a.gehalt?.[0]||0):S.sort==="frist"?(a.days??999)-(b.days??999):(a.km??99)-(b.km??99))}
+function filterAgain(){const q=S.q.toLowerCase();return all().filter(j=>(!S.fB||j.bereich===S.fB)&&(!S.fA||j.art===S.fA)&&tierOk(j.firm)&&(j.km==null||j.km<=+S.fK)&&(!q||(j.titel+" "+(j.firm.name||"")+" "+(j.firm.ort||"")).toLowerCase().includes(q))).sort((a,b)=>S.sort==="geld"?(b.gehalt?.[0]||0)-(a.gehalt?.[0]||0):S.sort==="frist"?(a.days??999)-(b.days??999):(a.km??99)-(b.km??99))}
 function dueBox(list,title){
   const d=list.filter(j=>j.days!=null&&j.days<=60).sort((a,b)=>a.days-b.days).slice(0,6);
   if(!d.length)return"";
@@ -304,7 +353,7 @@ function dueBox(list,title){
 function rowsHtml(rows){
   if(!rows.length)return`<div class="empty"><b>Nichts gefunden</b>Versuch einen anderen Filter.</div>`;
   return`<p class="note">${rows.length} Stellen</p>`+rows.map(j=>`<div class="item ${urg(j)}" data-id="${esc(j.id)}" role="button" tabindex="0">
-    <div class="t"><b>${esc(j.titel)}</b><small>${esc(j.firm.name||"")} · ${j.km==null||j.km<3?esc(j.firm.ort||""):j.km+" km"} · ${money(j.gehalt?.[0])}</small><span class="pill ${urg(j)}" style="display:table;margin-top:6px">${esc(deadlineShort(j))}</span></div>
+    <div class="t"><b>${esc(j.titel)}</b><small>${tierB(j.firm)}${esc(j.firm.name||"")} · ${j.km==null||j.km<3?esc(j.firm.ort||""):j.km+" km"} · ${money(j.gehalt?.[0])}</small><span class="pill ${urg(j)}" style="display:table;margin-top:6px">${esc(deadlineShort(j))}</span></div>
     <button class="heart" data-h="${esc(j.id)}" aria-pressed="${!!S.saved[j.id]}" aria-label="Merken"><svg viewBox="0 0 24 24" fill="${S.saved[j.id]?"currentColor":"none"}" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></button></div>`).join("");
 }
 function bindRows(){
@@ -361,7 +410,7 @@ function openDetail(id){
     $("cp").onclick=async()=>{try{await navigator.clipboard.writeText($("ltx").value);toast("Kopiert ✓")}catch{$("ltx").select();toast("Markiert – jetzt kopieren")}};
   };
 }
-function closeDetail(){$("sheet").classList.remove("open");render()}
+function closeDetail(){$("sheet").classList.remove("open");if(!(S.view==="list"&&S.mode==="map"))render()}
 $("sheet").onclick=e=>{if(e.target.id==="sheet")closeDetail()};
 addEventListener("keydown",e=>{if(e.key==="Escape")closeDetail()});
 $("nav").onclick=e=>{const b=e.target.closest("button");if(b)setView(b.dataset.v)};

@@ -36,7 +36,7 @@
   "adresse": "Graf-Arco-Straße 3, 89079 Ulm (Ausbildung auch in Blaubeuren-Weiler)",
   "lat": 48.378,
   "lng": 9.944,
-  "karriereUrl": "https://www.careers.teva/",
+  "karriereUrl": "https://www.careers.teva/careers",
   "kurz": "Großer Arzneimittelhersteller (Marke ratiopharm) mit Werken in Ulm und Blaubeuren."
  },
  "rentschler-laupheim": {
@@ -76,7 +76,7 @@
   "adresse": "Ritter-Heinrich-Straße 2-4, 88471 Laupheim",
   "lat": 48.232,
   "lng": 9.88,
-  "karriereUrl": "https://www.jermi.de/",
+  "karriereUrl": "https://karriere.jermi.de/",
   "kurz": "Käserei mit rund 500 Beschäftigten, die Käse in großen Produktionsanlagen herstellt."
  },
  "ulrich-medical-ulm": {
@@ -110,14 +110,14 @@
   "kurz": "Verkauft, vermietet und repariert Gabelstapler und Lagertechnik."
  },
  "db-regio-ulm": {
-  "name": "Deutsche Bahn (DB Regio, Werk Ulm)",
+  "name": "Deutsche Bahn (Standort Ulm)",
   "branche": "Industrie",
   "ort": "Ulm",
   "adresse": "89073 Ulm (Ausbildungswerkstatt im Donautal)",
   "lat": 48.396,
   "lng": 9.982,
-  "karriereUrl": "https://jobs.deutschebahngroup.careers/",
-  "kurz": "Im Werk Ulm werden Regionalzüge und Loks gewartet und repariert."
+  "karriereUrl": "https://db.jobs/",
+  "kurz": "Die Bahn bildet in und um Ulm in vielen Berufen aus – vom Werk für Regionalzüge über Stellwerke und Gleisbau bis zum Güterverkehr."
  },
  "swu-ulm": {
   "name": "SWU Stadtwerke Ulm/Neu-Ulm",
@@ -176,7 +176,7 @@
   "adresse": "88482 Mietingen-Baltringen",
   "lat": 48.178,
   "lng": 9.86,
-  "karriereUrl": "https://www.perfekt-bauen.de/ausbildung",
+  "karriereUrl": "https://perfekt-bauen.de/karriere/ausbildung",
   "kurz": "Familienunternehmen mit rund 350 Mitarbeitenden für Hochbau, Holzbau, Tiefbau und Stahlbau."
  },
  "schwenk-allmendingen": {
@@ -186,7 +186,7 @@
   "adresse": "Zementwerk Allmendingen, 89604 Allmendingen",
   "lat": 48.329,
   "lng": 9.738,
-  "karriereUrl": "https://www.schwenk.de/karriere/ausbildung/",
+  "karriereUrl": "https://www.schwenk.de/karriere/stellenangebote/",
   "kurz": "Großer Baustoffhersteller aus Ulm; im Werk Allmendingen wird Zement produziert."
  },
  "heidelberg-materials-schelklingen": {
@@ -286,7 +286,7 @@
   "adresse": "Marktplatz 1, 89584 Ehingen (Donau)",
   "lat": 48.2832,
   "lng": 9.7238,
-  "karriereUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004091542-S",
+  "karriereUrl": "https://www.mein-check-in.de/ehingen",
   "kurz": "Stadtverwaltung Ehingen, betreibt u. a. Freibad und Hallenbad."
  },
  "adk-gmbh-ehingen": {
@@ -376,7 +376,7 @@
   "adresse": "Karlstraße 2, 89143 Blaubeuren",
   "lat": 48.412,
   "lng": 9.785,
-  "karriereUrl": "https://www.ausbildung.de/unternehmen/stadt-blaubeuren/stellen/",
+  "karriereUrl": "https://www.blaubeuren.de/stellenangebote",
   "kurz": "Stadtverwaltung Blaubeuren – bildet vor allem für ihre Kitas aus."
  },
  "vr-bank-alb-blau-donau-ehingen": {
@@ -586,7 +586,7 @@
   "adresse": "Siemensstraße 11, 89079 Ulm",
   "lat": 48.367,
   "lng": 9.952,
-  "karriereUrl": "https://www.winkler.de/karriere",
+  "karriereUrl": "https://winkler.softgarden.io/de/vacancies",
   "kurz": "Großhändler für Lkw-Ersatzteile mit großem Lager."
  },
  "jacob-bek-ulm": {
@@ -687,7 +687,7 @@
   "lat": 48.402,
   "lng": 9.978,
   "karriereUrl": "https://karriere.volkswagen-group-retail.de",
-  "kurz": "Großes Volkswagen-Autohaus in Ulm."
+  "kurz": "Großes Volkswagen-Autohaus mit mehreren Standorten in Ulm, Neu-Ulm und Senden."
  },
  "volvo-trucks-ulm": {
   "name": "Volvo Group Trucks Service (Volvo Trucks)",
@@ -1286,7 +1286,7 @@
   "adresse": "Ernst-Abbe-Straße 22, 89079 Ulm",
   "lat": 48.356,
   "lng": 9.955,
-  "karriereUrl": "https://karriere.noerpel.de",
+  "karriereUrl": "https://noerpel.de/karriere/ausbildung-/-praktikum/",
   "kurz": "Große Spedition und Logistikfirma im Ulmer Donautal mit vielen Azubi-Berufen."
  },
  "bechtle-neu-ulm": {
@@ -1538,5 +1538,485 @@
   "lng": 10.006,
   "karriereUrl": "https://www.geers.de/karriere",
   "kurz": "Hörakustik-Fachgeschäft in Neu-Ulm."
+ },
+ "daimler-buses-neu-ulm": {
+  "name": "Daimler Buses GmbH (Werk Neu-Ulm)",
+  "branche": "Kfz",
+  "ort": "Neu-Ulm",
+  "adresse": "89231 Neu-Ulm (Werk und Service Center)",
+  "lat": 48.378,
+  "lng": 10.02,
+  "karriereUrl": "https://www.daimlertruck.com/karriere",
+  "kurz": "Baut im Werk Neu-Ulm Reise- und Linienbusse der Marken Mercedes-Benz und Setra."
+ },
+ "gardena-ulm": {
+  "name": "GARDENA / Husqvarna Group",
+  "branche": "Industrie",
+  "ort": "Ulm",
+  "adresse": "Hans-Lorenser-Straße 40, 89079 Ulm",
+  "lat": 48.372,
+  "lng": 9.935,
+  "karriereUrl": "https://karriere.husqvarnagroup.de",
+  "kurz": "Bekannter Hersteller von Gartengeräten und Bewässerung mit Zentrale und Logistik in Ulm-Donautal."
+ },
+ "stadt-ulm": {
+  "name": "Stadt Ulm",
+  "branche": "Öffentlich",
+  "ort": "Ulm",
+  "adresse": "Marktplatz 1, 89073 Ulm",
+  "lat": 48.3966,
+  "lng": 9.9925,
+  "karriereUrl": "https://bewerbung.ulm.de/index",
+  "kurz": "Stadtverwaltung Ulm mit Kitas, Ämtern und Betrieben – bildet in Verwaltung, Erziehung, Technik und im dualen Studium aus."
+ },
+ "bundeswehr-ulm": {
+  "name": "Bundeswehr – Bundeswehrkrankenhaus Ulm (zivile Ausbildung)",
+  "branche": "Öffentlich",
+  "ort": "Ulm",
+  "adresse": "Oberer Eselsberg 40, 89081 Ulm",
+  "lat": 48.4223,
+  "lng": 9.95,
+  "karriereUrl": "https://bewerbung.bundeswehr-karriere.de/erece/portal/index.html",
+  "kurz": "Das Bundeswehrkrankenhaus Ulm bildet zivile Azubis (ohne Soldatenlaufbahn) in Pflege und als MFA aus."
+ },
+ "kaufland-erbach": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Erbach (Donau)",
+  "adresse": "Heinrich-Hammer-Straße 6, 89155 Erbach",
+  "lat": 48.327,
+  "lng": 9.898,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt in Erbach an der Donau, zwischen Ehingen und Ulm."
+ },
+ "kaufland-laupheim": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Ulmer Straße 13, 88471 Laupheim",
+  "lat": 48.229,
+  "lng": 9.877,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt in Laupheim."
+ },
+ "kaufland-neu-ulm": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Memminger Straße 56, 89231 Neu-Ulm",
+  "lat": 48.386,
+  "lng": 10.004,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt in Neu-Ulm."
+ },
+ "kaufland-muensingen": {
+  "name": "Kaufland",
+  "branche": "Handel",
+  "ort": "Münsingen",
+  "adresse": "Hauptstraße 110, 72525 Münsingen",
+  "lat": 48.41,
+  "lng": 9.508,
+  "karriereUrl": "https://jobs.kaufland.de",
+  "kurz": "Großer Supermarkt in Münsingen auf der Schwäbischen Alb."
+ },
+ "lidl-munderkingen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Munderkingen",
+  "adresse": "Stöcklenstr. 20, 89597 Munderkingen",
+  "lat": 48.235,
+  "lng": 9.653,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Munderkingen."
+ },
+ "lidl-erbach": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Erbach (Donau)",
+  "adresse": "Heinrich-Hammer-Str. 17, 89155 Erbach",
+  "lat": 48.326,
+  "lng": 9.897,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Erbach."
+ },
+ "lidl-blaubeuren": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Blaubeuren",
+  "adresse": "Zementwerkstr. 3, 89143 Blaubeuren",
+  "lat": 48.403,
+  "lng": 9.787,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Blaubeuren."
+ },
+ "lidl-laupheim": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Ehinger Str. 15, 88471 Laupheim",
+  "lat": 48.238,
+  "lng": 9.879,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Laupheim."
+ },
+ "lidl-schemmerhofen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Schemmerhofen",
+  "adresse": "Alte Biberacher Straße 53, 88433 Schemmerhofen",
+  "lat": 48.167,
+  "lng": 9.789,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Schemmerhofen."
+ },
+ "lidl-blaustein": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Blaustein",
+  "adresse": "Max-Hilsenbeck- Str. 4, 89134 Blaustein",
+  "lat": 48.413,
+  "lng": 9.921,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Blaustein."
+ },
+ "lidl-ulm-woerthstrasse": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Wörthstr. 59, 89077 Ulm",
+  "lat": 48.392,
+  "lng": 9.974,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in der Ulmer Weststadt (Wörthstraße)."
+ },
+ "lidl-ulm-wielandstrasse": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Wielandstraße 54, 89073 Ulm",
+  "lat": 48.406,
+  "lng": 10.006,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Ulm (Wielandstraße)."
+ },
+ "lidl-ulm-haslacher-weg": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Haslacher Weg 24, 89075 Ulm",
+  "lat": 48.43,
+  "lng": 10.019,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Ulm (Haslacher Weg)."
+ },
+ "lidl-neu-ulm-wegenerstrasse": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Wegenerstr. 5, 89231 Neu-Ulm",
+  "lat": 48.377,
+  "lng": 10.007,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Neu-Ulm (Wegenerstraße)."
+ },
+ "lidl-neu-ulm-starkfeld": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Im Starkfeld 59, 89231 Neu-Ulm",
+  "lat": 48.396,
+  "lng": 10.021,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Neu-Ulm (Im Starkfeld)."
+ },
+ "lidl-laichingen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Laichingen",
+  "adresse": "Geislinger Str. 57, 89150 Laichingen",
+  "lat": 48.492,
+  "lng": 9.7,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Laichingen."
+ },
+ "lidl-muensingen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Münsingen",
+  "adresse": "Hauptstraße 104, 72525 Münsingen",
+  "lat": 48.411,
+  "lng": 9.506,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Münsingen."
+ },
+ "lidl-riedlingen": {
+  "name": "Lidl",
+  "branche": "Handel",
+  "ort": "Riedlingen",
+  "adresse": "Altheimer Str. 4, 88499 Riedlingen",
+  "lat": 48.154,
+  "lng": 9.468,
+  "karriereUrl": "https://jobs.lidl.de",
+  "kurz": "Discounter mit Filiale in Riedlingen."
+ },
+ "aldi-sued-blaubeuren": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Blaubeuren",
+  "adresse": "Unter dem Kühnenbuch 6, 89143 Blaubeuren",
+  "lat": 48.4032,
+  "lng": 9.7917,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Blaubeuren."
+ },
+ "aldi-sued-blaustein": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Blaustein",
+  "adresse": "Max-Hilsenbeck-Straße 1, 89134 Blaustein",
+  "lat": 48.4121,
+  "lng": 9.9211,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Blaustein."
+ },
+ "aldi-sued-erbach": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Erbach (Donau)",
+  "adresse": "Ehinger Straße 5, 89155 Erbach",
+  "lat": 48.3276,
+  "lng": 9.8956,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Erbach."
+ },
+ "aldi-sued-laichingen": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Laichingen",
+  "adresse": "Geislinger Straße 3, 89150 Laichingen",
+  "lat": 48.4908,
+  "lng": 9.6922,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Laichingen."
+ },
+ "aldi-sued-laupheim-berblingerstrasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Berblingerstraße 13, 88471 Laupheim",
+  "lat": 48.2195,
+  "lng": 9.8777,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Laupheim (Berblingerstraße)."
+ },
+ "aldi-sued-laupheim-ulmer-strasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Ulmer Straße 61, 88471 Laupheim",
+  "lat": 48.2347,
+  "lng": 9.8802,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Laupheim (Ulmer Straße)."
+ },
+ "aldi-sued-munderkingen": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Munderkingen",
+  "adresse": "Carl-Benz-Straße 7, 89597 Munderkingen",
+  "lat": 48.2441,
+  "lng": 9.6364,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Munderkingen."
+ },
+ "aldi-sued-neu-ulm-pfaffenweg": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Pfaffenweg 28, 89231 Neu-Ulm",
+  "lat": 48.3927,
+  "lng": 10.0226,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Neu-Ulm (Pfaffenweg)."
+ },
+ "aldi-sued-neu-ulm-wegenerstrasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Wegenerstraße 3, 89231 Neu-Ulm",
+  "lat": 48.3775,
+  "lng": 10.0056,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Neu-Ulm (Wegenerstraße)."
+ },
+ "aldi-sued-neu-ulm-adenauerstrasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Adenauerstraße 7, 89233 Neu-Ulm",
+  "lat": 48.4099,
+  "lng": 10.0673,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Neu-Ulm (Adenauerstraße)."
+ },
+ "aldi-sued-riedlingen": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Riedlingen",
+  "adresse": "Robert-Bosch-Straße 8, 88499 Riedlingen",
+  "lat": 48.1561,
+  "lng": 9.5021,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Riedlingen."
+ },
+ "aldi-sued-ulm-bahnhofstrasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Bahnhofstraße 5 - 7, 89073 Ulm",
+  "lat": 48.3986,
+  "lng": 9.9859,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Ulm (Bahnhofstraße)."
+ },
+ "aldi-sued-ulm-blaubeurer-strasse": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Blaubeurer Straße 47, 89077 Ulm",
+  "lat": 48.4006,
+  "lng": 9.9714,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Ulm (Blaubeurer Straße)."
+ },
+ "aldi-sued-ulm-wiblingen": {
+  "name": "ALDI SÜD",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Wiblinger Ring 100, 89079 Ulm",
+  "lat": 48.351,
+  "lng": 9.98,
+  "karriereUrl": "https://jobs.aldi-sued.de",
+  "kurz": "Discounter mit Filiale in Ulm (Wiblinger Ring)."
+ },
+ "dm-ehingen": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Ehingen (Donau)",
+  "adresse": "Pfisterstraße 65, 89584 Ehingen (Donau)",
+  "lat": 48.2832,
+  "lng": 9.7173,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Ehingen."
+ },
+ "dm-laupheim": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Laupheim",
+  "adresse": "Biberacher Straße 67, 88471 Laupheim",
+  "lat": 48.2207,
+  "lng": 9.8794,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Laupheim."
+ },
+ "dm-schemmerhofen": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Schemmerhofen",
+  "adresse": "Alte Biberacher Straße 51/6, 88433 Schemmerhofen",
+  "lat": 48.1667,
+  "lng": 9.7892,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Schemmerhofen."
+ },
+ "dm-erbach": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Erbach (Donau)",
+  "adresse": "Daimlerstraße 1-7, 89155 Erbach",
+  "lat": 48.3286,
+  "lng": 9.9003,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Erbach."
+ },
+ "dm-muensingen": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Münsingen",
+  "adresse": "Gewerbestraße 16, 72525 Münsingen",
+  "lat": 48.4128,
+  "lng": 9.509,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Münsingen."
+ },
+ "dm-ulm-albert-einstein-platz": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Albert-Einsteinplatz 3/10, 89073 Ulm",
+  "lat": 48.3996,
+  "lng": 9.9854,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Ulm (Albert-Einstein-Platz)."
+ },
+ "dm-neu-ulm": {
+  "name": "dm-drogerie markt",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Wegenerstraße 7, 89231 Neu-Ulm",
+  "lat": 48.3762,
+  "lng": 10.006,
+  "karriereUrl": "https://www.dm-jobs.de",
+  "kurz": "Drogeriemarkt in Neu-Ulm."
+ },
+ "volksbank-ulm-biberach": {
+  "name": "Volksbank Ulm-Biberach eG",
+  "branche": "Bank",
+  "ort": "Ulm",
+  "adresse": "Olgastraße 95-101, 89073 Ulm",
+  "lat": 48.4019,
+  "lng": 9.9901,
+  "karriereUrl": "https://www.volksbank-ulm-biberach.de/meine-bank/karriere/stellenangebote.html",
+  "kurz": "Große Genossenschaftsbank mit Geschäftsstellen in Ulm, Biberach, im Illertal und in Ravensburg."
+ },
+ "bauhaus-ulm": {
+  "name": "BAUHAUS",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Blaubeurer Straße 59, 89077 Ulm",
+  "lat": 48.3996,
+  "lng": 9.9696,
+  "karriereUrl": "https://jobs.bauhaus.info",
+  "kurz": "Baumarkt-Fachcentrum für Werkstatt, Haus und Garten in Ulm."
+ },
+ "hornbach-ulm": {
+  "name": "HORNBACH",
+  "branche": "Handel",
+  "ort": "Ulm",
+  "adresse": "Blaubeurer Straße 50, 89077 Ulm",
+  "lat": 48.402,
+  "lng": 9.97,
+  "karriereUrl": "https://jobs.hornbach.com",
+  "kurz": "Bau- und Gartenmarkt in der Ulmer Weststadt."
+ },
+ "hornbach-neu-ulm": {
+  "name": "HORNBACH",
+  "branche": "Handel",
+  "ort": "Neu-Ulm",
+  "adresse": "Finninger Straße 47, 89231 Neu-Ulm",
+  "lat": 48.3916,
+  "lng": 10.0199,
+  "karriereUrl": "https://jobs.hornbach.com",
+  "kurz": "Bau- und Gartenmarkt in Neu-Ulm (Starkfeld)."
+ },
+ "max-wild-dornstadt": {
+  "name": "Max Wild GmbH (Standort Ulm)",
+  "branche": "Bau",
+  "ort": "Dornstadt",
+  "adresse": "89160 Dornstadt",
+  "lat": 48.468,
+  "lng": 9.95,
+  "karriereUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003300452-S",
+  "kurz": "Familienunternehmen aus Berkheim für Abbruch, Tiefbau, Recycling und Logistik mit Standort bei Ulm."
  }
 }
